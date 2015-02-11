@@ -18,15 +18,15 @@ ssh ec2-user@public_dns_of_hmis_ec2_instance -i ~/hmis_access.pem
 ## Install Tomcat
 
 To install tomcat, ssh into your instance and type the following command:
-sudo yum install <<tomcat yum installation name>>
+sudo yum install ###tomcat
 
-All The configuration files for tomcat are in /usr/share/<<tomcat>>. 
+All The configuration files for tomcat are in /usr/share/###tomcat 
 
 To start Tomcat:
-sudo service <<tomcat>> start
+sudo service ###tomcat start
 
 To stop Tomcat:
-sudo service <<tomcat>> stop
+sudo service ###tomcat stop
 
 By default Tomcat server uses port 8080. This port need to be opened to be able to access the webapps you installed on the tomcat instance. This can be done by creating a security group and adding the inbound IP address for 8080. If you are front-ending your tomcat by Apache, the inbound IP addresses will be added for the port where Apache is running.
 
