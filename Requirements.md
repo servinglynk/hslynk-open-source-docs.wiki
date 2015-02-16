@@ -4,3 +4,5 @@
 * [Access Control](https://docs.google.com/document/d/1ymjcLJ264BycbB5Wz4r1jKDZvTyKSO2hVYmmeZNtPoQ/edit?usp=sharing) (Google Doc to be versioned in this repository)
 * [Business Process Model](http://hmisflow.s3data.com/#list) (Bizagi BPMN model versioned in this repository) 
 * [Data Requirements](https://docs.google.com/spreadsheets/d/1ZQrmBSWVghO_s9RH1AGRp44npfqblsU64CyobCkJ_Wc/edit?usp=sharing) from Dept. of Housing and Urban Development (Google Sheet to be versioned in this repository)
+* Reporting Requirements
+  * [AHAR Report Requirements-Pseudocode expected soon from HUD](https://www.hudexchange.info/resources/documents/Introductory-Guide-to-the-2014-AHAR.pdf)
