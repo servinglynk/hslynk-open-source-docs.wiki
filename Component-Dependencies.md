@@ -1,7 +1,7 @@
 
 ![](https://raw.githubusercontent.com/servinglynk/OpenHMISDataWarehouse/master/doc/HMIS%20-%20Component%20Design%20and%20Dependencies..png?token=AKParPazmrpgUg4OdFF-XYp7aS_743JTks5U7KDiwA%3D%3D)
 
-### Common Library (Maven artifact : Jar)
+##### Common Library (Maven artifact : Jar)
 Common Libraries include all the utilities, libraries that all other modules in the system will use. This is included as a dependency by any other library (jar), or service (war) in the system. Examples of common libraries include 
 * Custom Date / String Operations 
 * Custom XML or JSON utility methods
