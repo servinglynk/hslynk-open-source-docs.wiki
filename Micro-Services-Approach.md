@@ -7,16 +7,15 @@ Service communicate using synchronous protocols such as HTTP/REST or directly. S
 
 * Each micro service is relatively small
 * Easier for a developer to understand
-* The IDE is faster making developers more productive
+* The IDE is faster making developers more productive (as the services are smaller as opposed to one big java project. You can open the project / service that you are currently working on).
 * The web container starts faster, which makes developers more productive, and speeds up deployments
-* Each service can be deployed independently of other services - easier to deploy new versions of services frequently
-
-* Easier to scale development. It enables you to organize the development effort around multiple teams. Each team is responsible a single service. Each team can develop, deploy and scale their service independently of all of the other teams.
+* Each service can be deployed independently of other services - easier to deploy new versions of services frequently.
+* Easier to scale development. Easier development. Each resource / team is responsible a single service. Each resource /team can develop, deploy and scale their service independently of all of the other teams.
 
 * Improved fault isolation. For example, if there is a memory leak  in one service then only that service will be affected. The other services will continue to handle requests. In comparison, one misbehaving component of a monolithic architecture can bring down the entire system.
 
 * Each service can be developed and deployed independently
 
 ### Challenges
-* Deciding how to partition the system into microservices.  One approach is to partition services by verb or use case. 
+* Deciding how to partition the system into micro services.  One approach is to partition services by verb or use case. 
 * Inter service communication - This is achieved either by wiring the service dependencies or using synchronous protocols such as HTTP/REST (core client module facilitates this communication)
