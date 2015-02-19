@@ -1,0 +1,22 @@
+### Micro service Architecture
+Each service implements a set of related functions. For example, an application might consist of services such as the enrollment service, auditing service, the customer management service etc.
+
+Service communicate using synchronous protocols such as HTTP/REST or directly. Services are developed and deployed independently of one another.
+
+### Advantages
+
+* Each micro service is relatively small
+* Easier for a developer to understand
+* The IDE is faster making developers more productive
+* The web container starts faster, which makes developers more productive, and speeds up deployments
+* Each service can be deployed independently of other services - easier to deploy new versions of services frequently
+
+* Easier to scale development. It enables you to organize the development effort around multiple teams. Each team is responsible a single service. Each team can develop, deploy and scale their service independently of all of the other teams.
+
+* Improved fault isolation. For example, if there is a memory leak  in one service then only that service will be affected. The other services will continue to handle requests. In comparison, one misbehaving component of a monolithic architecture can bring down the entire system.
+
+* Each service can be developed and deployed independently
+
+### Challenges
+* Deciding how to partition the system into microservices.  One approach is to partition services by verb or use case. 
+* Inter service communication - This is achieved either by wiring the service dependencies or using synchronous protocols such as HTTP/REST (core client module facilitates this communication)
