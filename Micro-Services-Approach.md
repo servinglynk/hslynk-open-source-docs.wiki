@@ -1,3 +1,5 @@
+https://raw.githubusercontent.com/servinglynk/OpenHMISDataWarehouse/master/doc/Micro_Services.gif?token=AKParEYDlnVrTFAOydtsR6A-oYnB-k4Nks5U7twAwA%3D%3D
+
 ### Micro service Architecture
 Each service implements a set of related functions. For example, an application might consist of services such as the enrollment service, auditing service, the customer management service etc.
 
