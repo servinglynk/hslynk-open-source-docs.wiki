@@ -22,5 +22,5 @@ Service communicate using synchronous protocols such as HTTP/REST or directly. S
 * Inter service communication - This is achieved either by wiring the service dependencies or using synchronous protocols such as HTTP/REST (core client module facilitates this communication).
 
 ### References
-https://blog.logentries.com/2014/09/scaling-with-restful-microservice-architecture/
-http://martinfowler.com/articles/microservices.html
+* https://blog.logentries.com/2014/09/scaling-with-restful-microservice-architecture/
+* http://martinfowler.com/articles/microservices.html
