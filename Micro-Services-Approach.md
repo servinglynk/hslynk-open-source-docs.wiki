@@ -20,3 +20,7 @@ Service communicate using synchronous protocols such as HTTP/REST or directly. S
 ### Challenges
 * Deciding how to partition the system into micro services.  One approach is to partition services by verb or use case. 
 * Inter service communication - This is achieved either by wiring the service dependencies or using synchronous protocols such as HTTP/REST (core client module facilitates this communication).
+
+### References
+https://blog.logentries.com/2014/09/scaling-with-restful-microservice-architecture/
+http://martinfowler.com/articles/microservices.html
