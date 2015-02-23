@@ -25,6 +25,8 @@ Service communicate using synchronous protocols such as HTTP/REST or directly. S
 * Deployment complexity In production, there is also the operational complexity of deploying and managing a system comprised of many different service types.
 * Increased memory consumption The microservices architecture replaces N monolithic application instances with NxM services instances. If each service runs in its own JVM (or equivalent), which is usually necessary to isolate the instances, then there is the overhead of M times as many JVM runtimes. Moreover, if each service runs on its own VM (e.g. EC2 instance), as is the case at Netflix, the overhead is even higher.
 
+### Interactions among Micro Services
+
 ### References
 * https://blog.logentries.com/2014/09/scaling-with-restful-microservice-architecture/
 * http://martinfowler.com/articles/microservices.html
