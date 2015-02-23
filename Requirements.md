@@ -7,3 +7,4 @@
 * Reporting Requirements
   * [AHAR Report Requirements-Pseudocode expected soon from HUD](https://www.hudexchange.info/resources/documents/Introductory-Guide-to-the-2014-AHAR.pdf)
   * [APR Guidebook - Pseudocode coming](https://www.hudexchange.info/resource/1194/e-snaps-apr-guidebook-for-hmis/)
+  * [APR Report Specs](https://www.hudexchange.info/resources/documents/APRReportDesignSpecifications.pdf)
