@@ -8,4 +8,6 @@ Other clarifying points:
 
 * Some of the summary data could be report totals for each year.
 * Access control and other logs would go straight into HBase, and never into PostgreSQL
-* the PostgreSQL database would keep many years of historical data "of record", not interim and inactivated records.  It will be a "pristine and clean" set of HMIS reportable data over perhaps 10 years.  
+* The PostgreSQL database would keep many years of historical data "of record", not interim and inactivated records.  It will be a "pristine and clean" set of HMIS reportable data over perhaps 10 years.
+*We could use a Sync process to load data into HBase, but it would first have to be committed into PostreSQL, so the data has relational integrity for operational purposes.
+* If data is deleted from the Postgres (perhaps via the API), then that record is inactivated in HBase eventually also.  So PostgreSQL "leads" HBase by less than 24 hours.
