@@ -1,1 +1,1 @@
-![High Level Architecture](https://raw.githubusercontent.com/servinglynk/OpenHMISDataWarehouse/master/doc/HMIS%20High%20level%20Architecture.png?token=AD7Kh5XAl_aNhhmxFwJZZAppWDXna9jtks5U_K_RwA%3D%3D)
+![High Level Architecture](https://raw.githubusercontent.com/servinglynk/OpenHMISDataWarehouse/master/doc/HMIS%20High%20level%20Architecture.png?token=AD7Kh0r87Tx1ATik_1Md9OwTbVH-61Mcks5U_LS1wA%3D%3D)
