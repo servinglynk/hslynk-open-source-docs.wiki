@@ -1,7 +1,7 @@
 ### Configurations to support XML /JSON
 #### TBD
 
-### Interceptor
+### Request / Response Interceptor
 Authorization and Authentication Interceptor that invokes our Authentication Micro service (This can be a pass through until we have the Authentication service developed). This interceptor will invoke calls to Authorization micro service for the following 
 
 #### Why do we need this ?
@@ -36,5 +36,9 @@ As we implement our APIs, based on the business requirements, we query DB in dif
 All the APIs define certain HTTP error codes applicable for each API. These error codes can be same for different business exceptions. For instance, 404 error code can be thrown by Enrollment service when the user is not found, and the same 404 error code can be thrown by Client service, when Client is not found in the system. 
 A common approach has to be defined so that all these exceptions are handled at REST layer in a common way, for each Micro service.
 
+### Custom Annotations (REST and Service layers) & Advice configurations
+#### TBD
 
+### Utility methods
+#### TBD
 
