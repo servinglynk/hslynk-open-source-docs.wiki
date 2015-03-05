@@ -1,7 +1,7 @@
 ### Configurations to support XML /JSON
 #### TBD
 
-### Request / Response Interceptor
+### Request / Response Interceptors
 Authorization and Authentication Interceptor that invokes our Authentication Micro service (This can be a pass through until we have the Authentication service developed). This interceptor will invoke calls to Authorization micro service for the following 
 
 #### Why do we need this ?
