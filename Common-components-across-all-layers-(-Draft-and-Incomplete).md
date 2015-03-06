@@ -45,7 +45,8 @@ Other than the general purpose annotations the comes out of the box, We can use 
 2. Assign a unique Id for a specific method (Service Layer, REST Layer, DAO Layer) and use Spring AOP for Auditing or logging purposes. When the control goes to an Advice (for exception handling / logging / auditing), depending on the Unique Id, we can determine if any specific action need to be taken.
 
 ### Utility methods
-#### Any common utilities that we use across the board. We maintain these utility methods in our common library so, we do not duplicate the code. We don't necessarily write these utility methods before hand, but keep adding as we progress with development. Examples 
+#### Why do we need this ?
+Any common utilities that we use across the board. We maintain these utility methods in our common library so, we do not duplicate the code. We don't necessarily write these utility methods before hand, but keep adding as we progress with development. Examples 
 - string comparisons
 - JSON-XML / XML-JSON converters
 - Date utilities
