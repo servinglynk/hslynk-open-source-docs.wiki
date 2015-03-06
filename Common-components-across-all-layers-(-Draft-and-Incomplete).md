@@ -37,8 +37,19 @@ All the APIs define certain HTTP error codes applicable for each API. These erro
 A common approach has to be defined so that all these exceptions are handled at REST layer in a common way, for each Micro service.
 
 ### Custom Annotations (REST and Service layers) & Advice configurations
-#### TBD
+#### Why do we need this ?
+Other than the general purpose annotations the comes out of the box, We can use annotations to assign certain attributes at various levels (class level / method level etc.). Being able to assign a Unique Identifier will facilitate us to determine where the user is coming from (You don't need to use reflection to figure which method is being run by this user , or which method throws a certain exception etc). So, based on these annotations and their defining properties you can accomplish the following.
+
+1. Assign a unique Id (API ID) for a REST API (for example : REST_enrolloment_createAPI or REST_event_createEvent or REST_Notification_updateNotification), as use these unique values to define the Access to trusted Apps, in the Database. Essentially, the Interceptor (check above) we define can check if the client has access to this specific API ID.
+
+2. Assign a unique Id for a specific method (Service Layer, REST Layer, DAO Layer) and use Spring AOP for Auditing or logging purposes. When the control goes to an Advice (for exception handling / logging / auditing), depending on the Unique Id, we can determine if any specific action need to be taken.
 
 ### Utility methods
-#### TBD
+#### Any common utilities that we use across the board. We maintain these utility methods in our common library so, we do not duplicate the code. We don't necessarily write these utility methods before hand, but keep adding as we progress with development. Examples 
+- string comparisons
+- JSON-XML / XML-JSON converters
+- Date utilities
 
+### Paginated results from APIs
+#### Why do we need this ?
+One common requirement from APIs is how do we send response back to the client, when you have thousands of records that match the criteria. We need to enforce clients to ask for a subset of results always and provide clients with a mechanism to come back for the subsequent results. This is a critical requirement as this impacts how the data is retrieved from DB. You see this typically in every application that we use - Amazon, eBay, Banking sites, e-mail apps, yelp etc..
