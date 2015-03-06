@@ -26,7 +26,7 @@ Having a BaseController or a BaseService for common component level methods and 
 Here are the cons for that.
 
 1. Unnecessary layer of Abstraction.
-2. You could get the spring beans directly by autowiring them.
+2. You could get the spring beans directly by autowiring them and getting beans from a factory is an unnecessary step.
 3. There is no huge benefit for the cost we pay.
 4. Will make it hard to find dependencies.
 5. Spring may act funny when we get beans with different scope from a factory/service locator especially for prototype beans.
