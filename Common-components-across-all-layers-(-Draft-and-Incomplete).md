@@ -27,8 +27,8 @@ Here are the cons for that.
 
 1. Unnecessary layer of Abstraction.
 2. You could get the spring beans directly by autowiring them and getting beans from a factory is an unnecessary step.
-3. There is no huge benefit for the cost we pay.
-4. Will make it hard to find dependencies.
+3. There is no huge benefit for the cost we pay by getting the beans from a Factory.
+4. Factory approach Will make it hard to find service layer references.
 5. Spring may act funny when we get beans with different scope from a factory/service locator especially for prototype beans.
 6. Every time we add a bean its an extra step to add its entry into the Factory.It is a simple step but still needs to be done.
 7. If we ever want to get a different implementation of a bean we could always use springs @Qualifier("") to get us the appropriate bean. 
