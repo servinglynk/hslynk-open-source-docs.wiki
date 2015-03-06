@@ -33,7 +33,7 @@ Here are the cons for that.
 6. Every time we add a bean its an extra step to add its entry into the Factory.It is a simple step but still needs to be done.
 7. If we ever want to get a different implementation of a bean we could always use springs @Qualifier("") to get us the appropriate bean. 
 
-Conclusion: The factory pattern does not seem to be a suitable fit for the project as of now and it would be a good idea to embrace it if/when we see a real need of it.
+Conclusion: The factory pattern does not seem to be a suitable fit for the project as of now and it would be a good idea to embrace if/when we see a real need of it.
 
 
 ### DAO Layer Super classes / Factory implementation
