@@ -1,0 +1,123 @@
+==== What exactly are we trying to accomplish?====
+We are streamlining / channelling access to  Business layer components (part of Core Service Layer) and DAO layer components (part of Core Model layer), by adding a factory bean.
+
+==== Compare this approach with a regular Java programming paradigm ? ====
+Just assume attributes of an employee - name, age, joining date , designation. If we need to access these attributes, we normally define an "Employee" class and declare these attributes with in that class, provide setters and getters, but do not access them directly.
+
+The same way, assume that all business layer components are attributes of service layer , We are just defining a class "Service Factory" for these components (like EMPLOYEE class in the example above) and provide getters and setters.
+
+==== How do you do it ? and What is the overhead ? ====
+We add a Spring bean and call that as a Factory. Essentially setting a registry of all dependencies and asking every one to go get it from registry. 
+
+In our spring configuration file, once we configure the business layer components
+
+<pre><bean name="enrollmentService" class="com.hmis.business.service.EnrollmentService"/>
+<bean name="clientTypeService" class="com.hmis.business.service.ClientTypeService"/></pre>
+
+
+We just need to register the component with ServiceFactory, as below.
+<pre>
+<bean name="serviceFactory" class="com.hmis.business.service.ServiceFactory">
+	<property name="enrollmentService" ref="enrollmentService" />
+	<property name="clientTypeService" ref="clientTypeService" />
+</bean>
+</pre>
+
+So, adding a spring bean that acts as a factory bean, nothing else.
+
+==== Advantages  ====
+'''Channelled interface for communication'''
+<pre>
+Please check both the diagrams. By defining a channelled interface between layers we have maintainable and controlled code . We don't have inject different business layer components in different end points , and we don't have inject different DAO layer components in different business layer components.
+</pre>
+<pre>
+We can just inject this "service factory" in a super class for all the REST end points and we are done. Likewise, We can inject this "persistence factory" in a super class for all Business layer components.
+</pre>
+'''Consistent / Cleaner code base'''
+<pre>
+Code is not cluttered, with several bean injections across several components of the system. All components just talk to one single bean. This ensures a consistent programming / coding standard to anyone who is contributing the code base. 
+</pre>
+'''Centralized Control'''
+<pre>
+As access is defined through the "factory' getters , we can have a controlling logic in the factory . For instance, factory can hand out different instances of same interface based on the criteria of the caller.
+</pre>
+'''Single point of entry for Auditing / Logging'''
+<pre>
+As access is defined through the "factory" getters , we have single point of entry for auditing and logging.
+</pre>
+'''Inter and Intra layer communication through factory'''
+<pre>
+Not only the inter layer communication, intra layer communication also will be streamlined. For instance, Enrolment business component , when need to use Notification business Component , it just asks service factory. Please refer to "blue" lines in Diagram 1 and "blue" lines in Diagram 2
+</pre>
+'''Think testing '''
+<pre>
+When we need to test our code by injecting MOCK objects, we can simply change/replace service factory to include MOCK Business components (as shown below, just by defining mock objects), without touching any other configuration.
+<bean name="serviceFactory" class="com.hmis.business.service.ServiceFactory">
+	<property name="enrollmentService" ref="mockEnrollmentService" />
+	<property name="clientTypeService" ref="mockClientTypeService" />
+</bean>
+</pre>
+However, without this approach, we need to change the actual business component references to point MOCK objects, as they are directly referred in our REST Layer.
+</pre>
+
+==== Disadvantages ====
+'''Unnecessary layer of Abstraction.'''
+<pre>
+Surya Yadavalli - A good abstraction is always important, as it reduces cohesion. Without having multiple components dealing with multiple dependencies, we are providing this abstraction so, all the components that we are going to build, do not need to explicitly  know /inject any dependencies.
+
+Coming to our specific application, please consider this scenario, where this layer of abstraction plays major role.
+Our understanding is that, these micro services can communicate with each other either by Autowiring dependencies or by making a REST API call (if the module is totally independent, like notification service). In such scenario, we don't want either the @Controller components (REST APIs) or @Service Components (Business Layer components) to worry about what reference to wire. The factory abstracts that detail.
+
+so, regardless of how the communication is being made the call will still look like 
+<pre>
+serviceFactory.getNotificationService().sendNotification(<parameters>);
+
+If we don't have abstraction we have to inject the dependencies as follows.
+@Autowired
+NotifiationServiceClient notificationServiceClient; (call through core client module, REST API)
+{
+	notificationServiceClient.sendNotification(<parameters>);
+}
+In the future, if we don't want to go through Core Client module, but call directly, we need to change the dependencies in the code, as follows
+@Autowired
+NotificationBusienssComponent notificationBusinessComponent (direct call)
+</pre>
+
+'''You could get the spring beans directly by auto wiring them and getting beans from a factory is an unnecessary step.'''
+<pre>
+Surya Yadavalli - We are actually reducing the work, as we don't have "auto wire" any of the components, if we just have the 'servicefactory' reference available. Instead of accessing the property directly 
+
+enrollmentService.createEnrollment() 
+
+we make the call as shown below.
+
+factory.getEnrollmentService().createEnrollment().
+
+So, no additional steps are necessary.
+
+</pre>
+'''There is no huge benefit for the cost we pay by getting the beans from a Factory.'''
+<pre>
+Surya Yadavalli -  This statement is not a con to the approach suggested, but please refer to the benefits section
+</pre>
+'''Factory approach will make it hard to find service layer references.'''
+<pre>
+Surya Yadavalli - Generic and not quite sure what this means. Please qualify with an example or detail.
+</pre>
+'''Spring may act funny when we get beans with different scope from a factory/service locator especially for prototype beans '''
+<pre>
+Surya Yadavalli - Generic and not quite sure what this means. Please qualify with an example or detail. 
+Secondly, This is not applicable to our scenario, as no business component or DAO component will be configured as a PROTOTYPE bean in our application. Please give a scenario, where we need to define a Business component or DAO component as PROTOTYPE.
+</pre>
+'''Every time we add a bean its an extra step to add its entry into the Factory.It is a simple step but still needs to be done'''
+<pre>
+Surya Yadavalli - This actually  is an advantage and reduces work. Instead of injecting / Autowiring these dependencies in our classes where ever we use them, we just set them up in the factory and go to factory to get the reference.
+</pre>
+'''If we ever want to get a different implementation of a bean we could always use springs @Qualifier("") to get us the appropriate bean'''
+<pre>
+Surya Yadavalli - This statement is not a con to the approach suggested.
+Secondly, The statement is not true.
+
+Purpose of Qualifier different as it we can't have it determine what references to return at "runtime". We can PRE-DEFINE @Qualifier annotation to tell SPRING container what "implementation" of a bean we want it to return. However, having a factory gives us control at RUNTIME. Here is an example :
+When we need to send a notification, you can pass on USER preference to the FACTORY to hand out SMSNotification Component  or EMAILNotification Component (depending on user Preference), which can't be accomplished using Qualifier. 
+</pre>
