@@ -1,6 +1,9 @@
 ==== What exactly are we trying to accomplish?====
 We are streamlining / channelling access to  Business layer components (part of Core Service Layer) and DAO layer components (part of Core Model layer), by adding a factory bean.
-
+<pre>
+Sandeep's Reply:
+This streamlining is unnecessary.Channelizing is of use when we are in a fear of having a lot of spring bean autowired to a component.The very reason why Spring framework is popular is because of its easy dependency injection and adding a Service Locator/Factory layer is an over kill of Spring framework.
+</pre>
 ==== Compare this approach with a regular Java programming paradigm ? ====
 Just assume attributes of an employee - name, age, joining date , designation. If we need to access these attributes, we normally define an "Employee" class and declare these attributes with in that class, provide setters and getters, but do not access them directly.
 
@@ -24,6 +27,10 @@ We just need to register the component with ServiceFactory, as below.
 </pre>
 
 So, adding a spring bean that acts as a factory bean, nothing else.
+<pre>
+Sandeep's Reply:
+With the regular spring approach you don't have to add any entries to an XML file. It is one less step to remember. Just @Autowiring the required bean gets you its reference.
+</pre>
 
 ==== Advantages  ====
 '''Channelled interface for communication'''
@@ -36,6 +43,10 @@ We can just inject this "service factory" in a super class for all the REST end 
 '''Consistent / Cleaner code base'''
 <pre>
 Code is not cluttered, with several bean injections across several components of the system. All components just talk to one single bean. This ensures a consistent programming / coding standard to anyone who is contributing the code base. 
+</pre>
+<pre>
+Sandeep's Comment:
+Let us ask ourselves a question how many spring beans will we be autowiring to component ? As of now I don't see more than 5-6 spring beans being autowired. So why do we bother adding an additional layer.
 </pre>
 '''Centralized Control'''
 <pre>
