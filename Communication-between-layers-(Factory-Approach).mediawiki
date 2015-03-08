@@ -71,6 +71,12 @@ When we need to test our code by injecting MOCK objects, we can simply change/re
 However, without this approach, we need to change the actual business component references to point MOCK objects, as they are directly referred in our REST Layer.
 </pre>
 
+<pre>
+Sandeep's Comment:
+   Unit testing is simple ans easy we don't have to have additional entries inside an xml file to run spring.
+   All we need to do is add a @Mock for the bean being autowired.
+</pre>
+
 ==== Disadvantages ====
 '''Unnecessary layer of Abstraction.'''
 <pre>
