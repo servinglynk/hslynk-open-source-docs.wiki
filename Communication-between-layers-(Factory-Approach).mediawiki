@@ -63,7 +63,7 @@ As access is defined through the "factory" getters , we have single point of ent
 </pre>
 <pre>
 Sandeep's Comment:
-Not sure why do we need a factory for that. Logging can happen in individual beans and from an audit perspective we could using Spring DI (have a base class for each Spring bean) and perform audits there.
+Not sure why do we need a factory for that. Logging can happen in individual beans.
 Auditing is a different topic and I'm not sure how much auditing or logging can be performed using this approach.
 Normally I would either write a Spring aspect for auditing and use it at the Controller level or where ever I want.
 </pre>
@@ -114,7 +114,13 @@ In the future, if we don't want to go through Core Client module, but call direc
 @Autowired
 NotificationBusienssComponent notificationBusinessComponent (direct call)
 </pre>
+<pre>
+Sandeep's Comment:
+I prefer autowiring the exact bean verses 
+@Autowired
+NotifiationServiceClient notificationServiceClient; 
 
+</pre>
 '''You could get the spring beans directly by auto wiring them and getting beans from a factory is an unnecessary step.'''
 <pre>
 Surya Yadavalli - We are actually reducing the work, as we don't have "auto wire" any of the components, if we just have the 'servicefactory' reference available. Instead of accessing the property directly 
@@ -136,6 +142,10 @@ Surya Yadavalli -  This statement is not a con to the approach suggested, but pl
 <pre>
 Surya Yadavalli - Generic and not quite sure what this means. Please qualify with an example or detail.
 </pre>
+<pre>
+Sandeep's Comments:
+ When you want to find reference of a service layer bean you would always find the Factory class first and you need to drill down further to get to your controller. Verses with Spring DI when you find references it will point you the exact reference with out any factory layers.  
+</pre>
 '''Spring may act funny when we get beans with different scope from a factory/service locator especially for prototype beans '''
 <pre>
 Surya Yadavalli - Generic and not quite sure what this means. Please qualify with an example or detail. 
@@ -146,10 +156,23 @@ Secondly, This is not applicable to our scenario, as no business component or DA
 Surya Yadavalli - This actually  is an advantage and reduces work. Instead of injecting / Autowiring these dependencies in our classes where ever we use them, we just set them up in the factory and go to factory to get the reference.
 </pre>
 '''If we ever want to get a different implementation of a bean we could always use springs @Qualifier("") to get us the appropriate bean'''
+
 <pre>
 Surya Yadavalli - This statement is not a con to the approach suggested.
 Secondly, The statement is not true.
 
 Purpose of Qualifier different as it we can't have it determine what references to return at "runtime". We can PRE-DEFINE @Qualifier annotation to tell SPRING container what "implementation" of a bean we want it to return. However, having a factory gives us control at RUNTIME. Here is an example :
 When we need to send a notification, you can pass on USER preference to the FACTORY to hand out SMSNotification Component  or EMAILNotification Component (depending on user Preference), which can't be accomplished using Qualifier. 
+</pre>
+
+<pre>
+Sandeep's Comment:
+Humbly, I don't know what is wrong in my statement about the @Qualifier annotations.
+Why would you want a different bean at runtime. And to accomplish this you would have to make Factory class input driven which adds further more complexity. Verses you could pick and choose the exact implementation well in advance and use Spring DI.
+</pre>
+
+<pre>
+Sandeep's Comment:
+Conslusion:
+    A Factory layer to get spring bean is an overkill of an Spring DI framework and would add a lot unnecessary work for the functionality it offers.
 </pre>
