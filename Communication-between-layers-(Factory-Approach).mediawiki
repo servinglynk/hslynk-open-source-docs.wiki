@@ -2,7 +2,7 @@
 We are streamlining / channelling access to  Business layer components (part of Core Service Layer) and DAO layer components (part of Core Model layer), by adding a factory bean.
 <pre>
 Sandeep's Reply:
-This streamlining is unnecessary.Channelizing is of use when we are in a fear of having a lot of spring bean autowired to a component.The very reason why Spring framework is popular is because of its easy dependency injection and adding a Service Locator/Factory layer is an over kill of Spring framework.
+This streamlining is unnecessary.Channelizing is of use when we are in a fear of having a lot of spring beans autowired to a component.The very reason why Spring framework is popular is because of its easy dependency injection and adding a Service Locator/Factory layer is an over kill of Spring framework.
 </pre>
 ==== Compare this approach with a regular Java programming paradigm ? ====
 Just assume attributes of an employee - name, age, joining date , designation. If we need to access these attributes, we normally define an "Employee" class and declare these attributes with in that class, provide setters and getters, but do not access them directly.
@@ -46,7 +46,7 @@ Code is not cluttered, with several bean injections across several components of
 </pre>
 <pre>
 Sandeep's Comment:
-Let us ask ourselves a question how many spring beans will we be autowiring to component ? As of now I don't see more than 5-6 spring beans being autowired. So why do we bother adding an additional layer.
+Let us ask ourselves a question how many spring beans will we be autowiring to a component ? As of now I don't see more than 5-6 spring beans being autowired. So why do we bother adding an additional layer.
 </pre>
 '''Centralized Control'''
 <pre>
@@ -116,7 +116,7 @@ NotificationBusienssComponent notificationBusinessComponent (direct call)
 </pre>
 <pre>
 Sandeep's Comment:
-I prefer autowiring the exact bean verses 
+I prefer autowiring the exact bean this way
 @Autowired
 NotifiationServiceClient notificationServiceClient; 
 
@@ -174,5 +174,5 @@ Why would you want a different bean at runtime. And to accomplish this you would
 <pre>
 Sandeep's Comment:
 Conslusion:
-    A Factory layer to get spring bean is an overkill of an Spring DI framework and would add a lot unnecessary work for the functionality it offers.
+" My 2 cents" A Factory layer to get spring bean is an overkill of an Spring DI framework and would add a lot unnecessary work for the functionality it offers.
 </pre>
