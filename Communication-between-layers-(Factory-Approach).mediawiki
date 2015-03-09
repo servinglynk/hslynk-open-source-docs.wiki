@@ -29,7 +29,7 @@ We just need to register the component with ServiceFactory, as below.
 So, adding a spring bean that acts as a factory bean, nothing else.
 <pre>
 Sandeep's Reply:
-With the regular spring approach you don't have to add any entries to an XML file. It is one less step to remember. Just @Autowiring the required bean gets you its reference.
+With the spring DI approach you don't have any overheads of adding any bean related entries into an XML file. It is one less step to remember. Just @Autowiring the required bean gets you its reference.
 </pre>
 
 ==== Advantages  ====
