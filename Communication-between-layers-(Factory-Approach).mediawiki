@@ -52,13 +52,28 @@ Let us ask ourselves a question how many spring beans will we be autowiring to c
 <pre>
 As access is defined through the "factory' getters , we can have a controlling logic in the factory . For instance, factory can hand out different instances of same interface based on the criteria of the caller.
 </pre>
+<pre>
+Sandeep's Comment:
+Not sure about the above point to get different instances(did you mean implementation) of the same interface.
+This can be easily achieved using Spring DI using @Qualifier annotation.
+</pre>
 '''Single point of entry for Auditing / Logging'''
 <pre>
 As access is defined through the "factory" getters , we have single point of entry for auditing and logging.
 </pre>
+<pre>
+Sandeep's Comment:
+Not sure why do we need a factory for that. Logging can happen in individual beans and from an audit perspective we could using Spring DI (have a base class for each Spring bean) and perform audits there.
+Auditing is a different topic and I'm not sure how much auditing or logging can be performed using this approach.
+Normally I would either write a Spring aspect for auditing and use it at the Controller level or where ever I want.
+</pre>
 '''Inter and Intra layer communication through factory'''
 <pre>
 Not only the inter layer communication, intra layer communication also will be streamlined. For instance, Enrolment business component , when need to use Notification business Component , it just asks service factory. Please refer to "blue" lines in Diagram 1 and "blue" lines in Diagram 2
+</pre>
+<pre>
+Sandeep's Comment:
+It's an overkill of a Spring DI if we have to call a spring bean from another bean using a Factory verses using Spring DI directly.
 </pre>
 '''Think testing '''
 <pre>
@@ -73,8 +88,8 @@ However, without this approach, we need to change the actual business component 
 
 <pre>
 Sandeep's Comment:
-   Unit testing is simple ans easy we don't have to have additional entries inside an xml file to run spring.
-   All we need to do is add a @Mock for the bean being autowired.
+   Unit testing is simple and easy using Spring DI approach we don't have to have additional entries inside an xml file to run spring.
+   All we need to do is add a @Mock(Mockito) for the bean being autowired.
 </pre>
 
 ==== Disadvantages ====
