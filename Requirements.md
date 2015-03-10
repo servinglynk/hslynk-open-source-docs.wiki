@@ -13,3 +13,5 @@
   * [APR Report Specs (updated for 2014 Data Standards)](https://www.hudexchange.info/resource/1223/coc-apr-programming-specifications/)
   * [Housing Inventory Chart(HIC) and Point In Time (PIT) Survey Requirements](https://www.google.com/url?q=https%3A%2F%2Fwww.hudexchange.info%2Fresources%2Fdocuments%2FNotice-CPD-14-014-2015-HIC-PIT-Data-Collection-Notice.pdf&sa=D&sntz=1&usg=AFQjCNFuReOPS1_kQFTx-MRZiRMjGa5A8w)
  * [Runaway and Homeless Youth - Performance Progress Report (RHYMIS PPR)](http://www.acf.hhs.gov/programs/fysb/resource/rhy-ppr)
+
+Received 3/92015: "When the AHAR is redone for next year, HUD will release programming specifications.  There are none currently.  PIT and HIC counts have guidance, but HUD does not anticipate releasing programming specifications on those as there is no requirement to generate them from the HMIS.
