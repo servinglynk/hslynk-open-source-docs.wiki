@@ -11,7 +11,7 @@ HMIS Jenkins set up performs auto builds up on every check-in to the respective 
 
 ### HMIS Jenkins Security
 
-Our Jenkins security is Matrix based and hence every user needs to sign up before he could see all the projects.
+Our Jenkins security is Matrix based and hence every user needs to sign up before he/she could see all the projects.
 Once the user sign up the Jenkins admin provides him appropriate access depending on his role in the project.
 
 ### HMIS Jenkins Set up
