@@ -14,7 +14,7 @@ You can view the detailed design here.
 <code>
 If the micro service is totally independent (it has its own service module, own persistence module) as in Notification service, the call will always be using Client module (REST call).
 
-However, If the micro services share the same service module (as in enrollment service and authorization service), the call can either be direct - in which case Enrollment Business component just invokes the method on Authorization business component OR the call can be via Client module - Enrollment Business component makes a call to Authorization service RESTfully. 
+However, if the micro services share the same service module (as in enrollment service and authorization service), the call can either be direct - in which case Enrollment Business component just invokes the method on Authorization business component OR the call can be via Client module - Enrollment Business component makes a call to Authorization service RESTfully. 
 </code>
 
 ===== Please refer to the legend in the design diagram=====
