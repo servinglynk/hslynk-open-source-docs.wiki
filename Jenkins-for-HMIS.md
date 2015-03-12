@@ -3,7 +3,7 @@
 Testing and deployment are two integral elements of web development. With some automation mixed in, they become solutions commonly called "continuous integration" (CI) and "continuous deployment" (CD). The "continuous" aspect of these solutions means that your projects will be automatically tested and deployed, allowing you to focus more on writing code and less on herding it onto servers.
 
 ### What does Jenkins (CI) mean for HMIS
-Since HMIS is built on Microservices approach where 
+Since HMIS is built on Microservices approach which favors smaller service verses a big monolith. Automating continuous builds and deployment becomes very important. Jenkins provides a perfect automation which allows every team to just focus on their development and design so they can worry less about builds and deployments.
 
 ### HMIS Jenkins Support
 
