@@ -7,7 +7,7 @@
 * [Use of Big Data](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/Big-Data-within-the-Open-HMIS-Data-Warehouse-Project)
 * Reporting Requirements
   * [AHAR Report Requirements-Pseudocode expected soon from HUD](https://www.hudexchange.info/resources/documents/Introductory-Guide-to-the-2014-AHAR.pdf)
-  * [AHAR XML Schema for optional XML submiission to HUD](http://www.hudhdx.info/Resources/Vendors/ahar/2_0_3/HUD_HMIS_AHAR_2_0_3.xsd) Received 3/9/2015 from HUD: "When the AHAR is redone for next year, HUD will release programming specifications.  There are none currently."
+  * [AHAR XML Schema for optional XML submission to HUD](http://www.hudhdx.info/Resources/Vendors/ahar/2_0_3/HUD_HMIS_AHAR_2_0_3.xsd) Received 3/9/2015 from HUD: "When the AHAR is redone for next year, HUD will release programming specifications.  There are none currently."
   * [AHAR XML Sample Instance](http://www.hudhdx.info/Resources/Vendors/ahar/2_0_3/eAHAR_Instance.xml)
   * [APR Guidebook](https://www.hudexchange.info/resource/1194/e-snaps-apr-guidebook-for-hmis/)
   * [APR Report Specs (updated for 2014 Data Standards)](https://www.hudexchange.info/resource/1223/coc-apr-programming-specifications/)
