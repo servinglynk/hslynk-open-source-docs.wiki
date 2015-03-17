@@ -1,4 +1,4 @@
-## ## Purpose
+## Purpose
 The idea behind this wiki page is to give direction to store HMIS release of information upload strategy data with in HMISWarehouse.
 
 ## Solution
