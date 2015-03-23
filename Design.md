@@ -3,7 +3,7 @@
 * [Microservices Approach](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/Micro-Services-Approach)
   * [Communication between layers (Factory Approach) explanation and dialog ](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/Communication-between-layers-(Factory-Approach))
   * [Diagram of difference between Factory approach and only having dependency injection](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/Communication-between-Layers-(Factory-Approach) Design)
-* [Detailed microservice design notes](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/HMIS-Detailed-Design-Notes)
+  * [Detailed microservice design notes](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/HMIS-Detailed-Design-Notes)
 * [Component Dependencies](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/Component-Dependencies)
   * [Common components across all layers](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/Common-components-across-all-layers)
 * [Big Data](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/Big-Data-within-the-Open-HMIS-Data-Warehouse-Project)
