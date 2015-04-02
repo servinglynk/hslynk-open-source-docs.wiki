@@ -6,8 +6,10 @@
   * [Communication between layers (Factory Approach) explanation and dialog ](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/Communication-between-layers-(Factory-Approach))
   * [Diagram of difference between Factory approach and only having dependency injection](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/Communication-between-Layers-(Factory-Approach) Design)
   * [Detailed microservice design notes](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/HMIS-Detailed-Design-Notes)
+  * [Notification Service Design Diagram](https://github.com/servinglynk/OpenHMISDataWarehouse/blob/master/doc/Notification_Service.png)
+  * * [Message Queue for Notifications Discussion](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/Design-consideration-to-use-MQ-for-Notifications-and-Reporting-Request.)
 * [Component Dependencies](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/Component-Dependencies)
   * [Common components across all layers](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/Common-components-across-all-layers)
-* [Message Queue for Notifications Discussion](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/Design-consideration-to-use-MQ-for-Notifications-and-Reporting-Request.)
+
 * [Big Data](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/Big-Data-within-the-Open-HMIS-Data-Warehouse-Project)
 * [Release of Information - Upload Strategy](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/HMIS-release-of-information:-upload-strategy)
