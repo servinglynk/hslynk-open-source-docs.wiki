@@ -1,5 +1,5 @@
 ## Introduction
-This wiki page encourage the use of MQ instead of a Worker process for Notification and reporting request.
+This wiki page encourages the use of MQ instead of a Worker process for Notification and reporting request.
 MQ reduces unnecessary threads (Notification Thread) and also reduce memory consumption. The bottom line is the Notification and reporting request are REST based and it makes complete sense to exercise a solution which horizontally scalable, reliable and fault tolerant.
 
 ## Why MQ ?
