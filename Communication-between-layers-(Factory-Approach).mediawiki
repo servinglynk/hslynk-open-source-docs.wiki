@@ -176,3 +176,517 @@ Sandeep's Comment:
 Conslusion:
 " My 2 cents" A Factory layer to get spring bean is an overkill of an Spring DI framework and would add a lot unnecessary work for the functionality it offers.
 </pre>
+
+## detailed discussion on this design
+We need to write down pros and cons.
+And We can implement this only we if get tangible gain from this as of now.
+Sandeep • Mar 6, 10:25 AM
+Sandeep Dolia
+I also want to evaluate if this feature is absolutely required now or could be bring it later.
+Sandeep • Mar 6, 10:26 AM
+Surya Yadavalli
+... Sandeep, This is a matter technical design, not a business feature to decide later in the game.  You can accomplish anything with several technical ways. What you choose decides how efficiently you build the system. 
+Surya • Mar 6, 10:29 AM
+Sandeep Dolia
+Surya, We could always refactor our code if we find a better design
+Sandeep • Mar 6, 10:30 AM
+Sandeep, maybe later I can subscribe to receive build failures, once it's more production ready.
+Mar 6, 10:30 AM
+Eric Jahn
+Surya Yadavalli
+Why, refactor ? when you already know what to do ?
+Surya • Mar 6, 10:30 AM
+Sandeep Dolia
+And that's why we need to discuss this out.
+Factory to me is an additional layer to get the Spring bean.
+I would rather @Autowire the spring bean directly
+And its real easy to find references.
+When we encounter a situation where we end up with 20 beans in a file then we can think of refactoring.
+I just want to be Agile here....
+Lets talk over the phone and finalize this.
+Sandeep • Mar 6, 10:32 AM
+Surya Yadavalli
+...
+Again I'm only talking about the service layer.
+I'm fine with a super class idea.
+But the idea to use factory to get a spring bean is the topic of discussion.
+Sandeep • Mar 6, 10:39 AM 
+...
+I'm fine with the Base Class approach the only thing I prefer is to autowire the spring beans directly verses getting it from a Factory.
+Sandeep • Mar 6, 10:49 AM
+Is it true that we are making some of the Spring DI functionality inaccessible by using a factory, or would that be the same?  
+Mar 6, 10:50 AM
+Eric Jahn
+Surya Yadavalli
+Every thing is Spring
+Surya • Mar 6, 10:50 AM
+Sandeep Dolia
+Essentially the factory would contain getter and setters so that you could get the Spring bean from a factory. 
+Please correct me if I'm wrong Surya.
+Sandeep • Mar 6, 10:51 AM
+Surya Yadavalli
+How we hand over beans is what we are talking about here,  really independent of Technology or framework, but just talking about design
+Mar 6, 10:52 AM
+Eric Jahn
+https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/Common-components-across-all-layers-(-Draft-and-Incomplete)  ...
+Sandeep • Mar 6, 11:27 AM
+I've been going over your comments, and I think I have a clearer picture of the situation.  Part of the difficulty I had was figuring out what was driving your interest in each approach.
+Sandeep's driving interest was easier to figure out, since he just wants to do things in the generic Spring way, which is typically DI.  But, when I looked at your write-up, Surya, I think I now understand better what you're going after.  Can I paraphrase what I think is your most compelling argument?
+It's this: "We can just inject this "service factory" in a super class for all the REST end points and we are done. Likewise, We can inject this "persistence factory" in a super class for all Business layer components."
+Mar 9, 10:38 AM
+Eric Jahn
+Surya Yadavalli
+I tried to show this from a design stand point in these diagrams
+https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/Communication-between-Layers-%28Factory-Approach%29---Design
+Surya • Mar 9, 10:41 AM
+If we weren't doing this tandem approach where services can communicate either RESTfully *or* through some sort of autowiring/direct method calling, the DI approach would definitely be simpler and more common, in the Spring programming paradigm.  But we are doing the tandem approach... and the Factory lets us call it the same way in our code regardless.  
+I see that as the *only* really good reason to use the Factory approach, since it's pretty clear from the browsing I've done, that the DI would be preferable in a more monolithic architectural approach.
+But we're doing microservices, where services could be colocated or not, and it need to be dynamically handled. ...
+Mar 9, 10:46 AM
+Eric Jahn
+Surya Yadavalli
+... One thing I want to also point out is, by doing this we are not going away with DI - instead of injecting multiple beans, we inject only one, the Factory. And all components are in turn injected in Factory (again DI).
+Surya • Mar 9, 10:47 AM
+Sandeep, with the DI approach alone (no Factory), how can we insert a same consistent piece of code to call another microservice, regardless of whether it is RESTfully called or just a direct method call?
+Mar 9, 10:49 AM
+Eric Jahn
+Sandeep Dolia
+All our @Service layer beans will be in 1 project
+And when it comes to intra-service communication it is easy to autowire them directly verses calling a factory to get the bean.
+Sandeep • Mar 9, 10:51 AM
+But won't that require different code depending on whether it's using a RESTful communication or not?
+Mar 9, 10:51 AM
+Eric Jahn
+Sandeep Dolia
+So if its a REST call, I would rather prefer making a REST call to an endpoint.
+So we can perform auditing from there.
+It will be 1 generic approach.
+Sandeep • Mar 9, 10:53 AM
+But the number and types of services on each server node will be configured dynamically, so we can't no in advance, when we are coding, which method will be used.
+err know in advance
+So handling it with one single Factory would solve that problem?
+Mar 9, 10:54 AM
+Eric Jahn
+Sandeep Dolia
+A Factory just returns you a spring bean.
+which you could either way autowire.
+Please correct me if I'm wrong Surya.
+Sandeep • Mar 9, 10:55 AM
+and the autowiring would be able to ascertain to use REST or not?
+I think the Factory might give us a place to place some differential handling logic...
+Mar 9, 10:56 AM
+Eric Jahn
+Sandeep Dolia
+I see that point.
+We can give a shot and see
+Sandeep • Mar 9, 10:57 AM
+So, if we can figure out a way around that without using a Factory, I'm all for it.  
+Mar 9, 10:58 AM
+Eric Jahn
+Sandeep Dolia
+And if we later find out that the factory does not offer anything special we can always refactor our code.
+Sandeep • Mar 9, 10:58 AM
+Sandeep, let me give you a little time to consider this, before we make a decision.
+I'm all for simplicity, and if we can avoid the Factory, I'd rather avoid it.  But I don't see a way to handle this dynamic node distribution of microservices...
+without it...
+Mar 9, 11:00 AM
+Eric Jahn
+Sandeep Dolia
+Let me ask you a question.
+Are you planning to use REST for intra-service communication ?
+Sandeep • Mar 9, 11:00 AM
+no, right?
+Mar 9, 11:01 AM
+Eric Jahn
+Sandeep Dolia
+I'm only talking about calls between @Service layer
+You are correct
+The answer is No.
+And when you know all the @Service spring beans will be in 1 jar file (HMISService.jar)
+Intra or inter service communication can be easily performed using Spring DI.
+Sandeep • Mar 9, 11:02 AM
+Might that be a difficult constraint that all the @Service spring beans will be in 1 jar file?
+Couldn't that get pretty large?
+Mar 9, 11:03 AM
+Eric Jahn
+Sandeep Dolia
+No actually they are in 1 jar as of now
+Sandeep • Mar 9, 11:03 AM
+But we have a lot more logic to add.
+Mar 9, 11:03 AM
+Eric Jahn
+Sandeep Dolia
+AuditService, NotificationService could be part another bean.
+Sandeep • Mar 9, 11:04 AM
+btw, James is taking a day off today to write up more server side logic for us.
+Mar 9, 11:04 AM
+Eric Jahn
+Sandeep Dolia
+We can later on cut this HMISService jar into smaller pieces 
+Sandeep • Mar 9, 11:04 AM
+Surya Yadavalli
+Sandeep, factory approach will simplify things rather. If you look at it, we will have better control and abstract things in the right way (look at how inter and intra service communication can be handled using factory) . Its NOT technically challenging to implement.  No additional over head to the system. Not only from technical stand point, from development stand point , it will simplify things.  
+Surya • Mar 9, 11:05 AM
+Sandeep Dolia
+But the core pieces like Enrollment, Clients etc should be part of HMISService.
+Even if we slit the jars we would need all the jar files either ways for the factory approach.
+Because even the factory approach gets the beans from the Context.
+Sandeep • Mar 9, 11:07 AM
+I'm just thinking about over time, how each component could get pretty large.  For this project, not so much, but over time it will, as we get new users with new requirements.
+Mar 9, 11:07 AM
+Eric Jahn
+Sandeep Dolia
+Agreed.
+And we would find a way to cut out a different jar based on a function point or business feature.
+Sandeep • Mar 9, 11:08 AM
+Surya Yadavalli
+The kind of design we are leaning into towards micro services, will give us the flexibility to have the service layers be different as well. 
+We already solved that problem with that.
+Just think Notification Service and ENrollment service.
+Both business components can happily live independently.
+That is what we have in the diagrams I posted today.
+In that example, Notification Business component is not actually sitting together with other business components.
+Surya • Mar 9, 11:10 AM
+Sandeep Dolia
+Surya they are 2 services which would need to consume all the required spring beans.
+We are talking about the @Service layer
+Sandeep • Mar 9, 11:11 AM
+Surya Yadavalli
+I am talking about @Service layer as well.
+Surya • Mar 9, 11:11 AM
+Sandeep Dolia
+A factory also requires beans to be in the spring context.
+Sandeep • Mar 9, 11:12 AM
+Surya Yadavalli
+I guess, you now see why we need a factory. 
+Surya • Mar 9, 11:12 AM
+Sandeep is correct about the limited number of services which could currently consume all the required Spring beans, but this could change.  Okay, let's go with the Factory approach.  I really value Sandeep's urges to keep it simple, though.  It's very easy to go crazy with abstraction, and he's forcing us to justify it.  And we may need to go back to Sandeep's approach if it gets too complicated.
+Mar 9, 11:12 AM
+Eric Jahn ...
+Sandeep Dolia
+Or how about this.
+Could we just make things very simple and using Spring DI.
+And if we run into a complex scenario then we can bring in the factory task
+This way we don't have to change a lot.
+I'm open to both the approaches
+From an agile perspective We are not blocked if we don't implement Factory approach.
+Sandeep • Mar 9, 11:23 AM
+Surya Yadavalli
+Factory, I don't see it as  luxury, I see it as a need for our application
+Surya • Mar 9, 11:24 AM
+I just don't see how the DI approach alone can easily handle very limited microservices which can be dynamically distributed on different server nodes on installation or runtime.  It seems like it requires two different code statement to handle the two different communication approaches (REST or direct calls).
+Using DI alone forces us to cluster services in a specific way, which we can't be sure of.
+Mar 9, 11:26 AM
+Eric Jahn
+Surya, one thing about your diagram at https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/Communication-between-Layers-%28Factory-Approach%29---Design 
+Mar 9, 11:30 AM
+Eric Jahn
+You don't have any lines connecting the microservices to each other RESTfully.  But that could happen, right?
+Mar 9, 11:31 AM
+Eric Jahn
+Surya Yadavalli
+Yes, that is the Job of NOTIFICATION CLIENT COMPONENT (in the diagram) - for the purpose of this demonstration, I didn't detail that.
+If you look at it all others are named as "Business Components" and Notification is named as "Client Component", which calls Notification Micro service "REST fully ". I will modify the diagram, so it doesn't mislead
+Surya • Mar 9, 11:33 AM
+So wouldn't there be a line (in the Factory section), pointing from the Notification Client Component to the Service Factory, for when incoming REST messages arrive to the Notification Client?
+Not that you'd need to change it, but just so I understand...
+Mar 9, 11:35 AM
+Eric Jahn
+Sandeep Dolia
+Surya I see your diagrams and also won't all the @service layer will be in the spring context ?
+So accordingly to both the diagrams we would have all the @service layer beans all the clients in their Containers
+In other words Enrollment Service endpoint will have all the @Service layer beans in its Spring container.
+Sandeep • Mar 9, 11:39 AM
+That doesn't sound very "micro".
+Mar 9, 11:39 AM
+Eric Jahn
+Sandeep Dolia
+Eric, this would answer your question about a @Service bean NOT being available for a Microservice;
+That's what the diagram says.
+Surya please correct me if I'm wrong.
+The area where Factory would be a great use here would be.
+To not declare an @Service layer.
+And just have interfaces and thier implementations.
+And make them a spring bean with in each Micor Services spring context
+Sandeep • Mar 9, 11:42 AM
+...
+Sandeep Dolia
+i.e Each micro service can have an application context file which will contain entries of those beans which it really wants.
+Sandeep • Mar 9, 11:44 AM
+I think I get what he's asking.  The Factory section of the diagram makes it appear as though each RESTful service (like Enrollment) has *all* the business components available to it.  Is that right, Sandeep?  But it's just the diagram that makes it appear this way, not how it would really be.  
+Mar 9, 11:46 AM
+Eric Jahn
+Surya, can you please confirm if all the @Service layer beans will be in the Spring context for both the approaches ?
+Based on our discussion last week you indicated that we will be having all the spring beans in the spring container
+Eric, I'm trying to clarify your point with Surya.
+Sandeep • Mar 9, 11:49 AM
+Surya Yadavalli
+Unless,we want a service (like notification service) that need to be / can be independent . The current diagram has that flaw, where in it doesn't show Notification business service in a separate service layer . 
+All HMIS business layer components, can be part of a JAR and they are added as a dependency jar to - any micro service we develop. 
+Surya • Mar 9, 11:54 AM
+but the goal would be to minimize what is in/available to each microservice, right?
+Mar 9, 11:55 AM
+Eric Jahn
+Surya Yadavalli
+Otherwise, business  services specific to a microservice can be part of that mciroservice , if we are looking at that MICRO. 
+Yes,
+Surya • Mar 9, 11:56 AM
+Sandeep Dolia
+Surya Thanks for answering that question.
+My 2 cents. A better idea like I mentioned earlier would be not to have @Service layer
+Sandeep • Mar 9, 11:57 AM
+Surya Yadavalli
+from a service Level, you can always, take a service and deploy it some where else, 
+Surya • Mar 9, 11:58 AM
+Sandeep Dolia
+just have an interface and implementation and we can declare them as beans with in individual microservices i.e with in SpringApplicationContext.xml file for each micro service.
+This way the Service layer will be a plug and play layer.
+Sandeep • Mar 9, 12:00 PM
+Surya Yadavalli
+So, Eric - idea behind the jar file with all HMIS business components is like this.This jar is added just as a dependency to the Micro service
+just like we include several jars in our applications (like spring jars, hibernate jars, JDK librararies) not necssarily using every class from the library 
+Surya • Mar 9, 12:01 PM
+Surya, there wouldn't be any specific service layer that would have all of the components in it?  The jar dependency would just be minimal.  The diagram just has them all there just to show the possibilities.  Each microservice would only have a subset of the components it required.  Do I have this right?
+Mar 9, 12:01 PM
+Eric Jahn
+Surya Yadavalli
+*  Each microservice would only have a subset of the components it required.  Do I have this right? -  We could, but No need to have a subset of business components it requires. It can just have the one "service layer jar" that has all HMIS related business components. However, that jar will not have anything related to "Notification business layer components" - because that is altogether an independent module (just an example). Whether we use or not all business components can be part of a single "jar".    Enrollment Micro service, will talk to its business components from the same JAR,  Client Micro service , will talk to its business components, from the same JAR -  However, when both of them need to talk to NOTIFICAITON, they go via end point, those notification business components are not necessarily present  in this JAR. Also, If for some business reason, assume that  Enrollment Business component needs to talk to Client Business component -  It will be accomplished by calling factory.getClientService() -  Its factory that decides how the call need to be made  - it can give a reference of service which is available in the same JAR or you can give a reference of its Client - that makes a REST call to Client service (it depends on load, traffic,  or we want that call to be made via REST). So, only from "build" stand point, we can have all business components in a same JAR. 
+Having said this, I will try to update same digarams so to show, what I mean by this description. ...
+Surya • Mar 9, 12:20 PM. ...
+Surya, I'm just hoping to keep the number of entangling dependencies amongst microservices to a minimum.  So when someone wants to build the Enrollment service, it's as small a task as possible.  Even further, I was thinking about Martin Fowler's speech where he says even each microservice has its own data storage separate.  But I'm not sure that would work for most of the services, since we have to run reports.  It would work for notification though, like you mentioned.
+Mar 9, 12:26 PM
+Eric Jahn
+Surya Yadavalli
+Eric, you are right. And as we progress , we always decide "how this subset of components fit in our system"  - should be together or can we separate the storage and code base as well for this subset. 
+At end point level, we are Micro . Like enrollment REST APIs are bundled / deployed under Enrollment service, Client APIs are deployed and bundled under Client service. So, we always are flexible in terms of what to scale , where to deploy and what to deploy..
+at storage level, as you rightly said, we decide based on the data independence.
+Surya • Mar 9, 12:34 PM
+Okay, well, keys go ahead with the Factory, but let's keep an eye or for how we can isolate each microservice.
+Err... *out* for
+Mar 9, 12:38 PM
+Eric Jahn
+Sandeep Dolia
+Like I said the easier way to isolate this would be to  not have @Service layer as a Spring bean
+And Each micro service can plug the required Service in their respective application Context files
+Sandeep • Mar 9, 12:40 PM
+Could we do away with the big Service Layer, but keep the Factory?
+Mar 9, 12:43 PM
+Eric Jahn
+Sandeep Dolia
+The Factory just hands over the spring beans which are in the application context.
+If we don't have Service layer components as bean then they will not be in the Spring context and we can control which beans need to be in the context for each Mircoservice layer.
+We could leverage the Factory on top of it if we want because it essentially just hands over the bean from the Spring context.
+Sandeep • Mar 9, 12:47 PM ...
+The killer feature of the Factory is that is gives us a place to make a decision whether a RESTful call or a direct method call is to be made, depending on the runtime/installation-time topology.  As far as the grouping of the components into a big Service Layer, I'd rather we keep things as small as possible, and it sounds like we can do that.
+Mar 9, 1:19 PM
+Eric Jahn
+Sandeep Dolia
+I see that.
+Sandeep • Mar 9, 1:29 PM
+Sandeep Dolia
+That also make the Factory a single point a failure and we need to be careful what we do there.
+Sandeep • Mar 9, 1:42 PM
+Yes, there will be significant logic in the factory, but it will be running in each node I guess.
+err each service
+Mar 9, 1:51 PM
+Eric Jahn
+...
+We can set up couple of instances where we deploy different microservices on each 
+and show how the communication is being made between the microservices.
+Surya • Mar 11, 12:19 PM
+So first, we get PoCs of each, then we run all the PoCs together?
+Mar 11, 12:20 PM
+Eric Jahn
+Surya Yadavalli
+Yes. I guess we should come up with two / few independent micro services, each has sample / specific functions and we run them together or single and multiple instances.
+Surya • Mar 11, 12:22 PM
+Surya Yadavalli
+I believe, you are looking at the following from the POC  1. How a micro service can talk to another micro service 2. What happens if the micro services are deployed seperately vs on the same host (what effort it would take to alter the set up back and forth) 3. How efficiently we configure if a service can talk to another service via REST or internally
+Surya • Mar 11, 12:25 PM
+Exactly
+Colocated or not...
+Mar 11, 12:27 PM
+Eric Jahn
+Sandeep Dolia
+So We have 2 microservices
+1 Encrollment and the other one is HMISAuth
+Both of them consumer HMISService
+and have succesfully run in 1 server
+I've also run them on seperate server in the same VM
+The POC is done. Now we need to add real stuff.
+And add the factory on top of  them
+Sandeep • Mar 11, 12:30 PM
+Surya Yadavalli
+No, the main goal of this effort is the communication between two of them 
+not just deploying them on same or different boxes
+Surya • Mar 11, 12:31 PM
+Sandeep Dolia
+Communicate between what ?
+Did you mean the Enrollment Microservice and the OAuth Microservice*
+?
+Sandeep • Mar 11, 12:32 PM
+Surya Yadavalli
+Yes.
+Surya • Mar 11, 12:32 PM
+Sandeep Dolia
+For starters you really want the communication between layers which is Enrollment and the HMISService
+Which is established already.
+And once we add authentication we can think about communication between the 2 micro services.
+I think We should start adding your factory and start building endpoints for client table atlest
+This will keep us moving forward and we will have something to show to people.
+brb guys.
+Communicating with the service layer with out a factory
+Sandeep • Mar 11, 12:36 PM
+My thought is that within/intra the very limited microservice itself, it would just be direct method calls.  But the Factory handles colocated (DI) or remote RESTful *inter* microservice communication
+Mar 11, 12:41 PM
+Eric Jahn
+Surya Yadavalli
+Eric , That is correct .
+factory either returns the business service (for a direct call ) or the client component that knows how to make the call RESTFully
+hope the diagram I shared makes it clear . :)
+Surya • Mar 11, 12:48 PM
+cool, we're on the same page
+Mar 11, 12:49 PM
+Eric Jahn
+Sandeep Dolia
+So Surya you just need to add your factory code on top of what we have right now
+I can create a new Controller called a ClientController where I can write an endpoint to perform CRUD on the Client table if we want to work with something real.
+Sandeep • Mar 11, 1:57 PM
+Surya, I have a quick question on your draw.io diagram.
+Mar 11, 2:52 PM
+Eric Jahn
+Surya Yadavalli
+Yes
+Surya • Mar 11, 2:52 PM
+shoot, trying to find it...
+oh, it was email
+ok
+in the diagram, in the service layer, there are gold colored components, and white colored components, 4 of each
+What do the groups of 4 represent?
+I know each vertical dashed line splits one microservice from another...
+Mar 11, 2:56 PM
+Eric Jahn
+Surya Yadavalli
+I just put them there. Essentially , the white colored ones will be as many as the number of micro services we have .
+Surya • Mar 11, 2:57 PM
+oh, I see.  so you're showing the clsutering of the microservices on a single hardware node.
+Mar 11, 2:58 PM
+Eric Jahn
+Surya Yadavalli
+And gold colored ones are our business lAyer components , could be in 10s or 20s
+Surya • Mar 11, 2:59 PM
+and different number on each server hardware instance
+okay, I'll let you finish it, but please add labels
+Mar 11, 3:00 PM
+Eric Jahn
+Surya Yadavalli
+No, unless the service is totally independent like notification , which is on the right most side is the diagram
+Sure , that is only the initial draft . Should be able to add more detail
+Will do that and will share it in wiki .
+Surya • Mar 11, 3:02 PM
+So we have microservices as far as separate endpoints, but they are mostly just monoliths running on each server instance
+and the monoliths are repeated for more scaling?
+Mar 11, 3:05 PM
+Eric Jahn
+Surya Yadavalli
+The only reason is that data is shared
+Surya • Mar 11, 3:05 PM
+I see
+Mar 11, 3:06 PM
+Eric Jahn
+Surya Yadavalli
+So, you get every benefit of a micro service
+Surya • Mar 11, 3:06 PM
+Sandeep Dolia
+The data will still be replicated....
+Sandeep • Mar 11, 3:07 PM
+yeah, for scalability...
+Mar 11, 3:08 PM
+Eric Jahn
+Sandeep Dolia
+yep.
+Sandeep • Mar 11, 3:08 PM
+It just seems to me that we could also split some of the business components so that they are not always clustered all together.  They would all still access the same data...
+Mar 11, 3:09 PM
+Eric Jahn
+Surya Yadavalli
+We can do that .
+Surya • Mar 11, 3:09 PM
+Sandeep Dolia
+Sorry I may be repeating..Just want to understand . We are currently focusing on Intra service communication right ?
+Sandeep • Mar 11, 3:09 PM
+No both, I was talkign about
+Mar 11, 3:10 PM
+Eric Jahn
+Sandeep Dolia
+Agreed with Surya we can do that
+ok
+And the inter service communication can be achived via Factory as per Surya correct ?
+Sandeep • Mar 11, 3:11 PM
+intra is direct, inter colocated is direct, inter noncolocated is REST, right? 
+Mar 11, 3:11 PM
+Eric Jahn
+Surya Yadavalli
+I will list out what makes me think to have one (jar) business layer jar for all the services that are interrelated and get your ideas on that
+Surya • Mar 11, 3:11 PM
+ok
+Mar 11, 3:12 PM
+Eric Jahn
+Sandeep Dolia
+YEs
+Sandeep • Mar 11, 3:12 PM
+I'll be back in a bit, thanks both of you
+Mar 11, 3:12 PM
+Eric Jahn
+Sandeep Dolia
+Intra is direct using the Factory and Inter will be using a REST call
+Again using the factory
+Sandeep • Mar 11, 3:13 PM
+ok
+So if we split out everything into super-small microservices, logically it would all become inter (REST)
+but maybe that won't be efficient or smart to go that far
+Mar 11, 3:15 PM
+Eric Jahn
+Sandeep Dolia
+yes
+we need to group Mircoservices based on their functionality.
+And how dependent each business function is with another.
+Sandeep • Mar 11, 3:16 PM
+Surya Yadavalli
+Eric ,the idea behind having access to business layer directly , as well as via REST is to have that flexibility
+Surya • Mar 11, 3:17 PM
+okay, I got it
+Mar 11, 3:18 PM
+Eric Jahn
+Sandeep Dolia
+And ideally we need to smartly groupd our microservices
+Sandeep • Mar 11, 3:18 PM
+Surya Yadavalli
+So, given how a service is loaded or , how a node is loaded , we can determine how the communication can happen among these services
+We can just have super small micro services , however , we will bounded to use only REST , which is okay but may not be necessary , all the time
+Surya • Mar 11, 3:20 PM
+okay
+Mar 11, 3:20 PM
+Eric Jahn
+Surya Yadavalli
+by setting this up in the dual mode , we can drive the configuration just by flipping a flag at run time
+Makes sense ?
+Surya • Mar 11, 3:21 PM
+yes
+Mar 11, 3:21 PM
+Eric Jahn
+Surya Yadavalli
+notification like services , we know already it is a candidate to live on it's own . Data is not shared as well . And not only HMIS any supporting system can use that . So , it's set up like that
+Surya • Mar 11, 3:23 PM
+Surya Yadavalli
+I have added two new wiki pages 
+https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/HMIS-Detailed-Design---Notes. 
+https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/HMIS-Detailed-Design.
+The design diagram doesn't seem to be clear on the wiki, however, I have included the link to open the design from Google drive. 
+Surya • Mar 12, 4:11 AM
+Surya Yadavalli
+I will start working on implementing this factory design.
+Surya • Mar 12, 4:16 AM
+Surya Yadavalli
+Eric, Also, this Factory design discussions have popped up with my initial write up on what we should set up before implementing actual business APIs. I believe they are the building blocks of the overall application. Can you please take a look at it.  https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/Common-components-across-all-layers-(-Draft-and-Incomplete). Once we agree on the order of priority, I can start work on them as well, in that order.
+Surya • Mar 12, 4:22 AM
