@@ -5,3 +5,5 @@ They are not specifically required by HMIS regulations, but are legally underpin
 When a client implicitly (because a sign was overhead stating they are consenting by using the service, etc.) or explicitly (signs a document, or verbal consent), a "release of information" is recorded within the system.  
 
 The release of information has a time span (a start and end date), a set of agencies or projects to which the release is granted, and any artifacts recording the client consent (scanned documents, voice recordings, etc.).
+
+The release of information is then enforced by access control to the client recorded information.
