@@ -20,7 +20,7 @@ However, if the micro services share the same service module (as in enrollment s
 ===== Please refer to the legend in the design diagram=====
 ----
 '''1. '''
-HTTP(s) Request posted by clients / trusted apps to HMIS APIs. Both XML/JSON requests are supported
+HTTP(s) Request posted by clients / trusted apps to [HMIS APIs](https://anypoint.mulesoft.com/apiplatform/hmis-api/#/portals/apis/7105/versions/7150/pages/5740). Both XML/JSON requests are supported
 
 ----
 '''2. '''
