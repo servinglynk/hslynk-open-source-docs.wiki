@@ -5,11 +5,11 @@ The Data Warehouse stores and shares out client and project data using the APIs.
  * [Vendor Neutral HMIS API](https://anypoint.mulesoft.com/apiplatform/hmis-api/#/portals/apis/7105/versions/7150/pages/5740) 
    * CRUD methods for all HMIS Logical Model types
  * [Open HMIS Data Warehouse API](https://anypoint.mulesoft.com/apiplatform/hmis-api/#/portals/apis/17340/versions/18531/pages/31918)
-   * bed management
-   * release of information
-   * report request
-   * user management
-   * access control management
+    * bed management
+    * release of information
+    * report request
+    * user management
+    * access control management
 * [HMIS Logical Model](http://www.hudhdx.info/Resources/Vendors/4_0/HMIS_Logical_Model.pdf)
 * [Server Side Detail including Access Control](https://docs.google.com/document/d/1uo-Lb753ChwSrwX9RPKC_TZaa5HBMoAiIks2PUZ1UBs/edit?usp=sharing) (Google Doc to be versioned in this repository)
 * [Business Process Model](http://hmisflow.s3data.com/#list) (Bizagi BPMN model versioned in this repository) 
