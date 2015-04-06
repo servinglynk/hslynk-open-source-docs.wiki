@@ -1,4 +1,4 @@
-* [Overall System Requirements](https://docs.google.com/spreadsheets/d/1UEtWNQEhKeNQNpiK0jfLKH4FRFKsuT8pgKUO1ZenmPQ/edit?usp=sharing) (Google Sheet to be versioned in this repository)
+#  [Overall System Requirements](https://docs.google.com/spreadsheets/d/1UEtWNQEhKeNQNpiK0jfLKH4FRFKsuT8pgKUO1ZenmPQ/edit?usp=sharing) (Google Sheet to be versioned in this repository)
 * [Vendor Neutral HMIS API](https://anypoint.mulesoft.com/apiplatform/hmis-api/#/portals/apis/7105/versions/7150/pages/5740)
 * [HMIS Logical Model](http://www.hudhdx.info/Resources/Vendors/4_0/HMIS_Logical_Model.pdf)
 * [Server Side Detail including Access Control](https://docs.google.com/document/d/1uo-Lb753ChwSrwX9RPKC_TZaa5HBMoAiIks2PUZ1UBs/edit?usp=sharing) (Google Doc to be versioned in this repository)
@@ -17,6 +17,10 @@
 * [Release of Information](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/Release-Of-Information-Requirements) (not a HUD Requirement, but that comes from the community, when service providers want to share records with each other to improve service delivery, or for analysis/research purposes)
   * Example [form](http://www.ctagroup.org/wp-content/uploads/Santa-Cruz-Release-of-Information.pdf)
 * Bed Inventory Tracking see [Google Requirements Doc](https://docs.google.com/a/ejahn.net/document/d/1uo-Lb753ChwSrwX9RPKC_TZaa5HBMoAiIks2PUZ1UBs/edit#heading=h.ddn5w8x102q1) on this topic
+
+# Data Mart Requirements
+The Data Mart is the functionality of the project whereby data (both client and project records) are obfuscated and published for paid access or for open data access, depending on the arrangement.  The Data Mart, just like the overall project, can be installed and run standalone, or on the SaaS hosted by ServingLynk.
+
 
 
 
