@@ -1,9 +1,10 @@
 #  Data Warehouse Requirements
 The Data Warehouse stores and shares out client and project data using the APIs.  The Data Mart is a subproject of the overall Data Warehouse project, whereby the client and project data are published in a deidentified/obfuscated fashion, so client confidentiality is not compromised.
 * [Overall System Requirements](https://docs.google.com/spreadsheets/d/1UEtWNQEhKeNQNpiK0jfLKH4FRFKsuT8pgKUO1ZenmPQ/edit?usp=sharing) (Google Sheet to be versioned in this repository)
-* [Vendor Neutral HMIS API](https://anypoint.mulesoft.com/apiplatform/hmis-api/#/portals/apis/7105/versions/7150/pages/5740)
+* APIs [Portal](https://anypoint.mulesoft.com/apiplatform/hmis-api/#/portals)
+ * [Vendor Neutral HMIS API](https://anypoint.mulesoft.com/apiplatform/hmis-api/#/portals/apis/7105/versions/7150/pages/5740) 
   * CRUD methods for all HMIS Logical Model types
-* [Open HMIS Data Warehouse API](https://anypoint.mulesoft.com/apiplatform/hmis-api/#/portals/apis/17340/versions/18531/pages/31918)
+ * [Open HMIS Data Warehouse API](https://anypoint.mulesoft.com/apiplatform/hmis-api/#/portals/apis/17340/versions/18531/pages/31918)
   * bed management
   * release of information
   * report request
