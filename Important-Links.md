@@ -4,6 +4,4 @@
 
 [Live Environment](http://52.10.66.47:8080/enrollment/)
 
-[Data Model Documentation](http://52.10.66.47:8080/dbdocs/)
-
 [Hadoop Environment](http://52.11.120.223:8080/#/login)
