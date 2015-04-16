@@ -1,3 +1,9 @@
 * [Tomcat on Amazon EC2](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/HMIS---Tomcat-on-Amazon-EC2)
 * [PoC Communication between Microservices](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/POC---Communication-between-Micro-Services)
 * [Jenkins for HMIS](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/Jenkins-for-HMIS)
+
+## Environments Quick links
+* [Jenkins](http://52.10.63.111:8080/)
+* [Nexus](http://52.11.107.101:8080/nexus/index.html#welcome)
+* [Live Environment](http://52.10.66.47:8080/enrollment/)
+* [Hadoop Environment](http://52.11.120.223:8080/#/login)
