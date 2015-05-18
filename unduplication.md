@@ -1,4 +1,4 @@
-When a report (APR/AHAR) is run, we have to report unduplicated counts of clients.  If all the unduplication must be done for every report, that is going to be tedious and time consuming.  But if the unduplication is done constantly (as a separate microservice?), the duplicates will have already been located and give the dame global client id. 
+When a report (APR/AHAR) is run, we have to report unduplicated counts of clients.  If all the unduplication must be done for every report, that is going to be tedious and time consuming.  But if the unduplication is done constantly (as a separate microservice?), the duplicates will have already been located and give the same global client id. 
 
 Duplicates mainly arise because there are many agencies in the system.  They may or may not share data with each other.
 So, for all they know, they think they are adding a new client, when it's already in the system. 
