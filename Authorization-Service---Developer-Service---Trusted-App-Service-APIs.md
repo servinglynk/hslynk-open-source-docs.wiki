@@ -1,4 +1,6 @@
-	//OAUTH
+	*Note: moved to https://anypoint.mulesoft.com/apiplatform/hmis-api/#/portals/organizations/1d2d1eb1-46af-4ee8-aa04-bd79ed2764a3/apis/17340/versions/18531 
+
+        //OAUTH
 	GET /authorization/authorize
 	GET /authorization/{clientId}/consentmessages	  	
 	POST /authorization/revocations
