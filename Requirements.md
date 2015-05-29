@@ -32,12 +32,12 @@ The Data Warehouse stores and shares out client and project data using the APIs.
 * [Release of Information](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/Release-Of-Information-Requirements) (not a HUD Requirement, but that comes from the community, when service providers want to share records with each other to improve service delivery, or for analysis/research purposes)
   * Example [form](http://www.ctagroup.org/wp-content/uploads/Santa-Cruz-Release-of-Information.pdf)
 * Bed Inventory Tracking see [Google Requirements Doc](https://docs.google.com/a/ejahn.net/document/d/1uo-Lb753ChwSrwX9RPKC_TZaa5HBMoAiIks2PUZ1UBs/edit#heading=h.ddn5w8x102q1) on this topic
+* ****NEW**** [System Performance Report](https://www.hudexchange.info/resource/4483/system-performance-measures-tools/)
 
 ## Data Mart Requirements
 The Data Mart is the functionality of the project whereby data (both client and project records) are obfuscated and published for paid access or for open data access, depending on the arrangement.  The Data Mart, just like the overall project, can be installed and run standalone, or on the SaaS hosted by ServingLynk.
  * we could use an API Gateway like 3scale.com to quickly enable monetization of the datamart API
  * [Data Mart API](https://anypoint.mulesoft.com/apiplatform/hmis-api/#/portals/apis/17343/versions/18534/pages/31923)
-
 
 
 
