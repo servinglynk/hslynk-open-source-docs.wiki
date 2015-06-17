@@ -34,8 +34,13 @@ The Data Warehouse stores and shares out client and project data using the APIs.
 * Bed Inventory Tracking see [Google Requirements Doc](https://docs.google.com/a/ejahn.net/document/d/1uo-Lb753ChwSrwX9RPKC_TZaa5HBMoAiIks2PUZ1UBs/edit#heading=h.ddn5w8x102q1) on this topic
 * ****NEW**** [System Performance Report](https://www.hudexchange.info/resource/4483/system-performance-measures-tools/)
 
-## Data Mart Requirements
-The Data Mart is the functionality of the project whereby data (both client and project records) are obfuscated and published for paid access or for open data access, depending on the arrangement.  The Data Mart, just like the overall project, can be installed and run standalone, or on the SaaS hosted by ServingLynk.
+## CTA Data Mart
+ * Upload of HUD? XML 3.0 or 4.0?  [need to verify]
+ * Unduplication of records and import
+ * storage in HBase for analysis by Tableau
+
+## Self-Serve Data Mart Requirements
+The self-service Data Mart is the functionality of the project whereby data (both client and project records) are obfuscated and published for paid access or for open data access, depending on the arrangement.  It is the future direction that CTA and others wish to go with this project.  The Data Mart, just like the overall project, can be installed and run standalone, or on the SaaS hosted by ServingLynk.
  * we could use an API Gateway like 3scale.com to quickly enable monetization of the datamart API
  * [Data Mart API](https://anypoint.mulesoft.com/apiplatform/hmis-api/#/portals/apis/17343/versions/18534/pages/31923)
 
