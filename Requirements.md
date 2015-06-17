@@ -12,6 +12,7 @@ The Data Warehouse stores and shares out client and project data using the APIs.
     * access control management
 * [HMIS Logical Model](http://www.hudhdx.info/Resources/Vendors/4_0/HMIS_Logical_Model.pdf)
 * [Server Side Detail including Access Control](https://docs.google.com/document/d/1uo-Lb753ChwSrwX9RPKC_TZaa5HBMoAiIks2PUZ1UBs/edit?usp=sharing) (Google Doc to be versioned in this repository)
+    * [unduplication](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/unduplication-of-incoming-new-client-records)
 * [Business Process Model](http://hmisflow.s3data.com/#list) (Bizagi BPMN model versioned in this repository) 
 * [Data Requirements](https://docs.google.com/spreadsheets/d/1ZQrmBSWVghO_s9RH1AGRp44npfqblsU64CyobCkJ_Wc/edit?usp=sharing) from Dept. of Housing and Urban Development (Google Sheet to be versioned in this repository)
 * [Use of Big Data](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/Big-Data-within-the-Open-HMIS-Data-Warehouse-Project)
@@ -43,7 +44,6 @@ The Data Warehouse stores and shares out client and project data using the APIs.
 The self-service Data Mart is the functionality of the project whereby data (both client and project records) are obfuscated and published for paid access or for open data access, depending on the arrangement.  It is the future direction that CTA and others wish to go with this project.  The Data Mart, just like the overall project, can be installed and run standalone, or on the SaaS hosted by ServingLynk.
  * we could use an API Gateway like 3scale.com to quickly enable monetization of the datamart API
  * [Data Mart API](https://anypoint.mulesoft.com/apiplatform/hmis-api/#/portals/apis/17343/versions/18534/pages/31923)
-
 
 
 
