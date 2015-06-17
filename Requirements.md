@@ -35,9 +35,9 @@ The Data Warehouse stores and shares out client and project data using the APIs.
 * ****NEW**** [System Performance Report](https://www.hudexchange.info/resource/4483/system-performance-measures-tools/)
 
 ## CTA Data Mart
- * Upload of HUD? XML 3.0 or 4.0?  [need to verify]
+ * Upload of HUD? XML 3.0 or 4.0?  [need to verify] after authentication
  * Unduplication of records and import
- * storage in HBase for analysis by Tableau
+ * Storage in HBase for analysis by Tableau as Data Source
 
 ## Self-Serve Data Mart Requirements
 The self-service Data Mart is the functionality of the project whereby data (both client and project records) are obfuscated and published for paid access or for open data access, depending on the arrangement.  It is the future direction that CTA and others wish to go with this project.  The Data Mart, just like the overall project, can be installed and run standalone, or on the SaaS hosted by ServingLynk.
