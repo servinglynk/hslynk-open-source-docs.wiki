@@ -48,7 +48,7 @@ Password :**9fd3Aty43pW**
 ### MS SQL Server Information 
 ![](https://raw.githubusercontent.com/servinglynk/OpenHMISDataWarehouse/master/doc/SQLServer.png?token=AKParEzjy9N9Hm5Y2ZjZtIH1O2DitT03ks5VpJyzwA%3D%3D)
 
-### Connect to Tableau server
+### Connecting to Tableau server
 URL : http://ec2-52-7-247-106.compute-1.amazonaws.com
 
 * admin/hm!sprojects
@@ -56,7 +56,7 @@ URL : http://ec2-52-7-247-106.compute-1.amazonaws.com
 * CTAAdmin/testing1
 * CTAPublisher/testing1
 
-Cloud SQL server (for data source creation from Tableau desktop)
-*Host Name:   datamart.cvvhlvb3ryja.us-west-2.rds.amazonaws.com:1433
-*User name : datamart
-*Password : datamart1234
+### Cloud SQL server (for data source creation from Tableau desktop)
+* Host Name:   datamart.cvvhlvb3ryja.us-west-2.rds.amazonaws.com:1433
+* User name : datamart
+* Password : datamart1234
