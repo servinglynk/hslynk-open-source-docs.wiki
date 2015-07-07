@@ -43,8 +43,7 @@ Instance type :m4.2xlarge
 Domain\ username : **WIN-8C1CJNRHGGR\Administrator** 
 Password :**9fd3Aty43pW**
 * Port on which Tableau server is running : **80**
+![](https://raw.githubusercontent.com/servinglynk/OpenHMISDataWarehouse/master/doc/Tableau_Instance.png?token=AKParPHSSojGzjUZKF_rD56LB8Iw8NuXks5VpJ1OwA%3D%3D)
 
 ### MS SQL Server Information 
-
-
-
+![](https://raw.githubusercontent.com/servinglynk/OpenHMISDataWarehouse/master/doc/SQLServer.png?token=AKParEzjy9N9Hm5Y2ZjZtIH1O2DitT03ks5VpJyzwA%3D%3D)
