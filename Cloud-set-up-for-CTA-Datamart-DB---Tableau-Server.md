@@ -41,7 +41,7 @@ Instance type :m4.2xlarge
 * Installation Location on Ec2 instance : C:\Program Files\Tableau\Tableau Server
 * Windows Account (Tableau needs a windows account to run as) : 
 Domain\ username : **WIN-8C1CJNRHGGR\Administrator** 
-Password :**9fd3Aty43pW**
+Password :
 * Port on which Tableau server is running : **80**
 ![](https://raw.githubusercontent.com/servinglynk/OpenHMISDataWarehouse/master/doc/Tableau_Instance.png?token=AKParPHSSojGzjUZKF_rD56LB8Iw8NuXks5VpJ1OwA%3D%3D)
 
