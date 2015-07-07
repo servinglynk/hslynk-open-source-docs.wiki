@@ -45,7 +45,11 @@ Password :**9fd3Aty43pW**
 * Port on which Tableau server is running : **80**
 ![](https://raw.githubusercontent.com/servinglynk/OpenHMISDataWarehouse/master/doc/Tableau_Instance.png?token=AKParPHSSojGzjUZKF_rD56LB8Iw8NuXks5VpJ1OwA%3D%3D)
 
-### MS SQL Server Information 
+### Cloud MS SQL Server Information 
+* Host Name:   datamart.cvvhlvb3ryja.us-west-2.rds.amazonaws.com:1433
+* User name : datamart
+* Password : datamart1234
+
 ![](https://raw.githubusercontent.com/servinglynk/OpenHMISDataWarehouse/master/doc/SQLServer.png?token=AKParEzjy9N9Hm5Y2ZjZtIH1O2DitT03ks5VpJyzwA%3D%3D)
 
 ### Connecting to Tableau server
@@ -55,8 +59,3 @@ URL : http://ec2-52-7-247-106.compute-1.amazonaws.com
 * mogburn/testing1
 * CTAAdmin/testing1
 * CTAPublisher/testing1
-
-### Cloud SQL server (for data source creation from Tableau desktop)
-* Host Name:   datamart.cvvhlvb3ryja.us-west-2.rds.amazonaws.com:1433
-* User name : datamart
-* Password : datamart1234
