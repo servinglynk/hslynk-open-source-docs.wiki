@@ -11,9 +11,11 @@
 
 ### Creating a new data source
 * From Tableau Desktop, select MS SQL Server from the connect menu.
+![](https://raw.githubusercontent.com/servinglynk/OpenHMISDataWarehouse/master/doc/8.png?token=AKParH6vbAKuJu98BrMed2olHvHr8btIks5VpeVXwA%3D%3D)
 DB host name : datamart.cvvhlvb3ryja.us-west-2.rds.amazonaws.com
 username : datamart
 * From the "Data" Menu , choose New Data source
-
+![](https://raw.githubusercontent.com/servinglynk/OpenHMISDataWarehouse/master/doc/10.png?token=AKParAInPn3EC_u9qRg-Effr6A2BbU8zks5VpeWlwA%3D%3D)
 * In the Datasource screen, from the database drop down, choose the option **datamart** 
-You should see list of entities available from the DB.
+You should see list of entities available from the DB 
+![](https://raw.githubusercontent.com/servinglynk/OpenHMISDataWarehouse/master/doc/9.png?token=AKParOWfhw9Y9dRdGSc5DUkqw7Lj3m2vks5VpeXBwA%3D%3D)
