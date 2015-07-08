@@ -8,3 +8,12 @@
 
 * You can drag / drop / filter /join the entities for the reports. Here is a sample Client report (published on server now).
 ![](https://raw.githubusercontent.com/servinglynk/OpenHMISDataWarehouse/master/doc/4.png?token=AKParIub1m5GpiRz7KPX9Juy3urYhI8dks5VpX-wwA%3D%3D)
+
+### Creating a new data source
+* From Tableau Desktop, select MS SQL Server from the connect menu.
+DB host name : datamart.cvvhlvb3ryja.us-west-2.rds.amazonaws.com
+username : datamart
+* From the "Data" Menu , choose New Data source
+
+* In the Datasource screen, from the database drop down, choose the option **datamart** 
+You should see list of entities available from the DB.
