@@ -26,7 +26,8 @@ The Data Warehouse stores and shares out client and project data using the APIs.
   * [AHAR XML Sample Instance](http://www.hudhdx.info/Resources/Vendors/ahar/2_0_3/eAHAR_Instance.xml)
   * [APR Guidebook - CoC](https://www.hudexchange.info/resource/1194/e-snaps-apr-guidebook-for-hmis/)
   * [APR Guidebook - HMIS Dedicated Projects](https://www.hudexchange.info/resource/1194/e-snaps-apr-guidebook-for-hmis/)
-  * [APR/ESG CAPER Report Specs (updated for 2014 Data Standards)](https://www.hudexchange.info/resource/1223/coc-apr-programming-specifications/) [(updated again in June 2015)](OpenHMISDataWarehouse/doc/HUD+APR+and+ESG+Programming+Specifications.docx)
+  * [APR/ESG CAPER Report Specs (updated for 2014 Data Standards)](https://www.hudexchange.info/resource/1223/coc-apr-programming-specifications/) [(updated again in July 2015)](OpenHMISDataWarehouse/doc/HUD+APR+and+ESG+Programming+Specifications.docx)
+* [ESG CAPER CSV Export Specs](OpenHMISDataWarehouse/doc/ESG+CAPER+CSV+Requirements.pdf)
   * [APR Entering Data into HUD Site](https://www.hudexchange.info/resources/documents/e-snaps-CoC-APR-Guidebook-for-CoC-Grant-Funded-Programs.pdf)
   * [APR example - Indianapolis] (http://indycoc.org/wp-content/uploads/2014/04/chip-hmis-apr-for-year-end-8-1-12-7-31-13.pdf)
   * [Video Tutorial - older](https://www.hudexchange.info/resource/coc-apr/index_scale.html)
@@ -47,5 +48,4 @@ The Data Warehouse stores and shares out client and project data using the APIs.
 The self-service Data Mart is the functionality of the project whereby data (both client and project records) are obfuscated and published for paid access or for open data access, depending on the arrangement.  It is the future direction that CTA and others wish to go with this project.  The Data Mart, just like the overall project, can be installed and run standalone, or on the SaaS hosted by ServingLynk.
  * we could use an API Gateway like 3scale.com to quickly enable monetization of the datamart API
  * [Data Mart API](https://anypoint.mulesoft.com/apiplatform/hmis-api/#/portals/apis/17343/versions/18534/pages/31923)
-
 
