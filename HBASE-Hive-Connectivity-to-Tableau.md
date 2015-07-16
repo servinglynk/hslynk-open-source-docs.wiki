@@ -14,7 +14,8 @@ Step 3: Click "Install"
 <br/>
 ![Step 3](https://github.com/servinglynk/OpenHMISDataWarehouse/blob/master/doc/Hadoop-3.png)
 <br/>
-Step 4: Click "More Servers..." and "Other DAtabases(ODBC)"
+The driver installation is completed.
+Step 4: Now open Tableau 9.0 Desktop and Click on "More Servers..." and "Other DAtabases(ODBC)"
 <br/>
 ![Step 4](https://github.com/servinglynk/OpenHMISDataWarehouse/blob/master/doc/Hadoop-4.png)
 <br/>
