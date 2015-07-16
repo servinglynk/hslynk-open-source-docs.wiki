@@ -1,4 +1,4 @@
-Step 1: Install the Hive connector for Tableau from.
+###  Install the Hive connector for Tableau from the below site.
 http://www.cloudera.com/content/cloudera/en/downloads/connectors/hive/odbc/hive-odbc-v2-5-12.html
 Once the Hadoop/Hive driver is downloaded you need to run the setup.
 <br/>
