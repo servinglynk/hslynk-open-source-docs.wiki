@@ -26,6 +26,7 @@ The driver installation is completed.
 ![Step 5](https://github.com/servinglynk/OpenHMISDataWarehouse/blob/master/doc/Hadoop-5.png)
 <br/>
 6. Provide the host name as ec2-52-27-63-94.us-west-2.compute.amazonaws.com and all other values are already in the screen shot below. You can click on "Test" to test the connection and then click "Ok".
+Username and password will be shared via a separate spread sheet.
 <br/>
 ![Step 6](https://github.com/servinglynk/OpenHMISDataWarehouse/blob/master/doc/Hadoop-6.png)
 <br/>
