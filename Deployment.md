@@ -8,3 +8,4 @@
 * [Live Environment](http://52.10.66.47:8080/enrollment/)
 * [Hadoop Environment](http://52.11.120.223:8080/#/login)
 * [HBASE/Hive Connectivity to Tableau]
+* [Open EMPI Environment] https://github.com/servinglynk/open-hmis-data-warehouse/wiki/Open-EMPI-for-HMIS
