@@ -39,6 +39,7 @@ The Data Warehouse stores and shares out client and project data using the APIs.
   * Example [form](http://www.ctagroup.org/wp-content/uploads/Santa-Cruz-Release-of-Information.pdf)
 * Bed Inventory Tracking see [Google Requirements Doc](https://docs.google.com/a/ejahn.net/document/d/1uo-Lb753ChwSrwX9RPKC_TZaa5HBMoAiIks2PUZ1UBs/edit#heading=h.ddn5w8x102q1) on this topic
 * ****NEW**** [System Performance Report](https://www.hudexchange.info/resource/4483/system-performance-measures-tools/)
+* [SSVF Export VA Data Guide](https://www.va.gov/HOMELESS/ssvf/docs/VA_Data_Guide_FY2015_September_2014.pdf)
 
 ## CTA Data Mart
  * Upload of HUD? XML 3.0 or 4.0?  [need to verify] after authentication
