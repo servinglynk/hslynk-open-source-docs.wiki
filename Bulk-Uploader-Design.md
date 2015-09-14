@@ -20,5 +20,3 @@ The HMIS bulk uploader process is designed to be fault tolerant. Typically when 
 * Data is hydrated into the "Staging" schema, where the dedup logic of clients really occur.
 * Each HMIS table has an Export_ID associated with it which makes rolling back very easy for a bulk upload if errors were encountered.
 * Typically a bulk upload may require multiple iteration of upload depending on the quality of the data and hence having a "Staging" schema where we stage the data before passing it to the "Live" environment often keeps the data in the "Live" schema clean. 
-
-## Conclusion
