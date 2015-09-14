@@ -9,6 +9,7 @@ Once the data has reached the "Live" schema it will then be synced via Sync Proc
 Files --FTP-->FTP Server(Ec2 Instance)--Worker-->Staging Schema--Worker--->Live Schema--Sync--->HBASE
 ## Bulk Upload Stages
 * kkkjkjhjh
+
 ## Bulk Upload Staging & Validations
 The HMIS bulk uploader process is designed to be fault tolerant. Typically when systems get data from external users or applications via FTP, it is possible that there may be various abnormalities with the data.Hence the data needs to staged and validated before processing the data.
 * Duplicate file validation, the process is terminated immediately when a duplicate file is received.
