@@ -1,4 +1,5 @@
 ### User Authorization Workflow
+![](https://raw.githubusercontent.com/servinglynk/open-hmis-data-warehouse/master/doc/HMIS_Authorization.png)
 
 ### Introduction to Access Control
 Access control in HMIS is determined at various layers / levels. As access to data (entities) is controlled via APIs, access to HMIS data is determined based on the access to the APIs.
