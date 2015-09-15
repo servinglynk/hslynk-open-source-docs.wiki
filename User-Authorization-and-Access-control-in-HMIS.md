@@ -19,3 +19,11 @@ Access to specific API can be determined based on Profile and then based on the 
 In HMIS role level access is used to provide access at Record / entity rules. While profiles / permission sets deals with object level access (via POST / GET / DELETE / PUT API) - Record level access can be set up using roles.  A set of records (for instance enrollments) can be shared from organization to another organization (to a specific role using Sharing Rule API).
 
 ![](https://raw.githubusercontent.com/servinglynk/open-hmis-data-warehouse/master/doc/ACL.PNG)
+
+### List of tables for ACL
+* hmis_profile
+* hmis_profile_acl
+* hmis_permission_set
+* hmis_permission_set_acl
+* hmis_user_permission_set_acl
+* hmis_sharing_rule
