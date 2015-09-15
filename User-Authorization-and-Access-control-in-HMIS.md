@@ -1,3 +1,5 @@
+### User Authorization Workflow
+
 ### Introduction to Access Control
 Access control in HMIS is determined at various layers / levels. As access to data (entities) is controlled via APIs, access to HMIS data is determined based on the access to the APIs.
 
