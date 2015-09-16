@@ -1,7 +1,9 @@
 #  Data Warehouse Requirements
 The Data Warehouse stores and shares out client and project data using the APIs.  The Data Mart is a subproject of the overall Data Warehouse project, whereby the client and project data are published in a deidentified/obfuscated fashion, so client confidentiality is not compromised.
 
-## [Overall System Requirements](https://docs.google.com/spreadsheets/d/1UEtWNQEhKeNQNpiK0jfLKH4FRFKsuT8pgKUO1ZenmPQ/edit?usp=sharing) (Google Sheet to be versioned in this repository)
+## [Overall System Requirements](https://docs.google.com/spreadsheets/d/1UEtWNQEhKeNQNpiK0jfLKH4FRFKsuT8pgKUO1ZenmPQ/edit?usp=sharing) 
+
+(Google Sheet to be versioned in this repository)
 * APIs [Portal](https://anypoint.mulesoft.com/apiplatform/hmis-api/#/portals)
  * [Vendor Neutral HMIS API](https://anypoint.mulesoft.com/apiplatform/hmis-api/#/portals/apis/7105/versions/7150/pages/5740) 
    * CRUD methods for all HMIS Logical Model types
@@ -11,7 +13,6 @@ The Data Warehouse stores and shares out client and project data using the APIs.
     * report request
     * user management
     * access control management
-* [HMIS Logical Model](http://www.hudhdx.info/Resources/Vendors/4_0/HMIS_Logical_Model.pdf)
 * [Server Side Detail including Access Control](https://docs.google.com/document/d/1uo-Lb753ChwSrwX9RPKC_TZaa5HBMoAiIks2PUZ1UBs/edit?usp=sharing) (Google Doc to be versioned in this repository)
     * [general non-official recommendations from HUD Technical Assistance](https://github.com/servinglynk/OpenHMISDataWarehouse/blob/master/doc/Data%20Integrity%20Priority%20Workplan%20Recommendation_Final.pdf)
     * [unduplication](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/unduplication-of-new-client-records)
@@ -22,9 +23,10 @@ The Data Warehouse stores and shares out client and project data using the APIs.
 * [Use of Big Data](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/Big-Data-within-the-Open-HMIS-Data-Warehouse-Project)
 
 ## HMIS Requirements
-
+* [HMIS Logical Model](http://www.hudhdx.info/Resources/Vendors/4_0/HMIS_Logical_Model.pdf)
 * [Unduplication](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/unduplication)
 * [Release of Information](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/Release-Of-Information-Requirements) (not a HUD Requirement, but that comes from the community, when service providers want to share records with each other to improve service delivery, or for analysis/research purposes)
+  * Example [form](http://www.ctagroup.org/wp-content/uploads/Santa-Cruz-Release-of-Information.pdf)
 * [Glossary of HMIS Terms - May 2015, 2.1](https://www.hudexchange.info/resources/documents/HMIS-Standard-Reporting-Terminology-Glossary.pdf)
 ### Reporting Requirements
     
@@ -55,10 +57,11 @@ The Data Warehouse stores and shares out client and project data using the APIs.
 
 #### Other Reports
     
-  * [Runaway and Homeless Youth - Performance Progress Report (RHYMIS PPR)](http://www.acf.hhs.gov/programs/fysb/resource/rhy-ppr)  Received 3/3/2015: "From a conversation this morning with Javier, communities are still waiting on the requirements from HUD/FYSB. RHYMIS reporting won't be done until October 2015. Family and Youth Services Bureau will start testing this summer and have the requirements and hopefully report ready for October."
-  * Example [form](http://www.ctagroup.org/wp-content/uploads/Santa-Cruz-Release-of-Information.pdf)
-* Bed Inventory Tracking see [Google Requirements Doc](https://docs.google.com/a/ejahn.net/document/d/1uo-Lb753ChwSrwX9RPKC_TZaa5HBMoAiIks2PUZ1UBs/edit#heading=h.ddn5w8x102q1) on this topic
-* ****NEW**** [System Performance Report](https://www.hudexchange.info/resource/4483/system-performance-measures-tools/)
+1. [Runaway and Homeless Youth - Performance Progress Report (RHYMIS PPR)](http://www.acf.hhs.gov/programs/fysb/resource/rhy-ppr)  Received 3/3/2015: "From a conversation this morning with Javier, communities are still waiting on the requirements from HUD/FYSB. RHYMIS reporting won't be done until October 2015. Family and Youth Services Bureau will start testing this summer and have the requirements and hopefully report ready for October."
+  
+1. Bed Inventory Tracking see [Google Requirements Doc](https://docs.google.com/a/ejahn.net/document/d/1uo-Lb753ChwSrwX9RPKC_TZaa5HBMoAiIks2PUZ1UBs/edit#heading=h.ddn5w8x102q1) on this topic
+
+1. [System Performance Report](https://www.hudexchange.info/resource/4483/system-performance-measures-tools/)
 
 ## CTA Data Mart
  * Upload of HUD? XML 3.0 or 4.0?  [need to verify] after authentication
@@ -66,6 +69,7 @@ The Data Warehouse stores and shares out client and project data using the APIs.
  * Storage in HBase for analysis by Tableau as Data Source
 
 ## Self-Serve Data Mart Requirements
+
 The self-service Data Mart is the functionality of the project whereby data (both client and project records) are obfuscated and published for paid access or for open data access, depending on the arrangement.  It is the future direction that CTA and others wish to go with this project.  The Data Mart, just like the overall project, can be installed and run standalone, or on the SaaS hosted by ServingLynk.
  * we could use an API Gateway like 3scale.com to quickly enable monetization of the datamart API
  * [Data Mart API](https://anypoint.mulesoft.com/apiplatform/hmis-api/#/portals/apis/17343/versions/18534/pages/31923)
