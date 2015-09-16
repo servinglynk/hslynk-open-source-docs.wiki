@@ -23,7 +23,7 @@ The Data Warehouse stores and shares out client and project data using the APIs.
 * [Release of Information](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/Release-Of-Information-Requirements) (not a HUD Requirement, but that comes from the community, when service providers want to share records with each other to improve service delivery, or for analysis/research purposes)
 * [Glossary of HMIS Terms - May 2015, 2.1](https://www.hudexchange.info/resources/documents/HMIS-Standard-Reporting-Terminology-Glossary.pdf)
 * Reporting Requirements
-    *Critical HUD Reports
+    * Critical HUD Reports
       * AHAR Report 
           * [AHAR Report Requirements-Pseudocode expected soon from HUD](https://www.hudexchange.info/resources/documents/Introductory-Guide-to-the-2014-AHAR.pdf)
           * [AHAR XML Schema for optional XML submission to HUD](http://www.hudhdx.info/Resources/Vendors/ahar/2_0_3/HUD_HMIS_AHAR_2_0_3.xsd) Received 3/9/2015 from HUD: "When the AHAR is redone for next year, HUD will release programming specifications.  There are none currently."
