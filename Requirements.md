@@ -23,22 +23,22 @@ The Data Warehouse stores and shares out client and project data using the APIs.
 * [Release of Information](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/Release-Of-Information-Requirements) (not a HUD Requirement, but that comes from the community, when service providers want to share records with each other to improve service delivery, or for analysis/research purposes)
 * [Glossary of HMIS Terms - May 2015, 2.1](https://www.hudexchange.info/resources/documents/HMIS-Standard-Reporting-Terminology-Glossary.pdf)
 * Reporting Requirements
-  *Critical HUD Reports
-    * AHAR Report 
-        * [AHAR Report Requirements-Pseudocode expected soon from HUD](https://www.hudexchange.info/resources/documents/Introductory-Guide-to-the-2014-AHAR.pdf)
-        * [AHAR XML Schema for optional XML submission to HUD](http://www.hudhdx.info/Resources/Vendors/ahar/2_0_3/HUD_HMIS_AHAR_2_0_3.xsd) Received 3/9/2015 from HUD: "When the AHAR is redone for next year, HUD will release programming specifications.  There are none currently."
-        * [AHAR XML Sample Instance](http://www.hudhdx.info/Resources/Vendors/ahar/2_0_3/eAHAR_Instance.xml)
-    * APR
-        * [APR Guidebook - CoC](https://www.hudexchange.info/resources/documents/e-snaps-CoC-APR-Guidebook-for-CoC-Grant-Funded-Programs.pdf)
-        * [APR Guidebook - HMIS Dedicated Projects](https://www.hudexchange.info/resource/1194/e-snaps-apr-guidebook-for-hmis/)
-        * [APR/ESG CAPER Report Specs (updated for 2014 Data Standards, version 1.3 released in Sept 2015)](https://github.com/servinglynk/open-hmis-data-warehouse/blob/master/doc/HUD%2BAPR%2Band%2BESG%2BProgramming%2BSpecifications.pdf)
-            * "The CoC - APR referenced in this document is expected to be available for use by HMIS users on October 1, 2015.  As in previous APR updates, the e-snaps system (HUD’s portal for APR data entry/submission) will be coordinated to coincide with the HMIS APR release.  When that occurs, all old APR versions should be retired from the HMIS and replaced with this new APR.  No other versions will be accepted via e-snaps."
-        * [ESG CAPER CSV Export Specs v1.1, July 31, 2015 - to be used for reporting starting October 1, 2015](https://github.com/servinglynk/open-hmis-data-warehouse/blob/master/doc/ESG%2BCAPER%2BCSV%2BRequirements.pdf)
-            * "Beginning October 1, 2015 eCart is required to be used to report on the Emergency Solutions Grant as the jurisdiction’s annual report is due.  Recipients must collect from each subrecipient an ESG CAPER report in the prescribed CSV format generated from their HMIS data on each project funded by ESG."
-            * Here is the [ECart tool](https://github.com/servinglynk/open-hmis-data-warehouse/blob/master/doc/ECART%2BImport%2BTool.xlsm) you feed the ESG CAPER CSV export into 
-        * [APR Entering Data into HUD Site - may be a little dated](https://www.hudexchange.info/resources/documents/e-snaps-CoC-APR-Guidebook-for-CoC-Grant-Funded-Programs.pdf)
-        * [APR example - Indianapolis (this may be a little out-of-date, since there have been programming changes))] (http://indycoc.org/wp-content/uploads/2014/04/chip-hmis-apr-for-year-end-8-1-12-7-31-13.pdf)
-        * [Video Tutorial - older](https://www.hudexchange.info/resource/coc-apr/index_scale.html)
+    *Critical HUD Reports
+      * AHAR Report 
+          * [AHAR Report Requirements-Pseudocode expected soon from HUD](https://www.hudexchange.info/resources/documents/Introductory-Guide-to-the-2014-AHAR.pdf)
+          * [AHAR XML Schema for optional XML submission to HUD](http://www.hudhdx.info/Resources/Vendors/ahar/2_0_3/HUD_HMIS_AHAR_2_0_3.xsd) Received 3/9/2015 from HUD: "When the AHAR is redone for next year, HUD will release programming specifications.  There are none currently."
+          * [AHAR XML Sample Instance](http://www.hudhdx.info/Resources/Vendors/ahar/2_0_3/eAHAR_Instance.xml)
+      * APR
+          * [APR Guidebook - CoC](https://www.hudexchange.info/resources/documents/e-snaps-CoC-APR-Guidebook-for-CoC-Grant-Funded-Programs.pdf)
+          * [APR Guidebook - HMIS Dedicated Projects](https://www.hudexchange.info/resource/1194/e-snaps-apr-guidebook-for-hmis/)
+          * [APR/ESG CAPER Report Specs (updated for 2014 Data Standards, version 1.3 released in Sept 2015)](https://github.com/servinglynk/open-hmis-data-warehouse/blob/master/doc/HUD%2BAPR%2Band%2BESG%2BProgramming%2BSpecifications.pdf)
+              * "The CoC - APR referenced in this document is expected to be available for use by HMIS users on October 1, 2015.  As in previous APR updates, the e-snaps system (HUD’s portal for APR data entry/submission) will be coordinated to coincide with the HMIS APR release.  When that occurs, all old APR versions should be retired from the HMIS and replaced with this new APR.  No other versions will be accepted via e-snaps."
+          * [ESG CAPER CSV Export Specs v1.1, July 31, 2015 - to be used for reporting starting October 1, 2015](https://github.com/servinglynk/open-hmis-data-warehouse/blob/master/doc/ESG%2BCAPER%2BCSV%2BRequirements.pdf)
+              * "Beginning October 1, 2015 eCart is required to be used to report on the Emergency Solutions Grant as the jurisdiction’s annual report is due.  Recipients must collect from each subrecipient an ESG CAPER report in the prescribed CSV format generated from their HMIS data on each project funded by ESG."
+              * Here is the [ECart tool](https://github.com/servinglynk/open-hmis-data-warehouse/blob/master/doc/ECART%2BImport%2BTool.xlsm) you feed the ESG CAPER CSV export into 
+          * [APR Entering Data into HUD Site - may be a little dated](https://www.hudexchange.info/resources/documents/e-snaps-CoC-APR-Guidebook-for-CoC-Grant-Funded-Programs.pdf)
+          * [APR example - Indianapolis (this may be a little out-of-date, since there have been programming changes))] (http://indycoc.org/wp-content/uploads/2014/04/chip-hmis-apr-for-year-end-8-1-12-7-31-13.pdf)
+          * [Video Tutorial - older](https://www.hudexchange.info/resource/coc-apr/index_scale.html)
   
   *HIC and PIT Reports
     * [HIC and PIT Guidance, March 2015](https://www.hudexchange.info/resource/4453/2015-hic-and-pit-data-submission-guidance/)
