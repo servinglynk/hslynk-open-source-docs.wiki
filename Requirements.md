@@ -19,11 +19,11 @@ The Data Warehouse stores and shares out client and project data using the APIs.
       * SOA matching code we can use: http://www.openempi.org/ "OpenEMPI provides multiple alternative implementations of some key services, such as offering both a deterministic and a probabilistic implementation of the matching services. This allows each site that chooses to implement an instance of OpenEMPI to choose the most appropriate implementation based on the preferences and data characteristics of the site."  [http://www.openempi.org/?page_id=44](http://www.openempi.org/?page_id=44)
         * [code site](https://kenai.com/projects/openempi/sources/source-repository/content/trunk/openempi/core/src/main/java/org/openhie/openempi/matching/fellegisunter/ProbabilisticMatchingService.java?rev=150)
 * [Business Process Model](http://hmisflow.s3data.com/#list) (Bizagi BPMN model versioned in this repository) 
-* [Data Requirements](https://docs.google.com/spreadsheets/d/1ZQrmBSWVghO_s9RH1AGRp44npfqblsU64CyobCkJ_Wc/edit?usp=sharing) from Dept. of Housing and Urban Development (Google Sheet to be versioned in this repository)
 * [Use of Big Data](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/Big-Data-within-the-Open-HMIS-Data-Warehouse-Project)
 
 ## HMIS Requirements
 * [HMIS Logical Model](http://www.hudhdx.info/Resources/Vendors/4_0/HMIS_Logical_Model.pdf)
+* [Data Requirements](https://docs.google.com/spreadsheets/d/1ZQrmBSWVghO_s9RH1AGRp44npfqblsU64CyobCkJ_Wc/edit?usp=sharing) from Dept. of Housing and Urban Development (Google Sheet to be versioned in this repository)
 * [Unduplication](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/unduplication)
 * [Release of Information](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/Release-Of-Information-Requirements) (not a HUD Requirement, but that comes from the community, when service providers want to share records with each other to improve service delivery, or for analysis/research purposes)
   * Example [form](http://www.ctagroup.org/wp-content/uploads/Santa-Cruz-Release-of-Information.pdf)
