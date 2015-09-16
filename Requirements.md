@@ -19,9 +19,10 @@ The Data Warehouse stores and shares out client and project data using the APIs.
 * [Business Process Model](http://hmisflow.s3data.com/#list) (Bizagi BPMN model versioned in this repository) 
 * [Data Requirements](https://docs.google.com/spreadsheets/d/1ZQrmBSWVghO_s9RH1AGRp44npfqblsU64CyobCkJ_Wc/edit?usp=sharing) from Dept. of Housing and Urban Development (Google Sheet to be versioned in this repository)
 * [Use of Big Data](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/Big-Data-within-the-Open-HMIS-Data-Warehouse-Project)
+* [Unduplication](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/unduplication)
+* [Release of Information](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/Release-Of-Information-Requirements) (not a HUD Requirement, but that comes from the community, when service providers want to share records with each other to improve service delivery, or for analysis/research purposes)
+* [Glossary of HMIS Terms - May 2015, 2.1](https://www.hudexchange.info/resources/documents/HMIS-Standard-Reporting-Terminology-Glossary.pdf)
 * Reporting Requirements
-  * [Glossary of HMIS Terms - May 2015, 2.1](https://www.hudexchange.info/resources/documents/HMIS-Standard-Reporting-Terminology-Glossary.pdf)
-  * [Unduplication](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/unduplication)
   *Critical HUD Reports
     * AHAR Report 
         * [AHAR Report Requirements-Pseudocode expected soon from HUD](https://www.hudexchange.info/resources/documents/Introductory-Guide-to-the-2014-AHAR.pdf)
@@ -42,15 +43,13 @@ The Data Warehouse stores and shares out client and project data using the APIs.
   *HIC and PIT Reports
     * [HIC and PIT Guidance, March 2015](https://www.hudexchange.info/resource/4453/2015-hic-and-pit-data-submission-guidance/)
     * [Housing Inventory Chart(HIC) and Point In Time (PIT) Survey Requirements](https://www.google.com/url?q=https%3A%2F%2Fwww.hudexchange.info%2Fresources%2Fdocuments%2FNotice-CPD-14-014-2015-HIC-PIT-Data-Collection-Notice.pdf&sa=D&sntz=1&usg=AFQjCNFuReOPS1_kQFTx-MRZiRMjGa5A8w)  Received 3/9/2015 from HUD: "PIT and HIC counts have guidance, but HUD does not anticipate releasing programming specifications on those as there is no requirement to generate them from the HMIS."
+  * [SSVF Export VA Data Guide](https://www.va.gov/HOMELESS/ssvf/docs/VA_Data_Guide_FY2015_September_2014.pdf)
 
   *Other Reports
     * [Runaway and Homeless Youth - Performance Progress Report (RHYMIS PPR)](http://www.acf.hhs.gov/programs/fysb/resource/rhy-ppr)  Received 3/3/2015: "From a conversation this morning with Javier, communities are still waiting on the requirements from HUD/FYSB. RHYMIS reporting won't be done until October 2015. Family and Youth Services Bureau will start testing this summer and have the requirements and hopefully report ready for October."
-
-* [Release of Information](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/Release-Of-Information-Requirements) (not a HUD Requirement, but that comes from the community, when service providers want to share records with each other to improve service delivery, or for analysis/research purposes)
   * Example [form](http://www.ctagroup.org/wp-content/uploads/Santa-Cruz-Release-of-Information.pdf)
 * Bed Inventory Tracking see [Google Requirements Doc](https://docs.google.com/a/ejahn.net/document/d/1uo-Lb753ChwSrwX9RPKC_TZaa5HBMoAiIks2PUZ1UBs/edit#heading=h.ddn5w8x102q1) on this topic
 * ****NEW**** [System Performance Report](https://www.hudexchange.info/resource/4483/system-performance-measures-tools/)
-* [SSVF Export VA Data Guide](https://www.va.gov/HOMELESS/ssvf/docs/VA_Data_Guide_FY2015_September_2014.pdf)
 
 ## CTA Data Mart
  * Upload of HUD? XML 3.0 or 4.0?  [need to verify] after authentication
