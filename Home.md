@@ -9,5 +9,3 @@ To learn more about the Open HMIS Data Warehouse development, click on the secti
 [Design](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/Design)
 
 [Deployment](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/Deployment)
-
-[Documentation](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/Documentation)
