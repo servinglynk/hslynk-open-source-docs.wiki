@@ -29,7 +29,7 @@ The Data Warehouse stores and shares out client and project data using the APIs.
   * [APR Guidebook - HMIS Dedicated Projects](https://www.hudexchange.info/resource/1194/e-snaps-apr-guidebook-for-hmis/)
   * [APR/ESG CAPER Report Specs (updated for 2014 Data Standards)](https://www.hudexchange.info/resource/1223/coc-apr-programming-specifications/) [(updated again in July 2015)](OpenHMISDataWarehouse/doc/HUD+APR+and+ESG+Programming+Specifications.docx)
   * [ESG CAPER CSV Export Specs - to be used starting October 1, 2015](OpenHMISDataWarehouse/doc/ESG+CAPER+CSV+Requirements.pdf)
-      * Beginning October 1, 2015 eCart is required to be used to report on the Emergency Solutions Grant as the jurisdiction’s annual report is due.  Recipients must collect from each subrecipient an ESG CAPER report in the prescribed CSV format generated from their HMIS data on each project funded by ESG."
+      * "Beginning October 1, 2015 eCart is required to be used to report on the Emergency Solutions Grant as the jurisdiction’s annual report is due.  Recipients must collect from each subrecipient an ESG CAPER report in the prescribed CSV format generated from their HMIS data on each project funded by ESG."
   * [APR Entering Data into HUD Site](https://www.hudexchange.info/resources/documents/e-snaps-CoC-APR-Guidebook-for-CoC-Grant-Funded-Programs.pdf)
   * [APR example - Indianapolis] (http://indycoc.org/wp-content/uploads/2014/04/chip-hmis-apr-for-year-end-8-1-12-7-31-13.pdf)
   * [Video Tutorial - older](https://www.hudexchange.info/resource/coc-apr/index_scale.html)
