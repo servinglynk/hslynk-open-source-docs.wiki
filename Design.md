@@ -2,7 +2,7 @@
   * [High Level System Architecture Diagram](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/High-Level-System-Architecture-Diagram)
   * [Versions](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/Versions)
   * [Detailed System Architecture Diagram](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/HMIS-Detailed-Design)
-  * [previous version](https://www.google.com/url?q=https%3A%2F%2Fgithub.com%2Fservinglynk%2FOpenHMISDataWarehouse%2Fblob%2Fmaster%2Fdoc%2Fhigh_level_architecture.jpg&sa=D&sntz=1&usg=AFQjCNF-a_MQFECOKjbhyATXpjPtTv5D9A)
+    * [previous version](https://www.google.com/url?q=https%3A%2F%2Fgithub.com%2Fservinglynk%2FOpenHMISDataWarehouse%2Fblob%2Fmaster%2Fdoc%2Fhigh_level_architecture.jpg&sa=D&sntz=1&usg=AFQjCNF-a_MQFECOKjbhyATXpjPtTv5D9A)
   * [HMIS Bulk Upload Design] (https://github.com/servinglynk/open-hmis-data-warehouse/wiki/Bulk-Uploader-Design)
   * [ACL Design](https://github.com/servinglynk/open-hmis-data-warehouse/wiki/User-Authorization-and-Access-control-in-HMIS)
 * [Microservices Approach](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/Micro-Services-Approach)
