@@ -25,8 +25,7 @@ The Data Warehouse stores and shares out client and project data using the APIs.
   * [AHAR Report Requirements-Pseudocode expected soon from HUD](https://www.hudexchange.info/resources/documents/Introductory-Guide-to-the-2014-AHAR.pdf)
   * [AHAR XML Schema for optional XML submission to HUD](http://www.hudhdx.info/Resources/Vendors/ahar/2_0_3/HUD_HMIS_AHAR_2_0_3.xsd) Received 3/9/2015 from HUD: "When the AHAR is redone for next year, HUD will release programming specifications.  There are none currently."
   * [AHAR XML Sample Instance](http://www.hudhdx.info/Resources/Vendors/ahar/2_0_3/eAHAR_Instance.xml)
-  * [APR Guidebook - CoC](https://www.hudexchange.info/resource/1194/e-snaps-apr-guidebook-for-hmis/)
-  * [APR Guidebook - HMIS Dedicated Projects](https://www.hudexchange.info/resource/1194/e-snaps-apr-guidebook-for-hmis/)
+  * [APR Guidebook - CoC and HMIS Dedicated Projects](https://www.hudexchange.info/resource/1194/e-snaps-apr-guidebook-for-hmis/)
   * [APR/ESG CAPER Report Specs (updated for 2014 Data Standards, version 1.3 released in Sept 2015)](https://github.com/servinglynk/open-hmis-data-warehouse/blob/master/doc/HUD%2BAPR%2Band%2BESG%2BProgramming%2BSpecifications.pdf)
       * "The CoC - APR referenced in this document is expected to be available for use by HMIS users on October 1, 2015.  As in previous APR updates, the e-snaps system (HUD’s portal for APR data entry/submission) will be coordinated to coincide with the HMIS APR release.  When that occurs, all old APR versions should be retired from the HMIS and replaced with this new APR.  No other versions will be accepted via e-snaps."
   * [ESG CAPER CSV Export Specs v1.1, July 31, 2015 - to be used for reporting starting October 1, 2015](https://github.com/servinglynk/open-hmis-data-warehouse/blob/master/doc/ESG%2BCAPER%2BCSV%2BRequirements.pdf)
