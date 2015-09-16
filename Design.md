@@ -13,7 +13,6 @@
   * [Message Queue for Notifications Discussion](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/Design-consideration-to-use-MQ-for-Notifications-and-Reporting-Request.)
 * [Component Dependencies](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/Component-Dependencies)
   * [Common components across all layers](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/Common-components-across-all-layers)
-
 * [Big Data](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/Big-Data-within-the-Open-HMIS-Data-Warehouse-Project)
 * [Release of Information - Upload Strategy](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/HMIS-release-of-information:-upload-strategy)
 * [Data Model Documentation](http://52.10.66.47:8080/dbdocs/)
