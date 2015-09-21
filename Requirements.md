@@ -14,7 +14,7 @@ The Data Warehouse stores and shares out client and project data using the APIs.
     * user management
     * access control management
 * [Server Side Detail including Access Control](https://docs.google.com/document/d/1uo-Lb753ChwSrwX9RPKC_TZaa5HBMoAiIks2PUZ1UBs/edit?usp=sharing) (Google Doc to be versioned in this repository)
-    * [general non-official recommendations from HUD Technical Assistance](https://github.com/servinglynk/OpenHMISDataWarehouse/blob/master/doc/Data%20Integrity%20Priority%20Workplan%20Recommendation_Final.pdf)
+    * [general non-official recommendations from HUD Technical Assistance](https://github.com/servinglynk/OpenHMISDataWarehouse/blob/master/doc/WikiContent/Data%20Integrity%20Priority%20Workplan%20Recommendation_Final.pdf)
     * [unduplication](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/unduplication-of-new-client-records)
       * SOA matching code we can use: http://www.openempi.org/ "OpenEMPI provides multiple alternative implementations of some key services, such as offering both a deterministic and a probabilistic implementation of the matching services. This allows each site that chooses to implement an instance of OpenEMPI to choose the most appropriate implementation based on the preferences and data characteristics of the site."  [http://www.openempi.org/?page_id=44](http://www.openempi.org/?page_id=44)
         * [code site](https://kenai.com/projects/openempi/sources/source-repository/content/trunk/openempi/core/src/main/java/org/openhie/openempi/matching/fellegisunter/ProbabilisticMatchingService.java?rev=150)
@@ -36,14 +36,14 @@ The Data Warehouse stores and shares out client and project data using the APIs.
 1. APR
   * [APR Guidebook - CoC](https://www.hudexchange.info/resources/documents/e-snaps-CoC-APR-Guidebook-for-CoC-Grant-Funded-Programs.pdf)
   * [APR Guidebook - HMIS Dedicated Projects](https://www.hudexchange.info/resource/1194/e-snaps-apr-guidebook-for-hmis/)
-  * [APR/ESG CAPER Report Specs (updated for 2014 Data Standards, version 1.3 released in Sept 2015)](https://github.com/servinglynk/open-hmis-data-warehouse/blob/master/doc/HUD%2BAPR%2Band%2BESG%2BProgramming%2BSpecifications.pdf)
+  * [APR/ESG CAPER Report Specs (updated for 2014 Data Standards, version 1.3 released in Sept 2015)](https://github.com/servinglynk/open-hmis-data-warehouse/blob/master/doc/WikiContent/HUD%2BAPR%2Band%2BESG%2BProgramming%2BSpecifications.pdf)
     * "The CoC - APR referenced in this document is expected to be available for use by HMIS users on October 1, 2015.  As in previous APR updates, the e-snaps system (HUD’s portal for APR data entry/submission) will be coordinated to coincide with the HMIS APR release.  When that occurs, all old APR versions should be retired from the HMIS and replaced with this new APR.  No other versions will be accepted via e-snaps."
-    * [handy table shells summarizing these reports, version 1.2 from Sept. 10, 2015](https://github.com/servinglynk/open-hmis-data-warehouse/blob/master/doc/CoC%2BAPR%2Band%2BESG%2BCAPER%2Btables.pdf)
+    * [handy table shells summarizing these reports, version 1.2 from Sept. 10, 2015](https://github.com/servinglynk/open-hmis-data-warehouse/blob/master/doc/WikiContent/CoC%2BAPR%2Band%2BESG%2BCAPER%2Btables.pdf)
   * [ESG CAPER CSV Export Specs v1.1, July 31, 2015 - to be used for reporting starting October 1, 2015](https://github.com/servinglynk/open-hmis-data-warehouse/blob/master/doc/ESG%2BCAPER%2BCSV%2BRequirements.pdf)
     * "Beginning October 1, 2015 eCart is required to be used to report on the Emergency Solutions Grant as the jurisdiction’s annual report is due.  Recipients must collect from each subrecipient an ESG CAPER report in the prescribed CSV format generated from their HMIS data on each project funded by ESG."
-  * Here is the [ECart tool](https://github.com/servinglynk/open-hmis-data-warehouse/blob/master/doc/ECART%2BImport%2BTool.xlsm) you feed the ESG CAPER CSV export into 
+  * Here is the [ECart tool](https://github.com/servinglynk/open-hmis-data-warehouse/blob/master/doc/WikiContent/ECART%2BImport%2BTool.xlsm) you feed the ESG CAPER CSV export into 
   * [APR Entering Data into HUD Site - may be a little dated](https://www.hudexchange.info/resources/documents/e-snaps-CoC-APR-Guidebook-for-CoC-Grant-Funded-Programs.pdf)
-  * [APR Test Data](https://github.com/servinglynk/hmis-lynk-open-source-docs/tree/master/doc/apr_test_data)
+  * [APR Test Data](https://github.com/servinglynk/hmis-lynk-open-source-docs/tree/master/doc/WikiContent/apr_test_data)
   * [APR example - Indianapolis (this may be a little out-of-date, since there have been programming changes))] (http://indycoc.org/wp-content/uploads/2014/04/chip-hmis-apr-for-year-end-8-1-12-7-31-13.pdf)
   * [Video Tutorial - older](https://www.hudexchange.info/resource/coc-apr/index_scale.html)
   
