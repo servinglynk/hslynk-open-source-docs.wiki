@@ -1,1 +1,1 @@
-![High Level Architecture](https://github.com/servinglynk/OpenHMISDataWarehouse/blob/master/doc/HMIS%20High%20level%20Architecture.png)
+![High Level Architecture](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/HMIS%20High%20level%20Architecture.png)
