@@ -1,5 +1,5 @@
 ### User Authorization Workflow
-![](https://raw.githubusercontent.com/servinglynk/open-hmis-data-warehouse/master/doc/HMIS_Authorization.png)
+![](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/HMIS_Authorization.png)
 
 ### Introduction to Access Control
 Access control in HMIS is determined at various layers / levels. As access to data (entities) is controlled via APIs, access to HMIS data is determined based on the access to the APIs.
@@ -18,7 +18,7 @@ Access to specific API can be determined based on Profile and then based on the 
 ### 4. Role level access 
 In HMIS role level access is used to provide access at Record / entity rules. While profiles / permission sets deals with object level access (via POST / GET / DELETE / PUT API) - Record level access can be set up using roles.  A set of records (for instance enrollments) can be shared from organization to another organization (to a specific role using Sharing Rule API).
 
-![](https://raw.githubusercontent.com/servinglynk/open-hmis-data-warehouse/master/doc/ACL.PNG)
+![](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/ACL.PNG)
 
 ### List of tables for ACL
 * hmis_profile
