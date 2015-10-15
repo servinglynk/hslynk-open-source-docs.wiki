@@ -25,4 +25,4 @@ We currently have the following projects configured in Jenkins.
 * HMISAuth
 
 But for now the Jenkins URL is  [Jenkins](http://52.10.63.111:8080/)
-![Jenkins](https://github.com/servinglynk/OpenHMISDataWarehouse/blob/master/doc/Jenkins_HMIS.PNG)
+![Jenkins](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/Jenkins_HMIS.PNG)
