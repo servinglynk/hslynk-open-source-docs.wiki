@@ -50,5 +50,5 @@ A layer of abstraction that facilitates communication between layers and among t
 '''Hibernate Pojo''' - A java representation of an entity in the DB. 
 ----
 '''9. '''
-RDBMS (postrgreSQL)
+RDBMS (PostgreSQL)
 ----
