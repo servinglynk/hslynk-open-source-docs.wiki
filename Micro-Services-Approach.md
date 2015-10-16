@@ -1,7 +1,7 @@
 ![Micro_Services.png](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/Micro_Services.png)
 
 ### Micro service Architecture
-A variant of "Service Oriented Architecture", and a concept popularized by Martin Fowler, who also coined "RESTful Architecture", which dominates the present day Internet.  Each service implements a set of related functions. For example, an application might consist of services such as the enrollment service, auditing service, the customer management service etc.
+A variant of "Service Oriented Architecture", and a concept popularized by Martin Fowler.  Martin also coined "RESTful Architecture", which dominates the present day Internet.  Each service implements a set of related functions. For example, an application might consist of services such as the enrollment service, auditing service, the customer management service etc.
 
 Service communicate using synchronous protocols such as HTTP/REST or directly. Services are developed and deployed independently of one another.
 
