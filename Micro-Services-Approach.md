@@ -26,7 +26,7 @@ Service communicate using synchronous protocols such as HTTP/REST or directly. S
 * Increased memory consumption The microservices architecture replaces N monolithic application instances with NxM services instances. If each service runs in its own JVM (or equivalent), which is usually necessary to isolate the instances, then there is the overhead of M times as many JVM runtimes. Moreover, if each service runs on its own VM (e.g. EC2 instance), as is the case at Netflix, the overhead is even higher.
 
 ### Interactions among Micro Services
-![](https://raw.githubusercontent.com/servinglynk/OpenHMISDataWarehouse/master/doc/Micro_Services_Interactions.png?token=AKParKFdtUdihhGi3KYdpPqpRpAjfN3Wks5U9BZywA%3D%3D)
+![](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/Micro_Services_Interactions.png)
 
 ### References
 * https://blog.logentries.com/2014/09/scaling-with-restful-microservice-architecture/
