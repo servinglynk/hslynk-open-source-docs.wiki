@@ -10,12 +10,12 @@ Username : admin</br>
 Password : admin</br>
 ***
 Hue Hadoop Environment ##
-URL : http://ec2-52-26-90-157.us-west-2.compute.amazonaws.com:8888/accounts/login/?next=/</br>
-Username : hdfs</br>
-Password : hdfs</br>
+URL : http://ec2-52-26-90-157.us-west-2.compute.amazonaws.com:8888/accounts/login/?next=/ <br></br>
+Username : hdfs <br></br>
+Password : hdfs <br></br>
 ***
 Jenkins##
-URL : http://ec2-54-187-157-224.us-west-2.compute.amazonaws.com:8080/ </br>
+URL : http://ec2-54-187-157-224.us-west-2.compute.amazonaws.com:8080/ <br></br>
 ***
-Nexus## </br>
-URL : http://ec2-52-11-107-101.us-west-2.compute.amazonaws.com:8080/nexus/index.html#welcome </br>
+Nexus## <br></br>
+URL : http://ec2-52-11-107-101.us-west-2.compute.amazonaws.com:8080/nexus/index.html#welcome <br></br>
