@@ -1,4 +1,6 @@
-HMIS Admin##</br>
+HMIS Admin
+***
+
 URL : http://ec2-54-149-120-14.us-west-2.compute.amazonaws.com:8080/hmis-admin</br>
 Username : admin@servinglynk.com</br>
 Password : admin</br>
