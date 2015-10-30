@@ -22,9 +22,10 @@ The Data Warehouse stores and shares out client and project data using the APIs.
 * [Use of Big Data](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/Big-Data-within-the-Open-HMIS-Data-Warehouse-Project)
 
 ## HMIS Requirements
+* [HMIS Logical Model / 2015](https://github.com/hmis-interop/logical-model/blob/v4.1.0-rc.2/doc/logical_model_diagram.png)
 * [HMIS Logical Model / 2014](http://www.hudhdx.info/Resources/Vendors/4_0/HMIS_Logical_Model.pdf)
-* [HMIS XSD 4.0 / 2014](http://www.hudhdx.info/Resources/Vendors/4_0/HUD_HMIS.xsd)
-* [HMIS XSD (Draft) 4.1 / 2015 - Coming Soon]()
+* [HMIS XSD 4.0.1 / 2014](https://github.com/hmis-interop/xml/blob/v4.0.1/src/HUD_HMIS_Instance.xml)
+* [HMIS XSD (Release Candidate 1) 4.1.0 / 2015](https://github.com/hmis-interop/xml/blob/v4.1.0-rc.1/src/HUD_HMIS.xsd)
 * [HMIS CSV 4.0 / 2014](http://www.hudhdx.info/Resources/Vendors/4_0/HMISCSVSpecifications4_0FINAL.pdf)
 * [HMIS CSV (Draft) 4.1 / 2015](http://alexandriaconsulting.com/Members/ejahn/csv-4-1-draft/at_download/file)
 * [Data Requirements](https://docs.google.com/spreadsheets/d/1ZQrmBSWVghO_s9RH1AGRp44npfqblsU64CyobCkJ_Wc/edit?usp=sharing) from Dept. of Housing and Urban Development (Google Sheet to be versioned in this repository)
