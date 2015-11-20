@@ -6,6 +6,6 @@
   2. Delete Project group
   3. Update a project group
   4. Get a project group
-* Created a new endpoint in AccountController for assign a project group to a user.
+* Created a new endpoint in AccountController to assign a project group to a user.
 * Added ProjectGroup model in Account model as a property.
-* While creating a user, if user provided project group details same user group will assign to user otherwise session user’s user group will be assigned. 
+* While creating an user, the user will be assigned a project group or by default the logged user (admin's project group) will be assigned to the user.
