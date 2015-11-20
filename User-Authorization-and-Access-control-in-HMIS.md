@@ -1,10 +1,10 @@
 ### User Authorization Workflow
 ![](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/HMIS_Authorization.png)
 
-### Introduction to Access Control
+### Introduction to Access Control.
 Access control in HMIS is determined at various layers / levels. As access to data (entities) is controlled via APIs, access to HMIS data is determined based on the access to the APIs.
 
-### Access is determined at the following levels
+### Access is determined at the following levels.
 ### 1. Trusted App (client to HMIS APIs) 
 Any application (Mobile of app or web application or a stand alone app) that access HMIS APIs is called a Trusted App. Each Trusted app should be registered with HMIS system (go through an approval process) before it can access any of the HMIS APIs.
 
