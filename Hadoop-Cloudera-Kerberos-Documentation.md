@@ -1,10 +1,9 @@
 ![](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/tableau/Fig-12.png)
 ![](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/tableau/hdsc_0401.png)
 ![](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/tableau/hiveremotemetastore.png)
-
 ![](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/tableau/Kerberos_authenication_flow.png)
 
-![](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/tableau/image1.jped)
+![](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/tableau/image1.jpeg)
 
 ### Some important commands with in the beeline console:
 
