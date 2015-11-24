@@ -57,7 +57,11 @@ admin_server = ec2-52-34-38-188.us-west-2.compute.amazonaws.com
   Password : P@ssw0rd!
 Get the ticket. Once this process is successful you can now open tableau and provide the following details select
 "Cloudera Hadoop" as the datasource.
- 
+ *  Environment Variable changes:
+    Go to your environment variables ==> under System Variables , create a variable name.
+    Variable Name : KRB5CCNAME
+    Variable Value : C:\temp\krb5cache (make sure you have c:\temp folder)
+
 ###  How to login to Tableau :
  
  Server : ec2-52-34-38-188.us-west-2.compute.amazonaws.com
