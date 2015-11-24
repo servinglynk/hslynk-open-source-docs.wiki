@@ -1,10 +1,10 @@
 ### Some important commands with in the beeline console:
 
-show databases;
-show roles;
-show role grant group hivetest; (Shows roles assigned to this group)
-grant all on database test1 to role hivetest_role; (Grants a role access to a database)
-show grant role hivetest_role;
+* show databases;
+* show roles;
+* show role grant group hivetest; (Shows roles assigned to this group)
+* grant all on database test1 to role hivetest_role; (Grants a role access to a database)
+* show grant role hivetest_role;
 
 
 ### Run this command if the ticket is expired:
@@ -26,7 +26,7 @@ adduser <username>
      
  User is created to be accessed via tableau.
  
- ### Create a ticket :
+### Create a Kerberos ticket :
  Login to Kerberos ticket client:
   
  
