@@ -27,9 +27,40 @@ adduser <username>
  User is created to be accessed via tableau.
  
 ### Create a Kerberos ticket :
- Login to Kerberos ticket client:
-  
- 
+ * Install Kerberos ticket for windows from the following link below :
+http://web.mit.edu/kerberos/dist/
+*  Once the installation is successful navigate to the following location via File explorer.
+C:\ProgramData\MIT\Kerberos5
+You would see a config file create a config file krb5.ini (cut and paste an existing krb5 file somewhere else)
+
+* Copy and past the following text into the krb5.ini file.
+
+[libdefaults]
+default_realm = US-WEST-2.COMPUTE.INTERNAL
+dns_lookup_kdc = true
+dns_lookup_realm = true
+ticket_lifetime = 86400
+renew_lifetime = 604800
+forwardable = true
+default_tgs_enctypes = rc4-hmac des3-hmac-sha1
+default_tkt_enctypes = rc4-hmac des3-hmac-sha1
+permitted_enctypes = rc4-hmac des3-hmac-sha1
+udp_preference_limit = 1
+default_realm = US-WEST-2.COMPUTE.INTERNAL
+[realms]
+US-WEST-2.COMPUTE.INTERNAL = {
+kdc = ec2-52-34-38-188.us-west-2.compute.amazonaws.com
+admin_server = ec2-52-34-38-188.us-west-2.compute.amazonaws.com
+ US-WEST-2.COMPUTE.INTERNAL = {
+  kdc = ec2-52-34-38-188.us-west-2.compute.amazonaws.com
+  admin_server = ec2-52-34-38-188.us-west-2.compute.amazonaws.com
+ }
+}
+*  Login to Kerberos ticket client:
+  Username : abcuser/tableau@US-WEST-2.COMPUTE.INTERNAL
+  Password : P@ssw0rd!
+Get the ticket. Once this process is successful you can now open tableau and provide the following details select
+"Cloudera Hadoop" as the datasource.
  
 ###  How to login to Tableau :
  
