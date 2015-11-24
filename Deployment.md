@@ -10,3 +10,4 @@
 * [HBASE/Hive Connectivity to Tableau]
 * [Open EMPI Environment Documentation] (https://github.com/servinglynk/open-hmis-data-warehouse/wiki/Open-EMPI-for-HMIS)
 * [Open EMPI Environment] (http://ec2-54-149-78-38.us-west-2.compute.amazonaws.com:8080/openempi-webapp-web-2.2.9/)
+* Tableau connection to Hive with security (https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki/Hadoop-Cloudera-Kerberos-Documentation)
