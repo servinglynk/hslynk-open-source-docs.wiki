@@ -13,7 +13,7 @@
 1) create a user in unix:
 adduser <username>
 2) Once the user is added login to kadmin
- kinit flaviusi/admin
+ kinit hivetest/admin
  enter password : P@ssw0rd!
 
  3) Login to the kadmin console using the  "kadmin" command.
