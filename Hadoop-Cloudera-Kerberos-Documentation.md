@@ -5,21 +5,6 @@
 
 ![](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/tableau/image1.jpeg)
 
-### Some important commands with in the beeline console:
-
-* show databases;
-* show roles;
-* show role grant group hivetest; (Shows roles assigned to this group)
-* grant all on database test1 to role hivetest_role; (Grants a role access to a database)
-* show grant role hivetest_role;
-
-
-### Run this command if the ticket is expired:
-kinit -v -t /var/run/cloudera-scm-agent/process/68-hive-HIVESERVER2/hive.keytab hive/ip-172-31-10-65.us-west-2.compute.internal@US-WEST-2.COMPUTE.INTERNAL
-connect to beeline:
-beeline -u "jdbc:hive2://ip-172-31-10-65.us-west-2.compute.internal:10000/;principal=hive/ip-172-31-10-65.us-west-2.compute.internal@US-WEST-2.COMPUTE.INTERNAL"
-
-
 ### How to add a user:
 1) create a user in unix:
 adduser <username>
@@ -78,4 +63,18 @@ Get the ticket. Once this process is successful you can now open tableau and pro
  Host FQDN : ip-172-31-10-65.us-west-2.compute.internal
  Service name : hive
  
+### Some important commands with in the beeline console:
+
+* show databases;
+* show roles;
+* show role grant group hivetest; (Shows roles assigned to this group)
+* grant all on database test1 to role hivetest_role; (Grants a role access to a database)
+* show grant role hivetest_role;
+
+
+### Run this command if the ticket is expired:
+kinit -v -t /var/run/cloudera-scm-agent/process/68-hive-HIVESERVER2/hive.keytab hive/ip-172-31-10-65.us-west-2.compute.internal@US-WEST-2.COMPUTE.INTERNAL
+connect to beeline:
+beeline -u "jdbc:hive2://ip-172-31-10-65.us-west-2.compute.internal:10000/;principal=hive/ip-172-31-10-65.us-west-2.compute.internal@US-WEST-2.COMPUTE.INTERNAL"
+
  
