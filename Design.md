@@ -14,5 +14,6 @@
 * [Component Dependencies](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/Component-Dependencies)
   * [Common components across all layers](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/Common-components-across-all-layers)
 * [Big Data](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/Big-Data-within-the-Open-HMIS-Data-Warehouse-Project)
+ * [Reporting Security](https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki/Hadoop-Cloudera-Kerberos-Documentation)
 * [Release of Information - Upload Strategy](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/HMIS-release-of-information:-upload-strategy)
 * [Data Model Documentation](http://52.10.66.47:8080/dbdocs/)
