@@ -12,7 +12,8 @@
 ### How to add a user:
 1) create a user in unix:
 adduser <username>
-2) Once the user is added login to kadmin
+2) Once the user is added login to kadmin:
+
  kinit hivetest/admin
  enter password : P@ssw0rd!
 
