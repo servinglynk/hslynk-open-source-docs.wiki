@@ -77,11 +77,12 @@ Get the ticket. Once this process is successful you can now open tableau and pro
 * show roles;
 * show role grant group hivetest; (Shows roles assigned to this group)
 * grant all on database test1 to role hivetest_role; (Grants a role access to a database)
+* grant role cta_role to group eric;
 * show grant role hivetest_role;
 
 
 ### Run this command if the ticket is expired:
-kinit -v -t /var/run/cloudera-scm-agent/process/68-hive-HIVESERVER2/hive.keytab hive/ip-172-31-10-65.us-west-2.compute.internal@US-WEST-2.COMPUTE.INTERNAL
+kinit -v -t /var/run/cloudera-scm-agent/process/98-hive-HIVESERVER2/hive.keytab hive/ip-172-31-10-65.us-west-2.compute.internal@US-WEST-2.COMPUTE.INTERNAL
 connect to beeline:
 beeline -u "jdbc:hive2://ip-172-31-10-65.us-west-2.compute.internal:10000/;principal=hive/ip-172-31-10-65.us-west-2.compute.internal@US-WEST-2.COMPUTE.INTERNAL"
 
