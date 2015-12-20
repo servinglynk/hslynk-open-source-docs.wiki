@@ -8,4 +8,6 @@ Follow the steps in the link below for setting up Google Authenticator on mobile
 [Google Authenticator set up on Mobile ](https://support.google.com/accounts/answer/1066447?hl=en)
 
 
+![](https://raw.githubusercontent.com/servinglynk/hmis-lynk-open-source-docs/master/doc/WikiContent/2fa.png)
+
 
