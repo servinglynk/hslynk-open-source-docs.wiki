@@ -39,8 +39,8 @@ The Data Warehouse stores and shares out client and project data using the APIs.
 #### Critical HUD Reports
 
 1. APR
-  * [APR Guidebook - CoC - March 2015, version 8, mainly instructions on how to manually enter into HUD e-SNAPS website](https://www.hudexchange.info/resources/documents/e-snaps-CoC-APR-Guidebook-for-CoC-Grant-Funded-Programs.pdf)
-  * [APR Guidebook - HMIS Dedicated Projects](https://www.hudexchange.info/resource/1194/e-snaps-apr-guidebook-for-hmis/)
+  * [APR Guidebook - for certain HUD programs - March 2015, version 8, mainly instructions on how to manually enter into HUD e-SNAPS website](https://www.hudexchange.info/resources/documents/e-snaps-CoC-APR-Guidebook-for-CoC-Grant-Funded-Programs.pdf)
+  * [APR Guidebook - for CoC Funded HMIS Dedicated Projects, March 2015, version 7, mainly instructions on how to manually enter into HUD e-SNAPS website](https://www.hudexchange.info/resource/1194/e-snaps-apr-guidebook-for-hmis/)
   * [APR/ESG CAPER Report Programming Specs (updated for 2014 Data Standards, version 1.3 released in Sept 2015)](https://github.com/servinglynk/open-hmis-data-warehouse/blob/master/doc/WikiContent/HUD%2BAPR%2Band%2BESG%2BProgramming%2BSpecifications.pdf)
     * "The CoC - APR referenced in this document is expected to be available for use by HMIS users on October 1, 2015.  As in previous APR updates, the e-snaps system (HUD’s portal for APR data entry/submission) will be coordinated to coincide with the HMIS APR release.  When that occurs, all old APR versions should be retired from the HMIS and replaced with this new APR.  No other versions will be accepted via e-snaps."
     * [handy table shells summarizing these reports, version 1.2 from Sept. 10, 2015](https://github.com/servinglynk/open-hmis-data-warehouse/blob/master/doc/WikiContent/CoC%2BAPR%2Band%2BESG%2BCAPER%2Btables.pdf)
