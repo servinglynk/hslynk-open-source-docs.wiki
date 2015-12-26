@@ -58,9 +58,10 @@ The Data Warehouse stores and shares out client and project data using the APIs.
   
 ##### 1. AHAR Report 
   * [AHAR Report Requirements-Pseudocode expected soon from HUD](https://www.hudexchange.info/resources/documents/Introductory-Guide-to-the-2014-AHAR.pdf)
-  * [AHAR XML Schema for optional XML submission to HUD](http://www.hudhdx.info/Resources/Vendors/ahar/2_0_3/HUD_HMIS_AHAR_2_0_3.xsd) Received 3/9/2015 from HUD: "When the AHAR is redone for next year, HUD will release programming specifications.  There are none currently."
-  * [AHAR XML Sample Instance](http://www.hudhdx.info/Resources/Vendors/ahar/2_0_3/eAHAR_Instance.xml)
-  * [a nice example AHAR Report with table shells and non-required graphics] (http://ocpartnership.net/images/website/1064/files/2012_ahar_report_645.pdf)
+  * [AHAR XML Schema for 2015 XML submission to HUD, updated Fall 2015](http://www.hudhdx.info/Resources/Vendors/ahar/2_0_4/HUD_HMIS_AHAR_2_0_4.xsd) 
+  * [Data Mapping Document for 2014->2015 AHAR](https://www.hudexchange.info/resources/documents/Data-Mapping-Instructions-for-2015-AHAR.pdf)
+  * [AHAR XML Sample Instance, for 2.0.3, needs to be updated for 2.0.4](http://www.hudhdx.info/Resources/Vendors/ahar/2_0_3/eAHAR_Instance.xml)
+  * [a nice example 2012 AHAR Report with table shells and non-required graphics] (http://ocpartnership.net/images/website/1064/files/2012_ahar_report_645.pdf)
 
 ##### 1. [SSVF Export VA Data Guide](https://www.va.gov/HOMELESS/ssvf/docs/VA_Data_Guide_FY2015_September_2014.pdf)
 
