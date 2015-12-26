@@ -65,7 +65,7 @@ The Data Warehouse stores and shares out client and project data using the APIs.
 
 ##### [SSVF Export VA Data Guide](https://www.va.gov/HOMELESS/ssvf/docs/VA_Data_Guide_FY2015_September_2014.pdf)
 
-1. HIC and PIT Reports
+##### HIC and PIT Reports
   * [HIC and PIT Guidance, March 2015](https://www.hudexchange.info/resource/4453/2015-hic-and-pit-data-submission-guidance/)
   * [Housing Inventory Chart(HIC) and Point In Time (PIT) Survey Requirements](https://www.google.com/url?q=https%3A%2F%2Fwww.hudexchange.info%2Fresources%2Fdocuments%2FNotice-CPD-14-014-2015-HIC-PIT-Data-Collection-Notice.pdf&sa=D&sntz=1&usg=AFQjCNFuReOPS1_kQFTx-MRZiRMjGa5A8w)  Received 3/9/2015 from HUD: "PIT and HIC counts have guidance, but HUD does not anticipate releasing programming specifications on those as there is no requirement to generate them from the HMIS."
   
