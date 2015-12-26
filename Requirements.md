@@ -63,7 +63,7 @@ The Data Warehouse stores and shares out client and project data using the APIs.
   * [AHAR XML Sample Instance, for 2.0.3, needs to be updated for 2.0.4](http://www.hudhdx.info/Resources/Vendors/ahar/2_0_3/eAHAR_Instance.xml)
   * [a nice example 2012 AHAR Report with table shells and non-required graphics] (http://ocpartnership.net/images/website/1064/files/2012_ahar_report_645.pdf)
 
-##### 1. [SSVF Export VA Data Guide](https://www.va.gov/HOMELESS/ssvf/docs/VA_Data_Guide_FY2015_September_2014.pdf)
+##### [SSVF Export VA Data Guide](https://www.va.gov/HOMELESS/ssvf/docs/VA_Data_Guide_FY2015_September_2014.pdf)
 
 1. HIC and PIT Reports
   * [HIC and PIT Guidance, March 2015](https://www.hudexchange.info/resource/4453/2015-hic-and-pit-data-submission-guidance/)
