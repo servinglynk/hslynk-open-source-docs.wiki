@@ -38,7 +38,7 @@ The Data Warehouse stores and shares out client and project data using the APIs.
     
 #### Critical HUD Reports
 
-1. APR
+##### 1. APR
   * [APR Guidebook - for certain CoC grant funded programs - March 2015, version 8, mainly instructions on how to manually enter into HUD e-SNAPS website](https://www.hudexchange.info/resources/documents/e-snaps-CoC-APR-Guidebook-for-CoC-Grant-Funded-Programs.pdf)
   * [APR Guidebook - for CoC Funded HMIS Dedicated Projects, March 2015, version 7, mainly instructions on how to manually enter into HUD e-SNAPS website](https://www.hudexchange.info/resource/1194/e-snaps-apr-guidebook-for-hmis/)
   * [APR/ESG CAPER Report Programming Specs (updated for 2014 Data Standards, version 1.4 released in November 2015)](https://github.com/servinglynk/open-hmis-data-warehouse/blob/master/doc/WikiContent/HUD%2BAPR%2Band%2BESG%2BProgramming%2BSpecifications.pdf)
@@ -56,13 +56,13 @@ The Data Warehouse stores and shares out client and project data using the APIs.
   * [APR example - Indianapolis (this may be a little out-of-date, since there have been programming changes))] (http://indycoc.org/wp-content/uploads/2014/04/chip-hmis-apr-for-year-end-8-1-12-7-31-13.pdf)
   * [Video Tutorial - older](https://www.hudexchange.info/resource/coc-apr/index_scale.html)
   
-1. AHAR Report 
+##### 1. AHAR Report 
   * [AHAR Report Requirements-Pseudocode expected soon from HUD](https://www.hudexchange.info/resources/documents/Introductory-Guide-to-the-2014-AHAR.pdf)
   * [AHAR XML Schema for optional XML submission to HUD](http://www.hudhdx.info/Resources/Vendors/ahar/2_0_3/HUD_HMIS_AHAR_2_0_3.xsd) Received 3/9/2015 from HUD: "When the AHAR is redone for next year, HUD will release programming specifications.  There are none currently."
   * [AHAR XML Sample Instance](http://www.hudhdx.info/Resources/Vendors/ahar/2_0_3/eAHAR_Instance.xml)
   * [a nice example AHAR Report with table shells and non-required graphics] (http://ocpartnership.net/images/website/1064/files/2012_ahar_report_645.pdf)
 
-1. [SSVF Export VA Data Guide](https://www.va.gov/HOMELESS/ssvf/docs/VA_Data_Guide_FY2015_September_2014.pdf)
+##### 1. [SSVF Export VA Data Guide](https://www.va.gov/HOMELESS/ssvf/docs/VA_Data_Guide_FY2015_September_2014.pdf)
 
 1. HIC and PIT Reports
   * [HIC and PIT Guidance, March 2015](https://www.hudexchange.info/resource/4453/2015-hic-and-pit-data-submission-guidance/)
