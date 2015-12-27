@@ -1,1 +1,1 @@
-![](https://github.com/servinglynk/OpenHMISDataWarehouse/blob/master/doc/hmis-core-client-structure.PNG)
+![](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/hmis-core-client-structure.PNG)
