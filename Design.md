@@ -5,7 +5,7 @@
     * [previous version](https://www.google.com/url?q=https%3A%2F%2Fgithub.com%2Fservinglynk%2FOpenHMISDataWarehouse%2Fblob%2Fmaster%2Fdoc%2Fhigh_level_architecture.jpg&sa=D&sntz=1&usg=AFQjCNF-a_MQFECOKjbhyATXpjPtTv5D9A)
   * [2 Factor Authorization User Documentation] (https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki/Two-Factor-Authentication)
   * [HMIS Bulk Upload Design] (https://github.com/servinglynk/open-hmis-data-warehouse/wiki/Bulk-Uploader-Design)
-  * [ACL Design](https://github.com/servinglynk/open-hmis-data-warehouse/wiki/User-Authorization-and-Access-control-in-HMIS)
+  * [User Authorization and Access Control Design](https://github.com/servinglynk/open-hmis-data-warehouse/wiki/User-Authorization-and-Access-control-in-HMIS)
 * [Microservices Approach](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/Micro-Services-Approach)
   * [Communication between layers (Factory Approach) explanation and dialog ](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/Communication-between-layers-(Factory-Approach))
   * [Diagram of difference between Factory approach and only having dependency injection](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/Communication-between-Layers-(Factory-Approach) Design)
