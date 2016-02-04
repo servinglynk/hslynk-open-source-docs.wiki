@@ -1,4 +1,4 @@
-![](https://github.com/servinglynk/hmis-lynk-open-source-docs/doc/WikiContent/Notification_Service.png)
+![](https://raw.githubusercontent.com/servinglynk/hmis-lynk-open-source-docs/master/doc/WikiContent/Notification_Service.png)
 
 #### Notification Builder 
 Notification builder receives necessary notification detail from the Client / Consumer. 
