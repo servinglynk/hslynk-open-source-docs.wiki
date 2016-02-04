@@ -46,4 +46,4 @@ A business component that sends out the notification to the recipient. All the c
 #### Notification Service with MQ
 The design below explains how Notifications are handled using MQ, instead of a scheduler. In the future, as we see the need for processing notification using MQ , we can send the notification requests from the consumer to MQ and then process each notification using notification message consumers (All the functionality that is built into Notification worker will be handled by MQ consumer).
 
-![](https://raw.githubusercontent.com/servinglynk/OpenHMISDataWarehouse/master/doc/Notification%20Service%20with%20MQ.png?token=AKParJDWAkVdI6pXSV5Bl_Df1awZK0meks5VOCSDwA%3D%3D)
+![](https://raw.githubusercontent.com/servinglynk/hmis-lynk-open-source-docs/master/doc/WikiContent/Notification%20Service%20with%20MQ.png)
