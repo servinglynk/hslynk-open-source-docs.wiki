@@ -1,4 +1,4 @@
-![](https://raw.githubusercontent.com/servinglynk/OpenHMISDataWarehouse/master/doc/Notification_Service.png?token=AKParFQTgG9w5RHYWFNnUGKiyC54zK1Dks5VOCO5wA%3D%3D)
+![](hmis-lynk-open-source-docs/doc/WikiContent/Notification_Service.png)
 
 #### Notification Builder 
 Notification builder receives necessary notification detail from the Client / Consumer. 
