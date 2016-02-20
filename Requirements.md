@@ -23,11 +23,14 @@ The Data Warehouse stores and shares out client and project data using the APIs.
 
 ## HMIS Requirements
 * [HMIS Logical Model / 2015](https://github.com/hmis-interop/logical-model/blob/v4.1.0-rc.2/doc/logical_model_diagram.png)
+* [HMIS Data Dictionary/ Sept. 1, 2015](https://www.hudexchange.info/resources/documents/HMIS-Data-Dictionary.pdf)
 * [HMIS Logical Model / 2014](http://www.hudhdx.info/Resources/Vendors/4_0/HMIS_Logical_Model.pdf)
+* [HMIS Data Dictionary / 2014]()
 * [HMIS XSD 4.0.1 / 2014](https://github.com/hmis-interop/xml/blob/v4.0.1/src/HUD_HMIS_Instance.xml)
 * [HMIS XSD (Release Candidate 1) 4.1.0 / 2015](https://github.com/hmis-interop/xml/blob/v4.1.0-rc.1/src/HUD_HMIS.xsd)
 * [HMIS CSV 4.0 / 2014](http://www.hudhdx.info/Resources/Vendors/4_0/HMISCSVSpecifications4_0FINAL.pdf)
 * [HMIS CSV (Draft) 4.1 / 2015](http://alexandriaconsulting.com/Members/ejahn/csv-4-1-draft/at_download/file)
+* [Mapping 2014->2015](https://www.hudexchange.info/resources/documents/Instructions-for-Mapping-Existing-HMIS-Data-for-2014-Version-3-HMIS-Data-Standards-Elements.pdf)
 * [Data Requirements](https://docs.google.com/spreadsheets/d/1ZQrmBSWVghO_s9RH1AGRp44npfqblsU64CyobCkJ_Wc/edit?usp=sharing) from Dept. of Housing and Urban Development (Google Sheet to be versioned in this repository)
 * [Unduplication](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/unduplication-of-new-client-records)
 * [Release of Information](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/Release-Of-Information-Requirements) (not a HUD Requirement, but that comes from the community, when service providers want to share records with each other to improve service delivery, or for analysis/research purposes)
