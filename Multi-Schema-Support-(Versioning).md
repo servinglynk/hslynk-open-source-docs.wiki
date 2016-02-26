@@ -5,7 +5,7 @@ For each schema we will have maintain a separate version of micro service and se
 * Each schema will have to maintain its own common data (like users, trusted apps, ACLs ). So, there need to a sync process that will keep all the common data consistent across the schemas
 * User will have to be authenticated across each schema 
 * Changes to common components should be propagated to each version of code base.
-
+![](https://raw.githubusercontent.com/servinglynk/hmis-lynk-open-source-docs/master/doc/WikiContent/multi-schema%20support/multi_schema_support_1.png)
 # Approach 2:
 Data Base will be divided into 2 schemas.
 *  **_Base schema_** 
