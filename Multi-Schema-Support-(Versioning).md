@@ -6,8 +6,6 @@ For each schema we will have maintain a separate version of micro service and se
 * User will have to be authenticated across each schema 
 * Changes to common components should be propagated to each version of code base.
 
-# pic here 
-
 # Approach 2:
 Data Base will be divided into 2 schemas.
 *  **_Base schema_** 
