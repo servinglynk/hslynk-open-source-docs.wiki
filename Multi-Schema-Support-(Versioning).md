@@ -5,7 +5,7 @@ For each schema we will have maintain a separate version of micro service and se
 * Each schema will have to maintain its own common data (like users, trusted apps, ACLs ). So, there need to a sync process that will keep all the common data consistent across the schemas
 * User will have to be authenticated across each schema 
 * Changes to common components should be propagated to each version of code base.
-[Approach_1](![](https://raw.githubusercontent.com/servinglynk/hmis-lynk-open-source-docs/master/doc/WikiContent/multi-schema%20support/multi_schema_support_1.png))
+![](https://raw.githubusercontent.com/servinglynk/hmis-lynk-open-source-docs/master/doc/WikiContent/multi-schema%20support/multi_schema_support_1.png)
 
 # Approach 2:
 Data Base will be divided into 2 schemas.
@@ -22,7 +22,8 @@ Data Base will be divided into 2 schemas.
 With this approach all the issues with Approach #1 will be addressed however, this approach poses the following issues
 * “hmis-core-service” code maintenance is difficult. If any change made related to user, developer and authorization services need to apply same change in all version “hmis-core-service” projects.
 * "hmis-core-model” will have multiple classes with same name but different packages. In this case maintenance will be difficult.
-[Approach_2](https://raw.githubusercontent.com/servinglynk/hmis-lynk-open-source-docs/master/doc/WikiContent/multi-schema%20support/multi_schema_support_approach_2.png)
+
+![](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/multi-schema%20support/multi_schema_support_approach_2.png)
 
 # Approach 3
 #### They are three kinds of web applications
@@ -53,4 +54,4 @@ A schema specific service module (core-service.v2015, core-servive.v2016 etc). T
 * Organization controller will be moved to user service from client api application (because organization entity is going to be in the base schema).
 * All end points related to sharing rules to be moved to admin application (Because sharing rules entities are moved to version specific schema).
 
-[Approach_3](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/multi-schema%20support/multi_schema_support_approach_3.png)
+![](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/multi-schema%20support/multi_schema_support_approach_3.png)
