@@ -23,7 +23,7 @@ With this approach all the issues with Approach #1 will be addressed however, th
 * "hmis-core-model” will have multiple classes with same name but different packages. In this case maintenance will be difficult.
 
 # Approach 3
-### They are three kinds of web applications,
+#### They are three kinds of web applications
 * Base applications (User Service, Developer Company Service, Authorization Service)
 * Version specific application (client-api, bulk uploader )
 * Admin application
