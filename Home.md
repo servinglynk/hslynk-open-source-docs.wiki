@@ -2,7 +2,7 @@
 
 The HMIS Lynk Open Source Data Warehouse is a different way to do Homeless Management Information Systems (HMIS).  If you don't want to host it yourself, we supply a scalable location where you can place, retrieve, and share your HMIS data.  You figure out how to use the API to get data into the warehouse (by wiring it to your existing apps or building your own).  Once the data is in the Open HMIS Data Warehouse, you can run all your required HMIS reports, or do your own queries. 
 
-![](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/basic_architecture.png)
+![](https://docs.google.com/drawings/d/1Y8uB-XDOkaItltDkf1OG08b3Rf-TUseWnzF0J1SktVo/pub?w=1152&h=1152)
 
 We just do HMIS (so we do one thing well), but since our servers are interoperable, you can make it work with your Coordinated Entry or other health and human services systems.  We see this as the future: interconnected, specialized systems each serving different discrete purposes, so they can be mixed and matched as communities and funding sources require.
 
