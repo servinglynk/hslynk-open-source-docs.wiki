@@ -8,3 +8,5 @@ There is no pattern / theory that recommends how we should name the entities how
 * I beleive, maintaining a different name like dedup_organization, under base schema, is only for conveinience purposes and doesn't have any technical significance.
   * @eric-jahn comment: Appending dedup or not to the beginning is fine either way with me.  And we can make it so the default is to map to the same name in the versioned schema, unless overriden by a mapping.  Then we get the best of both worlds.
 
+* @Sandeep :  I'm proposing  something like this:
+    We should have a DedupClientDaoImpl which would extend ClientDaoImpl. The DedupClientDaoImpl will take care of persisting any table(client or dedup_client) in the base schema and this way we should be able to persist to the base schema via persisting into version specific schema. Additionally, We can always query the base schema by its deduped_client_id to uniquely identify a client. Like I said, I'm not married to (dedup_client or client) the only reason why I'm proposing a 'dedup' word is to easily identify deduped tables.
