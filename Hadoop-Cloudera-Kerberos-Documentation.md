@@ -87,4 +87,9 @@ kinit -v -t /var/run/cloudera-scm-agent/process/98-hive-HIVESERVER2/hive.keytab 
 connect to beeline:
 beeline -u "jdbc:hive2://ip-172-31-10-65.us-west-2.compute.internal:10000/;principal=hive/ip-172-31-10-65.us-west-2.compute.internal@US-WEST-2.COMPUTE.INTERNAL"
 
+
+Note:
+
+http://kb.tableau.com/articles/knowledgebase/connecting-to-hive-server-2-in-secure-mode#connect
+
  
