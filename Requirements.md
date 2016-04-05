@@ -21,7 +21,7 @@ The Data Warehouse stores and shares out client and project data using the APIs.
 * [Use of Big Data](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/Big-Data-within-the-Open-HMIS-Data-Warehouse-Project)
 
 ## HMIS Requirements
-* [HMIS Logical Model / 2015](https://github.com/hmis-interop/logical-model/blob/v4.1.0-rc.2/doc/logical_model_diagram.png)
+* [HMIS Logical Model / 2015](https://github.com/hmis-interop/logical-model/blob/v4.1.0/doc/logical_model_diagram.pdf)
 * [HMIS Data Dictionary/ Sept. 1, 2015](https://www.hudexchange.info/resources/documents/HMIS-Data-Dictionary.pdf)
 * [Logical Model 2014->2015 changes](https://github.com/hmis-interop/logical-model/blob/master/doc/change_lists/logical_model_changes_2014-2015.txt)
 * [HMIS Logical Model / 2014](http://www.hudhdx.info/Resources/Vendors/4_0/HMIS_Logical_Model.pdf)
