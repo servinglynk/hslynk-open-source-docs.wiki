@@ -8,6 +8,7 @@ The Data Warehouse stores and shares out client and project data using the APIs.
    * CRUD methods for all HMIS Logical Model types
  * [Open HMIS Data Warehouse API](https://anypoint.mulesoft.com/apiplatform/apis/#/portals/organizations/1d2d1eb1-46af-4ee8-aa04-bd79ed2764a3/apis/58151/versions/60390)
     * bed management
+    * [CES housing matching](https://anypoint.mulesoft.com/apiplatform/apis/#/portals/organizations/1d2d1eb1-46af-4ee8-aa04-bd79ed2764a3/apis/60339/versions/62798)
     * release of information
     * report request
     * user management
