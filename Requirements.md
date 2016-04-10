@@ -3,11 +3,10 @@ The Data Warehouse stores and shares out client and project data using the APIs.
 
 ## [Overall System Requirements](https://docs.google.com/spreadsheets/d/1UEtWNQEhKeNQNpiK0jfLKH4FRFKsuT8pgKUO1ZenmPQ/edit?usp=sharing) 
 
-(Google Sheet to be versioned in this repository)
 * APIs [Portal](https://anypoint.mulesoft.com/apiplatform/apis/#/portals)
-   * CRUD methods for all HMIS Logical Model types
- * [Open HMIS Data Warehouse API](https://anypoint.mulesoft.com/apiplatform/apis/#/portals/organizations/1d2d1eb1-46af-4ee8-aa04-bd79ed2764a3/apis/58151/versions/60390)
-    * [CES housing unit inventory/shelter bed management API](https://anypoint.mulesoft.com/apiplatform/apis/#/portals/organizations/1d2d1eb1-46af-4ee8-aa04-bd79ed2764a3/apis/58593/versions/60900)
+ * HMIS Client Enrollment APIs
+  *[August 2014 aka "2014 v2"](https://anypoint.mulesoft.com/apiplatform/apis/#/portals/organizations/1d2d1eb1-46af-4ee8-aa04-bd79ed2764a3/apis/58151/versions/60390)
+  * [CES housing unit inventory/shelter bed management API](https://anypoint.mulesoft.com/apiplatform/apis/#/portals/organizations/1d2d1eb1-46af-4ee8-aa04-bd79ed2764a3/apis/58593/versions/60900)
     * [CES housing matching](https://anypoint.mulesoft.com/apiplatform/apis/#/portals/organizations/1d2d1eb1-46af-4ee8-aa04-bd79ed2764a3/apis/60339/versions/62798)
     * release of information
     * report request
