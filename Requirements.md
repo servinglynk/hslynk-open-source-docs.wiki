@@ -4,7 +4,7 @@ The Data Warehouse stores and shares out client and project data using the APIs.
 ## [Overall System Requirements](https://docs.google.com/spreadsheets/d/1UEtWNQEhKeNQNpiK0jfLKH4FRFKsuT8pgKUO1ZenmPQ/edit?usp=sharing) 
 
 (Google Sheet to be versioned in this repository)
-* APIs [Portal](https://anypoint.mulesoft.com/apiplatform/hmis-api/#/portals)
+* APIs [Portal](https://anypoint.mulesoft.com/apiplatform/apis/#/portals)
    * CRUD methods for all HMIS Logical Model types
  * [Open HMIS Data Warehouse API](https://anypoint.mulesoft.com/apiplatform/apis/#/portals/organizations/1d2d1eb1-46af-4ee8-aa04-bd79ed2764a3/apis/58151/versions/60390)
     * bed management
