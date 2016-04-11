@@ -11,10 +11,12 @@ The Data Warehouse stores and shares out client and project data using the APIs.
     * [Housing unit inventory/shelter bed management API](https://anypoint.mulesoft.com/apiplatform/apis/#/portals/organizations/1d2d1eb1-46af-4ee8-aa04-bd79ed2764a3/apis/58593/versions/60900)
     * [Housing matching](https://anypoint.mulesoft.com/apiplatform/apis/#/portals/organizations/1d2d1eb1-46af-4ee8-aa04-bd79ed2764a3/apis/60339/versions/62798)
     * [Coordinated Entry Surveys/Assessments](https://anypoint.mulesoft.com/apiplatform/apis/#/portals/organizations/1d2d1eb1-46af-4ee8-aa04-bd79ed2764a3/apis/58607/versions/60915) 
- * HMISLynk Open 
+ * Administrative APIs
+  * [Authorization service](https://anypoint.mulesoft.com/apiplatform/apis/#/portals/organizations/1d2d1eb1-46af-4ee8-aa04-bd79ed2764a3/apis/59480/versions/61861)
+  * [User and role management](https://anypoint.mulesoft.com/apiplatform/apis/#/portals/organizations/1d2d1eb1-46af-4ee8-aa04-bd79ed2764a3/apis/49611/versions/51455/pages/86976)
   * release of information
   * report request
-  * user management
+  * 
   * access control management
 * [Server Side Detail including Access Control](https://docs.google.com/document/d/1uo-Lb753ChwSrwX9RPKC_TZaa5HBMoAiIks2PUZ1UBs/edit?usp=sharing) (Google Doc to be versioned in this repository)
     * [general non-official recommendations from HUD Technical Assistance](https://github.com/servinglynk/OpenHMISDataWarehouse/blob/master/doc/WikiContent/Data%20Integrity%20Priority%20Workplan%20Recommendation_Final.pdf)
