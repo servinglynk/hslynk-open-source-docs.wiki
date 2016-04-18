@@ -4,15 +4,15 @@ Often when dealing with important client information in the HUD xml file which i
  [Click here](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/hmis-client-deidentify/hmis-client-deidentify.jar) or navigate to 
 https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/hmis-client-deidentify/hmis-client-deidentify.jar
 ## How to run the process:
- Once you download the executable jar file,run the following command after navigating to location where the executable .jar file is via command prompt on your windows machine or Terminal on Mac.
+ Once you download the executable jar file,navigate to location where the executable .jar file exists.
+ Run the following command via command prompt on your windows machine or Terminal on Mac.
 
 java -jar hmis-client-deidentify.jar <filePath><br></br>
                            or <br></br>
 java -jar hmis-client-deidentify.jar /c/temp/HUD_4_0__6.xml<br></br>
 
-Once you run the above command you will see a new file created in the same location where your .jar file and with name something like HUD_1461013719015_deidentified_out.xml where 1461013719015 is the current timestamp.
-## Different responses:
-* On successful run of the process you may see a message like this:<br></br>
+## Different Outcomes:
+* On successful run of the process you will see a message like this:<br></br>
  _Success: Deidentified the clients in the output file :c:\AWS\HUD_1461013719015_deidentified_out.xml_
 * When an input file is not specified you may get an error message: <br></br>
  _Error:Please specify the file name._
