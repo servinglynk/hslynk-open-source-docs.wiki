@@ -1,7 +1,7 @@
 ## Introduction
 Often when dealing with important client information in the HUD XML file which is potentially shared across different vendors, there are possibilities of such information being misused. The client deidentification script is a process where important client information can be stripped out from HUD 4.0 and 4.1 xml which is achieved via an executable Jar file. After running this process important client related fields like First Name, Last Name, SSN will be stripped from the file and DOB will be rounded to the first of the month. For example, if the DOB of a client is listed as (1970-03-05) the generated output file will contain a DOB of 1970-03-01.
 
-Of course, after this is done, there is no longer any way to dedup the data based on client identifiers, 
+Of course, after this is done, there is no longer any way to unduplicate the data based on client identifiers, so it's no longer useful for standard HUD HMIS reporting.
 
 ## Download location:
  [Click here](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/hmis-client-deidentify/hmis-client-deidentify.jar) or navigate to 
