@@ -16,7 +16,7 @@ java -jar hmis-client-deidentify.jar /c/temp/HUD_4_0__6.xml<br></br>
  _Success: Deidentified the clients in the output file :c:\AWS\HUD_1461013719015_deidentified_out.xml_
 * When an input file is not specified you may get an error message: <br></br>
  _Error:Please specify the file name._
-* For other exception and error conditions you may receive an error message: <br></br>
+* For other exceptions and error conditions you may receive an error message: <br></br>
   _Error:Please contact hmislynk administrator or sandeep.dolia@gmail.com on why this process does not work._
 
 ## Notes:
