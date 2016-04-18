@@ -10,8 +10,7 @@ java -jar hmis-client-deidentify.jar /c/temp/HUD_4_0__6.xml
 
 Once you run the above command you will see a new file created in the same location where your .jar file and with name something like HUD_1461013719015_deidentified_out.xml where 1461013719015 is the current timestamp.
 ## Different responses:
-* Success:
-On successful run of the process you may see a command like this:<br></br>
+* On successful run of the process you may see a message like this:<br></br>
 Success: Deidentified the clients in the output file :c:\AWS\HUD_1461013719015_deidentified_out.xml
 * When an input file is not specified you may get an error message: <br></br>
   Please specify the file name.
