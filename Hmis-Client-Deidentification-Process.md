@@ -4,9 +4,9 @@ Often when dealing with important client information in the HUD xml file which i
 ## How to run the process:
 It is very easy to run this process, you need to download this executable jar file then run the following command after navigating to location where the executable .jar file is via command prompt on your windows machine or Terminal on Mac.
 
-java -jar hmis-client-deidentify.jar <filePath>
-or 
-java -jar hmis-client-deidentify.jar /c/temp/HUD_4_0__6.xml
+java -jar hmis-client-deidentify.jar <filePath><br></br>
+                           or <br></br>
+java -jar hmis-client-deidentify.jar /c/temp/HUD_4_0__6.xml<br></br>
 
 Once you run the above command you will see a new file created in the same location where your .jar file and with name something like HUD_1461013719015_deidentified_out.xml where 1461013719015 is the current timestamp.
 ## Different responses:
