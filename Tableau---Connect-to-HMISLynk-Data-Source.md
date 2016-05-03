@@ -15,7 +15,7 @@ If ticket has been assigned, it should be listed as shown above with 10 hours re
 * Authentication: Kerberos
 * Realm: US-WEST-2.COMPUTE.INTERNAL
 * Host FQDN: ip-172-31-10-65.us-west-2.compute.internal
-* Service Name: hive
+* Service Name: hive (case sensitive)
 
 
 
