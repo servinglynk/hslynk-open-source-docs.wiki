@@ -17,5 +17,16 @@ If ticket has been assigned, it should be listed as shown above with 10 hours re
 1. **Host FQDN:** ip-172-31-10-65.us-west-2.compute.internal
 1. **Service Name:** hive (case sensitive)
 
+# Connect to Data Source
+1. **Select Schema**
+1. Click on magnifying glass to search data base
+1. Click on data source to use
+1. **Table**
+1. Click on magnifying glass to search available tables
+1. Drag required tables to work area
+1. Adjust joins as necessary
+
+
+
 
 
