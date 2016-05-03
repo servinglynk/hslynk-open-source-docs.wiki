@@ -17,7 +17,11 @@ The Data Warehouse stores and shares out client and project data using the APIs.
     * release of information
     * report request
 
-For discussion of the HMIS API, please see the [HMIS API Discussion Group](https://groups.google.com/forum/#!forum/hmis-api).  Please note that that discussion group is vendor-neutral: it is for discussing requests, responses, and endpoints, not specific products or business goals.
+> For discussion of the HMIS API, please see the [HMIS API Discussion 
+> Group](https://groups.google.com/forum/#!forum/hmis-api).  Please 
+> note that that discussion group is vendor-neutral: it is for 
+> discussing requests, responses, and endpoints, not specific products > or business goals.
+
 
 
 ### [Server Side Detail including Access Control](https://docs.google.com/document/d/1uo-Lb753ChwSrwX9RPKC_TZaa5HBMoAiIks2PUZ1UBs/edit?usp=sharing) (Google Doc to be versioned in this repository)
