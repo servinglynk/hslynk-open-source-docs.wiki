@@ -12,6 +12,7 @@ If ticket has been assigned, it should be listed as shown above with 10 hours re
 
 ## Tableau - Connect to HIVE
 Open Tableau Desktop
+
 1. Connect/To a server/Cloudera Hadoop
 
 * **Server:** ec2-52-34-38-188.us-west-2.compute.amazonaws.com
