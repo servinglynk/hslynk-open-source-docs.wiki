@@ -6,6 +6,7 @@
 1. Click OK
 ![](http://ctagroup.org/wp-content/uploads/2016/05/KerberosTicket.png)
 If ticket has been assigned, it should be listed as shown above with 10 hours remaining until expired.
+
 # Tableau - Connect to HIVE
 1. Open Tableau Desktop
 1. Connect/To a server/Cloudera Hadoop
