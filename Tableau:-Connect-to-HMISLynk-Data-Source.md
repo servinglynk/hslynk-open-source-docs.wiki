@@ -13,12 +13,13 @@ If ticket has been assigned, it should be listed as shown above with 10 hours re
 ## Tableau - Connect to HIVE
 Open Tableau Desktop
 1. Connect/To a server/Cloudera Hadoop
-1. **Server:** ec2-52-34-38-188.us-west-2.compute.amazonaws.com
-1. **Type:** HiveServer2 
-1. **Authentication:** Kerberos
-1. **Realm:** US-WEST-2.COMPUTE.INTERNAL
-1. **Host FQDN:** ip-172-31-10-65.us-west-2.compute.internal
-1. **Service Name:** hive (case sensitive)
+
+* **Server:** ec2-52-34-38-188.us-west-2.compute.amazonaws.com
+* **Type:** HiveServer2 
+* **Authentication:** Kerberos
+* **Realm:** US-WEST-2.COMPUTE.INTERNAL
+* **Host FQDN:** ip-172-31-10-65.us-west-2.compute.internal
+* **Service Name:** hive (case sensitive)
 
 ## Connect to Data Source
 1. **Select Schema**
