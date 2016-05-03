@@ -1,4 +1,5 @@
 ## MIT Kerberos Ticket
+Open MIT Kerberos Ticket Manager. If necessary, download SW here: https://www.dropbox.com/s/lpgigoxm6t1kaeh/krb5.ini?dl=0
 1. Get Ticket
 1. Principal: ckhmislynkcom/tableau@US-WEST-2.COMPUTE.INTERNAL
 1. Enter password
@@ -8,7 +9,7 @@
 If ticket has been assigned, it should be listed as shown above with 10 hours remaining until expired.
 
 ## Tableau - Connect to HIVE
-1. Open Tableau Desktop
+Open Tableau Desktop
 1. Connect/To a server/Cloudera Hadoop
 1. **Server:** ec2-52-34-38-188.us-west-2.compute.amazonaws.com
 1. **Type:** HiveServer2 
