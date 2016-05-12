@@ -1,1 +1,1 @@
-![](https://raw.githubusercontent.com/servinglynk/hmis-lynk-open-source-docs/master/doc/WikiContent/deployment_diagram.png)
+![](https://raw.githubusercontent.com/servinglynk/hmis-lynk-open-source-docs/master/doc/WikiContent/current-deployment-diagram.PNG)
