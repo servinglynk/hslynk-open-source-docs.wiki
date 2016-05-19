@@ -1,5 +1,5 @@
 * [Requirements](Requirements)
 * [Design](Design)
 * [Deployment](Deployment)
-  * [Description of Each Microservice](MicroserviceDescription)
+  * [Microservice Description](https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki/Description-of-Each-Microservice)
 * [Stand-alone Utility Scripts](Stand-alone Utility Scripts)
