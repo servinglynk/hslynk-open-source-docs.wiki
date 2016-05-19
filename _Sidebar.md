@@ -1,4 +1,5 @@
 * [Requirements](Requirements)
 * [Design](Design)
 * [Deployment](Deployment)
+  * [Description of Each Microservice](MicroserviceDescription)
 * [Stand-alone Utility Scripts](Stand-alone Utility Scripts)
