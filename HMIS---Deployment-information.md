@@ -1,20 +1,21 @@
 ### Web server (www.hmislynk.com)
 Apache Instance :ec2-52-37-128-99.us-west-2.compute.amazonaws.com
 
-### Current Production instances (Release 1.1 apps)
+### Detached Production instances (Release 1.1 apps)
 * Application Server (Tomcat): ec2-52-36-2-74.us-west-2.compute.amazonaws.com
 * DB : hmisdb1.ct16elltavnx.us-west-2.rds.amazonaws.com
 
 
-### Current Test  instances (Mutli Schema apps) 
-* Application Server : ec2-52-38-189-237.us-west-2.compute.amazonaws.com
+### Current Production instances (Mutli Schema apps) 
+* Application Server 1: ec2-52-38-189-237.us-west-2.compute.amazonaws.com
+* Application Server 2: ec2-52-37-76-153.us-west-2.compute.amazonaws.com
 * DB : hmis-multischema-db.ct16elltavnx.us-west-2.rds.amazonaws.com
 
-### Current deployment model
-![](https://raw.githubusercontent.com/servinglynk/hmis-lynk-open-source-docs/master/doc/WikiContent/current-deployment-diagram.PNG)
+### Current deployment model (as of 05/20/2016)
+![](https://raw.githubusercontent.com/servinglynk/hmis-lynk-open-source-docs/master/doc/WikiContent/multischema-deployment-diagram.PNG)
 
-### TO BE deployment model
-![](https://raw.githubusercontent.com/servinglynk/hmis-lynk-open-source-docs/master/doc/WikiContent/ToBe-deployment-diagram.PNG)
+### Past deployment model (until 05/19/2016)
+![](https://raw.githubusercontent.com/servinglynk/hmis-lynk-open-source-docs/master/doc/WikiContent/current-deployment-diagram.PNG)
 
 
 ### Jenkins Build & Deployment Jobs (Release 1.1)
