@@ -12,7 +12,7 @@ Apache Instance :ec2-52-37-128-99.us-west-2.compute.amazonaws.com
 * DB : hmis-multischema-db.ct16elltavnx.us-west-2.rds.amazonaws.com
 
 ### Current deployment model (as of 05/20/2016)
-![](https://raw.githubusercontent.com/servinglynk/hmis-lynk-open-source-docs/master/doc/WikiContent/multischema-deployment-diagram.PNG)
+![](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/multischema_deployment_diagram.png)
 
 ### Past deployment model (until 05/19/2016)
 ![](https://raw.githubusercontent.com/servinglynk/hmis-lynk-open-source-docs/master/doc/WikiContent/current-deployment-diagram.PNG)
