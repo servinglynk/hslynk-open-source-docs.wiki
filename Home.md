@@ -6,7 +6,8 @@ The HMIS Lynk Open Source Data Warehouse is a different way to do Homeless Manag
 
 We just do HMIS/Coordinated Entry (so we do one thing well), but since our servers are interoperable, you can make it work with your other health and human services systems.  We see this as the future: interconnected, specialized systems each serving different discrete purposes, so they can be mixed and matched as communities and funding sources require.
 
-To learn more about the Open HMIS Data Warehouse development, click on the sections below.  For installation instructions, see the [INSTALL](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/INSTALL.md) file.  All the code is [here](https://github.com/servinglynk/hmis-lynk-open-source) and it's all open source.
+To learn more about the Open HMIS Data Warehouse development, click on the sections below.  For installation instructions, see the [INSTALL](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/INSTALL.md) file.  All the code is [here](https://github.com/servinglynk/hmis-lynk-open-source) and it's all open source. The coordinated entry service code is [here](
+https://github.com/hserv/coordinated-entry/wiki)
 
 [Requirements](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/Requirements)
 
