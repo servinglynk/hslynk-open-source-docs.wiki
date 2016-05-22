@@ -103,6 +103,11 @@ The Data Warehouse stores and shares out client and project data using the APIs.
  * Unduplication of records and import
  * Storage in HBase for analysis by Tableau as Data Source
 
+## Coordinated Entry System (CES) Service requirements are:
+ * Assessment and Custom Survey Builder [Requirements](https://github.com/hserv/coordinated-entry/wiki/custom-survey-service#functional-requirements)
+ * Housing Matching Service [Requirements](https://github.com/hserv/coordinated-entry/wiki/housing-matching-service#functional-requirements)
+ * Housing Inventory Service [Requirements](https://github.com/hserv/coordinated-entry/wiki/housing-inventory-service#functional-requirements-of-housing-inventory-storage-component)
+
 ## Self-Serve Data Mart Requirements
 
 The self-service Data Mart is the functionality of the project whereby data (both client and project records) are obfuscated and published for paid access or for open data access, depending on the arrangement.  It is the future direction that CTA and others wish to go with this project.  The Data Mart, just like the overall project, can be installed and run standalone, or on the SaaS hosted by ServingLynk.
