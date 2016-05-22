@@ -103,7 +103,7 @@ The Data Warehouse stores and shares out client and project data using the APIs.
  * Unduplication of records and import
  * Storage in HBase for analysis by Tableau as Data Source
 
-## Coordinated Entry System (CES) Service requirements are:
+## Coordinated Entry System (CES) Service Requirements 
  * Assessment and Custom Survey Builder [Requirements](https://github.com/hserv/coordinated-entry/wiki/custom-survey-service#functional-requirements)
  * Housing Matching Service [Requirements](https://github.com/hserv/coordinated-entry/wiki/housing-matching-service#functional-requirements)
  * Housing Inventory Service [Requirements](https://github.com/hserv/coordinated-entry/wiki/housing-inventory-service#functional-requirements-of-housing-inventory-storage-component)
