@@ -3,6 +3,7 @@
 * Description of HMISLynk:
 * [code repo](https://github.com/servinglynk/hmis-lynk-open-source)
 * [project wiki](https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki)
+* [issue tracker](https://github.com/servinglynk/hmis-lynk-open-source-docs/issues)
 * list of our [APIs](https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki/Requirements#apis-portal)
 * our public slack chat room, email eric@alexandriaconsulting.com to get an invite to https://hmislynk.slack.com)
 
