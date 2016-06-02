@@ -1,6 +1,12 @@
+# HMISLynk Resources for CodaPalooza Developers:
 
+* Description of HMISLynk:
+* code link
+* wiki link
+* API link
+* our public slack chat (email [Eric](eric@alexandriaconsulting.com) to get an invite)
 
-
+# CodaPalooza Module Mappings
 
 | [[Needs|title-link]] | [[Existing Work|title2-link]] | [[Notes|title3-link]] |
 | --- | --- | --- |
@@ -14,12 +20,3 @@
 [[Module #8 Big Idea Room] | [[none|]] | [[need more clarification|]]
 [[Module #9 Keeping people out of Jail There are numerous data sources that currently exist in isolated forms across Hillsborough County in government and non­government agencies/charities. ​By connecting these silos of information and better equipping case managers to support their pre­homeless & homeless clients in resolving their legal issues, we remove barriers to self­sufficiency. Specifically, this module is looking to create an incident monitoring and managing platform.]] | [[none, would be good to have|]] | [[none|]]
 
-
- 
-
-HMISLynk Resources:
-
-code link
-wiki link
-API link
-slack chat discussion link to reach HMISLynk developers directly
