@@ -11,6 +11,9 @@
 [[Module #5 Community Engagement and Communication Summary: Build a module that would allow people outside the current service providers to provide aid and communication of how they would like to help and what they are doing in the community.]] | [[none, would be good to have|]] | [[none|]]
 [[Module #6 Self help system for the homeless]] | [[none, would be good to have|]] | [[none|]]
 [[Module #7 Tele­mental health. Integration of mental health telemedicine solution that is ​reimbursed under Medicare​ and Medicaid to provide support for homeless individuals that need mental health treatment without the stigma of going to a facility.]] | [[none, would be good to have|]] | [[none|]]
+[[Module #8 Big Idea Room] | [[none|]] | [[need more clarification|]]
+[[Module #9 Keeping people out of Jail There are numerous data sources that currently exist in isolated forms across Hillsborough County in government and non­government agencies/charities. ​By connecting these silos of information and better equipping case managers to support their pre­homeless & homeless clients in resolving their legal issues, we remove barriers to self­sufficiency. Specifically, this module is looking to create an incident monitoring and managing platform.] | [[none, would be good to have|]] | [[none|]]
+
 
  
 
