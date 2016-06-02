@@ -8,7 +8,9 @@
 | [[Module #2: Advanced Reporting and Data Sharing| ]] | [[HMISLynk Big Data Warehouse|]] | [[Unduplication using OpenEMPI.org|]] |
 | [[Module #3: Housing resources for landlords to take advantage of voucher programs| ]] | [[none, would be good to have an app providing this|]] | [[could interface with the existing Housing Inventory and matching APIs|]]| 
 [[Module #4 Make resources more available and easier to use.| ]] | [[HMIS APIs, ODBC/Hive Access to Big Data Warehouse|]] | [[none|]]
-[[Module #5 Community Engagement and Communication Summary: Build a module that would allow people outside the current service providers to provide aid and communication of how they would like to help and what they are doing in the community. ]] | [[none, would be good to have|]] | [[none|]]
+[[Module #5 Community Engagement and Communication Summary: Build a module that would allow people outside the current service providers to provide aid and communication of how they would like to help and what they are doing in the community.]] | [[none, would be good to have|]] | [[none|]]
+[[Module #6 Self help system for the homeless]] | [[none, would be good to have|]] | [[none|]]
+ 
 
 HMISLynk Resources:
 
