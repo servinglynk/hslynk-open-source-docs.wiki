@@ -1,9 +1,9 @@
 # HMISLynk Resources for CodaPalooza Developers:
 
 * Description of HMISLynk:
-* code link
-* wiki link
-* API link
+* [code repo](https://github.com/servinglynk/hmis-lynk-open-source)
+* [project wiki](https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki)
+* list of our [APIs](https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki/Requirements#apis-portal)
 * our public slack chat room, email eric@alexandriaconsulting.com to get an invite to https://hmislynk.slack.com)
 
 # CodaPalooza Module Mappings
