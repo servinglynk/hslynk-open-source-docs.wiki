@@ -10,6 +10,8 @@
 [[Module #4 Make resources more available and easier to use.| ]] | [[HMIS APIs, ODBC/Hive Access to Big Data Warehouse|]] | [[none|]]
 [[Module #5 Community Engagement and Communication Summary: Build a module that would allow people outside the current service providers to provide aid and communication of how they would like to help and what they are doing in the community.]] | [[none, would be good to have|]] | [[none|]]
 [[Module #6 Self help system for the homeless]] | [[none, would be good to have|]] | [[none|]]
+[[Module #7 Tele­mental health. Integration of mental health telemedicine solution that is ​reimbursed under Medicare​ and Medicaid to provide support for homeless individuals that need mental health treatment without the stigma of going to a facility.]] | [[none, would be good to have|]] | [[none|]]
+
  
 
 HMISLynk Resources:
