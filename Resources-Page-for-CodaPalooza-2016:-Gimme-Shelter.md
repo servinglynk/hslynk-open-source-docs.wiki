@@ -7,9 +7,8 @@
 | [[Module #1: Mobile Application for conducting the Point­-in-­Time Homeless Count Survey| ]] | [[Home App 2|http://ctagroup.org/home-app-2/]] | [[Javascript/Meteor Mobile Web App code| https://github.com/ctagroup/home-app/tree/meteor]] |
 | [[Module #2: Advanced Reporting and Data Sharing| ]] | [[HMISLynk Big Data Warehouse|]] | [[Unduplication using OpenEMPI.org|]] |
 | [[Module #3: Housing resources for landlords to take advantage of voucher programs| ]] | [[none, would be good to have an app providing this|]] | [[could interface with the existing Housing Inventory and matching APIs|]]| 
-[[Module #4 Make resources more available and easier to use.| ]] | [[HMIS APIs, ODBC|Hive Access to Big Data Warehouse|]] | [[|]]
+[[Module #4 Make resources more available and easier to use.| ]] | [[HMIS APIs, ODBC/Hive Access to Big Data Warehouse|]] | [[|]]
 
-Module #4 Make resources more available and easier to use. 
 
 HMISLynk Resources:
 
