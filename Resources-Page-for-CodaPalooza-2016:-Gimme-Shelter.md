@@ -9,3 +9,8 @@
 | [[Module #3: Housing resources for landlords to take advantage of voucher programs| ]] | [[none, would be good to have an app providing this|]] | [[could interface with the existing Housing Inventory and matching APIs|]]
 
 HMISLynk Resources:
+
+code link
+wiki link
+API link
+slack chat discussion link to reach HMISLynk developers directly
