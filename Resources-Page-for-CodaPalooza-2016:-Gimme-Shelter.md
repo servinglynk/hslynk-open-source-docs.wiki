@@ -4,7 +4,7 @@
 * code link
 * wiki link
 * API link
-* our public slack chat (email [Eric](email:eric@alexandriaconsulting.com) to get an invite)
+* our public slack chat (email [Eric](email:eric@alexandriaconsulting.com) to get an invite to https://hmislynk.slack.com)
 
 # CodaPalooza Module Mappings
 
