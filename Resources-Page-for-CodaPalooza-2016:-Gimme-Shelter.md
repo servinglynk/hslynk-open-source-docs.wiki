@@ -5,7 +5,7 @@
   * 3rd party apps (like the work-in-progress JavaScript Home App) use HMISLynk to store their HMIS data in real time.  
   * Many apps in a given community can use it as a central data source.
   * Or, you can just it as a data warehouse, and hook analytic/visualization tools (like Tableau) up to its Big Data Hadoop/HBase warehouse.  
-  * It also has Coordinated Entry APIs, as well as regular HMIS APIs.  Check out these links for more info.  These consist of a custom Survey Builder tool, Housing Inventory, and Housing Matching microservices, with HOME App 2 serving as the mobile web app for users.
+  * It also has Coordinated Entry APIs, as well as regular HMIS APIs.  Coordinated Entry consists of a Custom Survey Design tool (stores survey designs and the survey responses), Housing Inventory, and Housing Matching microservices, with HOME App 2 serving as the mobile web app for users.  Check out these links for more info.  
 * [code repo](https://github.com/servinglynk/hmis-lynk-open-source)
 * [project wiki](https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki)
 * [issue tracker](https://github.com/servinglynk/hmis-lynk-open-source-docs/issues)
@@ -16,7 +16,7 @@
 
 | [[Needs|title-link]] | [[Existing Work|title2-link]] | [[Notes|title3-link]] |
 | --- | --- | --- |
-| [[Module #1: Mobile Application for conducting the Point­-in-­Time Homeless Count Survey| ]] | [[Home App 2|http://ctagroup.org/home-app-2/]] | [[Javascript/Meteor Mobile Web App code| https://github.com/ctagroup/home-app/tree/meteor]] |
+| [[Module #1: Mobile Application for conducting the Point­-in-­Time Homeless Count Survey]] | [[Home App 2|http://ctagroup.org/home-app-2/]] | [[Javascript/Meteor Mobile Web App code| https://github.com/ctagroup/home-app/tree/meteor]] |
 | [[Module #2: Advanced Reporting and Data Sharing| ]] | [[HMISLynk Big Data Warehouse|]] | [[HMISLynk has already incorporated unduplication as a microservice using OpenEMPI.org . It have exposed Hadoop/HBase via Hive to products like Tableau, secured by Kerberos.  We have a notification framework for sharing data outside the system.|]] |
 | [[Module #3: Housing resources for landlords to take advantage of voucher programs| ]] | [[none, would be good to have an app providing this|]] | [[could interface with the existing Housing Inventory and matching APIs|]]| 
 [[Module #4 Make resources more available and easier to use.| ]] | [[HMIS APIs, ODBC/Hive Access to Big Data Warehouse|]] | [[none|]]
