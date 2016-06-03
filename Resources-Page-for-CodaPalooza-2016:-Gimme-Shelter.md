@@ -13,7 +13,7 @@ Please check out these links for more info on HMISLynk:
 * [issue tracker](https://github.com/servinglynk/hmis-lynk-open-source-docs/issues)
 * list of our [APIs](https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki/Requirements#apis-portal)
 * our public slack chat room, email eric@alexandriaconsulting.com to get an invite to https://hmislynk.slack.com)
-* request to collaborate in this github project.
+* request to collaborate in this github project and the [coordinated entry](https://github.com/hserv/coordinated-entry) and [Home App](https://github.com/ctagroup/home-app/tree/meteor) ones, as well.
 
 # CodaPalooza Module Mappings
 
