@@ -3,7 +3,9 @@
 * Quick Description of the Open Source HMISLynk: 
   * HMISLynk is simply a "faceless" web service. It has no user interface, except for the administration pages (for setting up new users and for bulk uploads of HMIS XML and CSV).  
   * 3rd party apps (like the work-in-progress JavaScript Home App) use HMISLynk to store their HMIS data in real time.  
-  * Many apps in a given community can use it as a central data source.     Or, you can just it as a data warehouse, and hook analytic/visualization tools (like Tableau) up to its Big Data Hadoop/HBase warehouse.  It also has Coordinated Entry APIs, as well as regular HMIS APIs.  Check out these links for more info.   
+  * Many apps in a given community can use it as a central data source.
+  * Or, you can just it as a data warehouse, and hook analytic/visualization tools (like Tableau) up to its Big Data Hadoop/HBase warehouse.  
+  * It also has Coordinated Entry APIs, as well as regular HMIS APIs.  Check out these links for more info.   
 * [code repo](https://github.com/servinglynk/hmis-lynk-open-source)
 * [project wiki](https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki)
 * [issue tracker](https://github.com/servinglynk/hmis-lynk-open-source-docs/issues)
