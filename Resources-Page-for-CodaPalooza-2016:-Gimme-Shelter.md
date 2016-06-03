@@ -5,7 +5,7 @@
   * 3rd party apps (like the work-in-progress JavaScript Home App) use HMISLynk to store their HMIS data in real time.  
   * Many apps in a given community can use it as a central data source.
   * Or, you can just it as a data warehouse, and hook analytic/visualization tools (like Tableau) up to its Big Data Hadoop/HBase warehouse.  
-  * It also has Coordinated Entry APIs, as well as regular HMIS APIs.  Coordinated Entry consists of a Custom Survey Design tool (stores survey designs and the survey responses), Housing Inventory, and Housing Matching microservices, with HOME App 2 serving as the mobile web app for users.  
+  * It also has Coordinated Entry APIs, as well as regular HMIS APIs.  Coordinated Entry consists of a Custom Survey Design tool (stores survey designs and the survey responses), Housing Inventory, and Housing Matching microservices, with HOME App 2 serving as the mobile web app for users. The microservice portion of Coordinated Entry code is all here: https://github.com/hserv/coordinated-entry .
 
 Please check out these links for more info on HMISLynk:  
 * [code repo](https://github.com/servinglynk/hmis-lynk-open-source)
@@ -13,13 +13,14 @@ Please check out these links for more info on HMISLynk:
 * [issue tracker](https://github.com/servinglynk/hmis-lynk-open-source-docs/issues)
 * list of our [APIs](https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki/Requirements#apis-portal)
 * our public slack chat room, email eric@alexandriaconsulting.com to get an invite to https://hmislynk.slack.com)
+* request to collaborate in this github project.
 
 # CodaPalooza Module Mappings
 
-| Needs | Existing Work in HMISLynk and HOME mobile app | Notes |
+| Needs | Existing Work in HMISLynk and HOME mobile app that may meet some of this requirement | Notes |
 | --- | --- | --- |
 | Module #1: Mobile Application for conducting the Point­-in-­Time Homeless Count Survey | [[Home App 2|http://ctagroup.org/home-app-2/]] | [[Javascript/Meteor Mobile Web App code| https://github.com/ctagroup/home-app/tree/meteor]] |
-| Module #2: Advanced Reporting and Data Sharing | Hadoop/HBase/Hive Big Data Warehouse | HMISLynk has already incorporated unduplication as a microservice using OpenEMPI.org . It have exposed Hadoop/HBase via Hive to products like Tableau, secured by Kerberos.  We have a notification framework for sharing data outside the system. |
+| Module #2: Advanced Reporting and Data Sharing | Hadoop/HBase/Hive Big Data Warehouse | HMISLynk has already incorporated unduplicated client ids as a microservice using OpenEMPI.org . This creates duplicate clients from occuring.  It also remembers the source system IDs to avoid importing duplicate records, like client enrollments.  For reporting, HMISLynk has exposed Hadoop/HBase via Hive to 3rd party products like Tableau, secured by Kerberos.  We have a notification framework for sharing data outside the system. |
 | Module #3: Housing resources for landlords to take advantage of voucher programs | none, would be good to have an app providing this  | could interface with the existing Housing Inventory and matching APIs | 
 Module #4 Make resources more available and easier to use. | HMIS APIs, ODBC/Hive Access to Big Data Warehouse | none |
 Module #5 Community Engagement and Communication Summary: Build a module that would allow people outside the current service providers to provide aid and communication of how they would like to help and what they are doing in the community. | none, would be good to have | none |
