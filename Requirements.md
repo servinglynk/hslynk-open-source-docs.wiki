@@ -38,6 +38,7 @@ The Data Warehouse stores and shares out client and project data using the APIs.
 
 ## HMIS Requirements
 * handy table of all formats/versions of HMIS: https://github.com/hmis-interop/logical-model/wiki/HMIS-Data-Standard-Versions
+* a [detailed spreadsheet](hmis-lynk-open-source-docs/doc/WikiContent/DS+mapping+document.ods) of all the data element changes throughout all the years.  Check out the "master" tab.
 * [HMIS Logical Model / 2015](https://github.com/hmis-interop/logical-model/blob/v4.1.0/doc/logical_model_diagram.pdf)
 * [HMIS Data Dictionary/ Sept. 1, 2015](https://www.hudexchange.info/resources/documents/HMIS-Data-Dictionary.pdf)
 * [Logical Model 2014->2015 changes](https://github.com/hmis-interop/logical-model/blob/master/doc/change_lists/logical_model_changes_2014-2015.txt)
