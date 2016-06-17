@@ -10,6 +10,8 @@ https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiCo
  Once you download the executable jar file,navigate to location where the executable .jar file exists.
  Run the following command via command prompt on your windows machine or Terminal on Mac.
 
+cd to the folder where .jar file is on the command prompt/Terminal.
+
 java -jar hmis-client-deidentify.jar <filePath><br></br>
                            or <br></br>
 java -jar hmis-client-deidentify.jar /c/temp/HUD_4_0__6.xml<br></br>
