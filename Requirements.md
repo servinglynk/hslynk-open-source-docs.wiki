@@ -76,6 +76,7 @@ The Data Warehouse stores and shares out client and project data using the APIs.
   * [APR Test Data](https://github.com/servinglynk/hmis-lynk-open-source-docs/tree/master/doc/apr_test_data)
   * [APR example - Indianapolis (this may be a little out-of-date, since there have been programming changes))] (http://indycoc.org/wp-content/uploads/2014/04/chip-hmis-apr-for-year-end-8-1-12-7-31-13.pdf)
   * [Video Tutorial - older](https://www.hudexchange.info/resource/coc-apr/index_scale.html)
+  * [Definition of Chronic Homelessness](https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki/Chronic-Homelessness-Calculation)
   
 ##### AHAR Report 
   * [AHAR Report Requirements - Pseudocode expected soon from HUD](https://www.hudexchange.info/resources/documents/Introductory-Guide-to-the-2015-AHAR.pdf)
