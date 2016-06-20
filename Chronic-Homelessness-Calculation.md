@@ -1,4 +1,9 @@
-**2014 and 2015 Standards**
+# **2014 and 2015 Standards**
+## Prose:
+
+## Pseudocode:
+
+```
 IF: [Age @ Entry] >=18 
 
 AND IF: [disabling condition] = yes
@@ -13,7 +18,7 @@ AND (
 IF: [Continuously Homeless for at Least One Year]="Yes" 
 OR IF: [Total Number of Times the Client has been on the streets in ES, or SH in the Past Three Years including today]="4 or more"
 )
-
+```
 
 # **2016 Standards**
 
@@ -27,6 +32,7 @@ occasions in the last 3 years, where the combined occasions total a length of ti
 living in a situation other than a place not meant for human habitation, in an emergency shelter, or in a safe haven. 
 
 ## Pseudocode:
+```
 IF: [Age @ Entry] >=18 
 
 AND IF: [disabling condition] = "yes"
@@ -49,3 +55,4 @@ IF: Each period separating the occasions must include at least seven nights of l
 )
 
 )
+```
