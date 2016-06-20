@@ -8,7 +8,7 @@ IF: [Age @ Entry] >=18
 AND IF: [disabling condition] = yes
 
 AND (
-    * IF: [Residence Prior to Project Entry] = Place not meant for habitation (HUD)"
+ * IF: [Residence Prior to Project Entry] = Place not meant for habitation (HUD)"
     * OR IF: [Residence Prior to Project Entry] = "Emergency shelter, including hotel or motel paid for with emergency shelter voucher(HUD)"
     * OR IF: [Residence Prior to Project Entry] = "Safe Haven (HUD)"
 ) 
