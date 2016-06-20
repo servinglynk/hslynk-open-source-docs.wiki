@@ -46,7 +46,7 @@ AND
  * OR: 
   * IF: ( [regardless of where they stayed last night, that the number of times the client has been on the
 streets, in es, or sh in the past three years including today] = "4" 
-  * AND (
+  * AND
     * IF: [total number of months homeless on the street, in ES, or SH in the past three years] >= 113 (More than 12 months)
 
   * AND 
