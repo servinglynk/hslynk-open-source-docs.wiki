@@ -3,7 +3,7 @@ Open Tableau Desktop
 
 1. Connect/To a server/Cloudera Hadoop
 
-* **Server:** ec2-52-34-38-188.us-west-2.compute.amazonaws.com
+* **Server:** ec2-52-25-176-93.us-west-2.compute.amazonaws.com
 * **Type:** HiveServer2 
 * **Authentication:** User Name and Password
 
