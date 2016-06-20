@@ -13,7 +13,7 @@ Chronically homeless. (1) An individual who:
 (2) An individual who has been residing in an institutional care facility, including a jail, substance abuse or mental health treatment facility, hospital, or other similar facility, for fewer than 90 days and met all of the criteria in paragraph (1) of this definition, before entering that facility; or
 
 (3) A family with an adult head of household (or if there is no adult in the family, a minor head of household) who meets all of the criteria in paragraph (1) of this definition, including a family whose composition has fluctuated while the head of household has been homeless.
--from [here](http://www.federalregister.com/Browse/Document/usa/na/fr/2012/7/31/2012-17546)
+[source](http://www.federalregister.com/Browse/Document/usa/na/fr/2012/7/31/2012-17546)
 
 
 ## Pseudocode:
@@ -64,7 +64,7 @@ nights of living in a situation other than
 a place not meant for human habitation,
 in an emergency shelter, or in a safe
 haven. 
--from [here](https://www.hudexchange.info/resources/documents/Defining-Chronically-Homeless-Final-Rule.pdf)  
+[source](https://www.hudexchange.info/resources/documents/Defining-Chronically-Homeless-Final-Rule.pdf)  
 
 ## Pseudocode:
 
