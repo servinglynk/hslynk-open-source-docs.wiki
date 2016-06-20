@@ -2,10 +2,18 @@
 published July 31, 2012, in the Federal Register (77 FR 45422) 
 
 ## Prose 
-“either (1) an unaccompanied homeless individual with a disabling condition who
-has been continuously homeless for a year or more, OR (2) an unaccompanied
-individual with a disabling condition who has had at least four episodes of
-homelessness in the past three years.” from [here](https://www.hudexchange.info/resources/documents/DefiningChronicHomeless.pdf)
+Chronically homeless. (1) An individual who:
+
+(i) Is homeless and lives in a place not meant for human habitation, a safe haven, or in an emergency shelter; and
+
+(ii) Has been homeless and living or residing in a place not meant for human habitation, a safe haven, or in an emergency shelter continuously for at least one year or on at least four separate occasions in the last 3 years; and
+
+(iii) Can be diagnosed with one or more of the following conditions: substance use disorder, serious mental illness, developmental disability (as defined in section 102 of the Developmental Disabilities Assistance Bill of Rights Act of 2000 (42 U.S.C. 15002)), post-traumatic stress disorder, cognitive impairments resulting from brain injury, or chronic physical illness or disability;
+
+(2) An individual who has been residing in an institutional care facility, including a jail, substance abuse or mental health treatment facility, hospital, or other similar facility, for fewer than 90 days and met all of the criteria in paragraph (1) of this definition, before entering that facility; or
+
+(3) A family with an adult head of household (or if there is no adult in the family, a minor head of household) who meets all of the criteria in paragraph (1) of this definition, including a family whose composition has fluctuated while the head of household has been homeless.
+[here](http://www.federalregister.com/Browse/Document/usa/na/fr/2012/7/31/2012-17546)
 
 
 ## Pseudocode:
