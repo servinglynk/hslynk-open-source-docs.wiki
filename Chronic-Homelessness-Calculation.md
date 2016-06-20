@@ -30,13 +30,34 @@ AND
 published December 4, 2015, in the Federal Register (80 FR 75791) 
 
 ## Prose:
-2016 in prose from [here](https://sakai.lampschools.org/access/content/group/44c5c653-66cd-47c3-9c06-44d89ed087ff/Minutes%20Agendas%20and%20Recordings/2016%20Software%20Vendor%20Forums/2016%201%2007%20Software%20Provider%20Meeting%20Synopsis.pdf): 
-**Chronic Homelessness Definition Review**
-A “chronically homeless” individual is defined to mean a homeless individual with a disability who lives either in a place not meant for human habitation, a safe haven, or in an emergency shelter, or, in an institutional care facility if the individual has been living in the facility for fewer than 90 days and had been living in a place not meant for human habitation, a safe haven, or in an emergency shelter immediately before entering the institutional care facility.
-
-In order to meet the “chronically homeless” definition, the individual also must have been living as described above continuously for at least 12 months, or on at least four separate
-occasions in the last 3 years, where the combined occasions total a length of time of at least 12 months. Each period separating the occasions must include at least seven nights of
-living in a situation other than a place not meant for human habitation, in an emergency shelter, or in a safe haven. 
+2016 in prose from [here]
+**Chronic Homelessness Definition**
+A ‘‘chronically homeless’’ individual
+is defined to mean a homeless
+individual with a disability who lives
+either in a place not meant for human
+habitation, a safe haven, or in an
+emergency shelter, or in an institutional
+care facility if the individual has been
+living in the facility for fewer than 90
+days and had been living in a place not
+meant for human habitation, a safe
+haven, or in an emergency shelter
+immediately before entering the
+institutional care facility. In order to
+meet the ‘‘chronically homeless’’
+definition, the individual also must
+have been living as described above
+continuously for at least 12 months, or
+on at least four separate occasions in the
+last 3 years, where the combined
+occasions total a length of time of at
+least 12 months. Each period separating
+the occasions must include at least 7
+nights of living in a situation other than
+a place not meant for human habitation,
+in an emergency shelter, or in a safe
+haven. from: [here](https://www.hudexchange.info/resources/documents/Defining-Chronically-Homeless-Final-Rule.pdf)  
 
 ## Pseudocode:
 
