@@ -47,7 +47,7 @@ AND (
   * IF: ( [regardless of where they stayed last night, that the number of times the client has been on the
 streets, in es, or sh in the past three years including today] = "4" 
   * AND (
-   * IF: [total number of months homeless on the street, in ES, or SH in the past three years] >= 113 (More than 12 months)
+    * IF: [total number of months homeless on the street, in ES, or SH in the past three years] >= 113 (More than 12 months)
 )
   * AND (
     * IF: Each period separating the occasions must include at least seven nights of living in a situation other than a place not meant for human habitation, in an emergency shelter, or in a safe haven.)
