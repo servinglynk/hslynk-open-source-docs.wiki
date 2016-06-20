@@ -1,10 +1,11 @@
 # **2014 and 2015 Standards**
 published July 31, 2012, in the Federal Register (77 FR 45422) 
 
-## Prose from [here](https://www.hudexchange.info/resources/documents/DefiningChronicHomeless.pdf):“either (1) an unaccompanied homeless individual with a disabling condition who
+## Prose 
+“either (1) an unaccompanied homeless individual with a disabling condition who
 has been continuously homeless for a year or more, OR (2) an unaccompanied
 individual with a disabling condition who has had at least four episodes of
-homelessness in the past three years.” T
+homelessness in the past three years.” from [here](https://www.hudexchange.info/resources/documents/DefiningChronicHomeless.pdf)
 
 
 ## Pseudocode:
