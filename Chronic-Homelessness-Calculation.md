@@ -1,4 +1,4 @@
-# **2014 and 2015 Standards**
+# **2014 and 2015 HMIS Data Standards**
 published July 31, 2012, in the Federal Register (77 FR 45422) 
 
 ## Prose 
@@ -34,7 +34,7 @@ AND
 
 
 
-# **2016 Standards**
+# **2016 HMIS Data Standards**
 published December 4, 2015, in the Federal Register (80 FR 75791) 
 
 ## Prose:
