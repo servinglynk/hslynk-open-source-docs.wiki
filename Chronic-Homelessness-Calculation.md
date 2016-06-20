@@ -30,8 +30,6 @@ AND
 published December 4, 2015, in the Federal Register (80 FR 75791) 
 
 ## Prose:
-2016 in prose from [here]
-**Chronic Homelessness Definition**
 A ‘‘chronically homeless’’ individual
 is defined to mean a homeless
 individual with a disability who lives
