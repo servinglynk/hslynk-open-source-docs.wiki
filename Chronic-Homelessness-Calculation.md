@@ -1,5 +1,11 @@
 # **2014 and 2015 Standards**
-## Prose:
+published July 31, 2012, in the Federal Register (77 FR 45422) 
+
+## Prose from [here](https://www.hudexchange.info/resources/documents/DefiningChronicHomeless.pdf):“either (1) an unaccompanied homeless individual with a disabling condition who
+has been continuously homeless for a year or more, OR (2) an unaccompanied
+individual with a disabling condition who has had at least four episodes of
+homelessness in the past three years.” T
+
 
 ## Pseudocode:
 
@@ -20,6 +26,7 @@ AND
 
 
 # **2016 Standards**
+published December 4, 2015, in the Federal Register (80 FR 75791) 
 
 ## Prose:
 2016 in prose from [here](https://sakai.lampschools.org/access/content/group/44c5c653-66cd-47c3-9c06-44d89ed087ff/Minutes%20Agendas%20and%20Recordings/2016%20Software%20Vendor%20Forums/2016%201%2007%20Software%20Provider%20Meeting%20Synopsis.pdf): 
