@@ -1,7 +1,8 @@
-### Download script
+### Download Script
 Download the script here: https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/hmis-client-deidentify/hmis-client-deidentify.jar
 
 Click on View Raw
+### Running Script
 
 * Find your Java Bin directory. It might be located similar to here: C:\Program Files (x86)\Java\jre7\bin
 
