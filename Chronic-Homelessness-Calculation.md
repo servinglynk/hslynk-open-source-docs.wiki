@@ -25,21 +25,6 @@ Chronically homeless. (1) An individual who:
 
 from [Oct 2015 Glossary](https://www.hudexchange.info/resources/documents/HMIS-Standard-Reporting-Terminology-Glossary.pdf)
 
-~~IF: [Age @ Entry] >=18 
-
-AND IF: [disabling condition] = yes
-
-AND 
- * IF: [Residence Prior to Project Entry] = Place not meant for habitation (HUD)"
- * OR IF: [Residence Prior to Project Entry] = "Emergency shelter, including hotel or motel paid for with emergency shelter voucher(HUD)"
- * OR IF: [Residence Prior to Project Entry] = "Safe Haven (HUD)"
- 
-
-AND 
- * IF: [Continuously Homeless for at Least One Year]="Yes" 
- * OR IF: [Total Number of Times the Client has been on the streets in ES, or SH in the Past Three Years including today]="4 or more"
-~~
-
 
 # **2016 HMIS Data Standards**
 published December 4, 2015, in the Federal Register (80 FR 75791) 
