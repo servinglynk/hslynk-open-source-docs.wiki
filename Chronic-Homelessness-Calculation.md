@@ -15,6 +15,7 @@ Chronically homeless. (1) An individual who:
 (3) A family with an adult head of household (or if there is no adult in the family, a minor head of household) who meets all of the criteria in paragraph (1) of this definition, including a family whose composition has fluctuated while the head of household has been homeless.
 [source](http://www.federalregister.com/Browse/Document/usa/na/fr/2012/7/31/2012-17546)
 
+![entrychronic](https://cloud.githubusercontent.com/assets/4115079/16253900/b14adb3c-3808-11e6-8e71-c90d2a78b057.png)
 
 ## Pseudocode:
 
