@@ -5,5 +5,7 @@
  * The results of the R/Python logic are to be stored in a new HBase/Hive view.  The R/Python code has write access to the new fields/views that it populates.
 
 # Implementation Recommendation
- * Deploy the R/Python Code directly in the Hadoop Cluster, so it is fast.
+ * Deploy the R/Python Code directly in the Hadoop cluster, so it is fast.
  * Create a new Hive view for the results of the R/Python code.
+ * Create documentation for adding a new R/Python script to the cluster server, and for uninstalling existing R/Python scripts.
+ * Create documentation for accessing the new view containing the scripts via Tableau, Looker, or direct ODBC.
