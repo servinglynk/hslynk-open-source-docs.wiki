@@ -5,3 +5,5 @@
  * The results of the R/Python logic are to be stored in a new HBase/Hive view.  The R/Python code has write access to the new fields/views that it populates.
 
 # Implementation Recommendation
+ * Deploy the R/Python Code directly in the Hadoop Cluster, so it is fast.
+ * 
