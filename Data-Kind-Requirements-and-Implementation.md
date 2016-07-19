@@ -9,3 +9,7 @@
  * Create a new Hive view for the results of the R/Python code.
  * Create documentation for adding a new R/Python script to the cluster server, and for uninstalling existing R/Python scripts.
  * Create documentation for accessing the new view containing the scripts via Tableau, Looker, or direct ODBC.
+
+# Estimate considerations
+ * Time to deploy the initial set of scripts
+ * Facilities to wrap/call the R (rJava and Java/R?) and Python (Jython ?).
