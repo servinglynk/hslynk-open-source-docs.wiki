@@ -12,4 +12,5 @@
 
 # Estimate considerations
  * Time to deploy the initial set of scripts
- * Facilities to wrap/call the R (rJava and Java/R?) and Python (Jython ?).
+ * Facilities to wrap/call the R (rJava and Java/R?) and Python (Jython ?)
+ * 
