@@ -11,6 +11,8 @@
  * Create documentation for accessing the new view containing the scripts via Tableau, Looker, or direct ODBC.
 
 # Estimate considerations
+ * Make the estimate comprised of a menu of options which can be selected or rejected
  * Time to deploy the initial set of scripts
- * Facilities to wrap/call the R (rJava and Java/R?) and Python (Jython ?)
- * 
+ * Facilities to wrap/call the R (rJava and Java/R?) and Python (Jython?)
+ * Time to issue documentation for adding/removing scripts.
+ * Time to issue ODBC/Tableau/Looker user access documentation.
