@@ -15,4 +15,6 @@
  * Time to deploy the initial set of scripts
  * Facilities to wrap/call the R (rJava and Java/R?) and Python (Jython?)
  * Time to issue documentation for adding/removing scripts.
- * Time to issue ODBC/Tableau/Looker user access documentation.
+ * Time to issue ODBC/Tableau/Looker user access documentation
+ * Real time performance cost versus delayed/batched
+ * increases in processing costs on a monthly basis (can they just be rolled into overall computational use billing?)
