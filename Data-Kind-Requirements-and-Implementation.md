@@ -9,6 +9,7 @@
  * Create a new Hive view for the results of the R/Python code.
  * Create documentation for adding a new R/Python script to the cluster server, and for uninstalling existing R/Python scripts.
  * Create documentation for accessing the new view containing the scripts via Tableau, Looker, or direct ODBC.
+ * Check out slide 41 on at http://www.slideshare.net/SanderMak/data-science-with-r-for-java-d
 
 # Estimate considerations
  * Make the estimate comprised of a menu of options which can be selected or rejected
