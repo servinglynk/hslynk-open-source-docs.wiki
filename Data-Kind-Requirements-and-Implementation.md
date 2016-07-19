@@ -6,4 +6,4 @@
 
 # Implementation Recommendation
  * Deploy the R/Python Code directly in the Hadoop Cluster, so it is fast.
- * 
+ * Create a new Hive view for the results of the R/Python code.
