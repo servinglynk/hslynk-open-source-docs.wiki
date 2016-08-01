@@ -5,7 +5,13 @@
     * A customer could manage all the organizations set up within it.
     * A customer would contain one or more users with the customer admin role.  This customer admin role could create new organizations and set up users with a new organizational admin role.
     * The customer entity should be included in a new “Normative Human Services” schema, and not within the base schema, which just contains cross-schema mappings (shared IDs).
-* CRUD APIs should exist for the customer entity, and using them, the super admin can create and manage customers.
+    * APIs should exist for the customer entity (at least basic CRUD APIs), and using them, the super admin can create and manage customers.
+
+## service groups
+* Support a grouping of services.  This could map to a community defined region, a funding source.
+    * Service groups can overlap.  
+    * Could be the unit to which client consent is granted, for flexibly defined regions.
+    * APIs should exist for the service group entity (at least basic CRUD APIs), and using them, the customer admin can create and manage service groups. 
 
 ## organizations
 * Support a generalized "organization" to be placed within a “customer”.  This generalized organization is different than the more narrowly defined HMIS organization found in the HMIS Data Standard schemas (i.e. 2014, 2015, 2016).  The general organization may or may not be associated with an HMIS Continuum of Care (if they were associated, that mapping would be declared within the base schema).  The general organization could be used by the customer to represent real 501c3s, or other official designations, for-profits, government agencies, international or otherwise, or whatever the customer wants to define as an organization.  It could also represent an arbitrary unofficial grouping a customer desires to set up.
@@ -13,15 +19,15 @@
     *  The generalized organization could map to a specific HMIS organization within the 2014-16 schemas.  That mapping could exist within the base schema. 
     * The generalized organization should have a new role "organizational admin" that can manage users just within the organization, which would include all the organizational subdivisions.
     * The generalized organization should be included in a new “Normative Human Services” schema, and not within the base schema, which just contains cross schema mappings (shared IDs).
-    * CRUD APIs should exist for the general organizational entity, and using them, the customer admin can create and manage organizations. 
+    * APIs should exist for the general organizational entity  (at least basic CRUD APIs), and using them, the customer admin can create and manage organizations. 
 
 ## organizational subdivisions
 * Add a new “subdivision” entity within the generalized organization described above.  An organization is really the top-most subdivision.
-* Subdivisions can contain one or more other subdivisions, so they can be leveled.  All would roll up into the parent organization.
-* Subdivisions would have a new role for managing the users within that subdivision and its children: the subdivision admin.
-* An HMIS project is a type of organizational subdivision, and there can be 1:1 mappings between HMIS projects and subdivisions within the base schema.  An HMIS project, itself though, probably should not be allowed to have subdivisions, as this could create complexity and is outside the HMIS Logical Model and HMIS Data Standard. 
-* The organizational subdivision should be included in a new “Normative Human Services” schema, and not within the base schema, which just contains cross schema mappings (shared IDs).
-* CRUD APIs should exist for the subdivision entity, and using them, the organization admin can create and manage subdivisions. 
+    * Subdivisions can contain one or more other subdivisions, so they can be leveled.  All would roll up into the parent organization.
+    * Subdivisions would have a new role for managing the users within that subdivision and its children: the subdivision admin.
+    * An HMIS project is a type of organizational subdivision, and there can be 1:1 mappings between HMIS projects and subdivisions within the base schema.  An HMIS project, itself though, probably should not be allowed to have subdivisions, as this could create complexity and is outside the HMIS Logical Model and HMIS Data Standard. 
+    * The organizational subdivision should be included in a new “Normative Human Services” schema, and not within the base schema, which just contains cross schema mappings (shared IDs).
+    * APIs should exist for the subdivision entity  (at least basic CRUD APIs), and using them, the organization admin can create and manage subdivisions. 
 
 ## data sharing between and within subdivisions and customers
 * Allow for the data sharing between any two subdivisions, even across customers.  A
@@ -31,7 +37,7 @@ precondition for this sharing to actually be allowed is client consent, on eithe
 * Allow for the upload of client release documentation (images) to be stored within the data warehouse.
 * Releases of information are able to be constrained by time and by organizational subdivision.
 
-## global households - COMPLETED
+## global households - functionality completed - see 
 * Non-HMIS, regular global households are already implemented in HMISLynk.  These allow for the arbitrary groupings of families, and have nothing to do with HMIS enrollments.
 
 # information and referral
