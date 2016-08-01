@@ -37,7 +37,7 @@ precondition for this sharing to actually be allowed is client consent, on eithe
 * Allow for the upload of client release documentation (images) to be stored within the data warehouse.
 * Releases of information are able to be constrained by time and by organizational subdivision.
 
-## global households - functionality completed - see 
+## global households - functionality completed - see https://anypoint.mulesoft.com/apiplatform/apis/#/portals/organizations/1d2d1eb1-46af-4ee8-aa04-bd79ed2764a3/apis/66146/versions/68740
 * Non-HMIS, regular global households are already implemented in HMISLynk.  These allow for the arbitrary groupings of families, and have nothing to do with HMIS enrollments.
 
 # information and referral
