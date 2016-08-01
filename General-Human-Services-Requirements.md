@@ -42,7 +42,7 @@ precondition for this sharing to actually be allowed is client consent, on eithe
 
 # information and referral
 
--tracking service codes
+-tracking service codes (AIRS LA/211 taxonomy, Open Eligibility, DSM behavioral healthcare code)
 * call center
   virtual or otherwise)
 * published IR – as Linked Data
