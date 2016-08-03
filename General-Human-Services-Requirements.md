@@ -40,6 +40,11 @@ precondition for this sharing to actually be allowed is client consent, on eithe
 ## global households - functionality completed - see https://anypoint.mulesoft.com/apiplatform/apis/#/portals/organizations/1d2d1eb1-46af-4ee8-aa04-bd79ed2764a3/apis/66146/versions/68740
 * Non-HMIS, regular global households are already implemented in HMISLynk.  These allow for the arbitrary groupings of families, and have nothing to do with HMIS enrollments.
 
+## entity tracking 
+* Entities would allow communities to track data on things that are not clients.  The entity could be configured as:
+    * homeless encampments, 
+    * other defineable groups and categories
+
 # information and referral
 
 -tracking service codes (AIRS LA/211 taxonomy, Open Eligibility, DSM behavioral healthcare code)
