@@ -3,6 +3,7 @@
  * Similar to the HMIS Chronic Homelessness logic, the various DataKind R and Python logic must be run against the data that already exists in the HMIS Data Warehouse (HBase via Hive).  DataKind R and Python logic must only have read-only access to existing HBase/Hive data.
  * Ideally, whenever the underlying HBase/Hive Data changes, the R/Python logic is re-run dynamically
  * The results of the R/Python logic are to be stored in a new HBase/Hive view.  The R/Python code has write access to the new fields/views that it populates.
+ * The DataKind repository has a set of R "Shiny Apps" http://shiny.rstudio.com/ that should be retrofitted from querying CSV to querying the HBase/Hive view.  The R Shiny Apps serves as the visualization client tool for the Data Kind users.
 
 # Implementation Recommendation
  * Deploy the R/Python Code directly in the Hadoop cluster, so it is fast.
