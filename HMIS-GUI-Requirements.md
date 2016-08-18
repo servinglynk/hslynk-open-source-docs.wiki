@@ -8,3 +8,5 @@
     * Project enrollment and exit buttons, which place a client and their household members into and out of HMIS projects
     * Bed inventory management GUI screens, which place a client and their household members into housing units
 
+* Need to verify
+    * for the HMIS stuff you also need to be able to do Updates to enrollments for the annual assessment and as often as agencies want.
