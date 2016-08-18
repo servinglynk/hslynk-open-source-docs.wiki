@@ -32,6 +32,7 @@
 ## data sharing between and within subdivisions and customers
 * Allow for the data sharing between any two subdivisions, even across customers.  A
 precondition for this sharing to actually be allowed is client consent, on either a blanket or record level.
+* A GUI to manage this.
 
 ## client consent/release of information
 * Allow for the upload of client release documentation (images) to be stored within the data warehouse.
