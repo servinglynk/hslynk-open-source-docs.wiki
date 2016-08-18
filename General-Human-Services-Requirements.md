@@ -53,3 +53,4 @@ precondition for this sharing to actually be allowed is client consent, on eithe
   virtual or otherwise)
 * published IR – as Linked Data
 
+# case management
