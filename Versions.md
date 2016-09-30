@@ -14,5 +14,5 @@ The overall data warehouse code will be versioned, preferably also using http://
 
 * The Big Data (HBase) data warehouse will be versioned, preferably also using http://semver.org/
 
-# Mappings
+# Mappings (database schema to API mapping)
 A mapping document will relate the relational Database Schema versions (major.minor.patch) to the API markup (major.minor.patch) to the version of code (major.minor.patch) that implements the API on the schema.
