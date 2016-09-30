@@ -5,5 +5,6 @@ For the purposes of longitudinal reporting and normalizing data for upload or re
 An API flag (perhaps a url query parameter) for "map-to-year" with a version specific year value.  So: GET .../v2015/clients/{client_id}"?map-to-rear=2014" requested from the v2015 APIs would "downconvert" that particular element to v2014 in the response.
 
 # Additional thoughts:
-* Daisy-chaining conversions.  Since versions are typically convertible up or down one major year version, it would 
+* Daisy-chaining conversions.  Since versions are typically convertible up or down one major year version, the process would convert (under the hood) in two steps to go from v2014 -> v2016
+* There would be a standard error code in an unconvertible situation, say, where the data element no longer exists in the target version.
 
