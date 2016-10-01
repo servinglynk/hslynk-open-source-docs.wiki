@@ -54,3 +54,9 @@ precondition for this sharing to actually be allowed is client consent, on eithe
 * published IR – as Linked Data
 
 # case management
+
+*with goals needs, notes, need fulfilment
+
+## Other related enhancements: 
+
+* https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki/Feature:-on-the-fly-HMIS-version-mapping
