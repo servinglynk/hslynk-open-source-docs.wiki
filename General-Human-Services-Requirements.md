@@ -47,11 +47,7 @@ precondition for this sharing to actually be allowed is client consent, on eithe
     * other defineable groups and categories
 
 # information and referral
-
--tracking service codes (AIRS LA/211 taxonomy, Open Eligibility, DSM behavioral healthcare code)
-* call center
-  virtual or otherwise)
-* published IR – as Linked Data
+see: https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki/Information-and-Referral
 
 # case management
 
