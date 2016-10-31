@@ -20,4 +20,4 @@ https://github.com/hserv/coordinated-entry/wiki).
 __Content in this wiki is released under Attribution-ShareAlike 4.0 International (CC BY-SA 4.0): https://creativecommons.org/licenses/by-sa/4.0/__
 
 
-<a href="https://gitter.im/hslynk/Lobby?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge"><img href="https://badges.gitter.im/hslynk/Lobby.svg"/>
+<a href="https://gitter.im/hslynk/Lobby?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge"><img src="https://badges.gitter.im/hslynk/Lobby.svg"/></a>
