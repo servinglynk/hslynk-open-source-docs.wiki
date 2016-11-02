@@ -21,3 +21,10 @@ __Content in this wiki is released under Attribution-ShareAlike 4.0 Internationa
 
 
 <a href="https://gitter.im/hslynk/Lobby?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge"><img src="https://badges.gitter.im/hslynk/Lobby.svg"/></a>
+
+<script>
+  ((window.gitter = {}).chat = {}).options = {
+    room: 'hslynk/Lobby'
+  };
+</script>
+<script src="https://sidecar.gitter.im/dist/sidecar.v1.js" async defer></script>
