@@ -3,3 +3,5 @@ HSLynk will support tracking data on definable concepts and things, as well as s
 Here are the requirements for entity support within HSLynk:
 
 * ability to associate, retroactively as well, clients with an entity
+* API CRUD accessibility for entities
+
