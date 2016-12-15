@@ -4,6 +4,9 @@
 ## Using Release Versions - Development and Production 
 Predictable and stable release phases keep new features from constantly introducing bugs into customer facing production deployed software.  from Disruptive coding events like hackathons, 3rd party contributors, and short-term projects needed be a problem, as long as our development process is sound and methodical.  All open (and closed) source software development should have predictable phases leading to a production release and maintenance.  Our team (as well as the HOME App team) have previously accepted [this](http://nvie.com/posts/a-successful-git-branching-model/) code maintenance process, but neither side has effectively been able to implement it.  
 
+## API Monitoring and alerting
+We have some of this working, but not thorough enough.
+
 # Troubleshooting Facilities
 When things do go wrong, either in development (preferably), or in production some established troubleshooting facilities will speed problem identification and correction.  Some of these features are also NIST and HIPAA suggested or required practices as well.
 
@@ -13,4 +16,5 @@ Lets developers know it is working
 Makes sure the developer understands how it works (forces them to look at the documentation as they use the web interface.  Hook up to mock service.
 
 ## Pervasive logging of API calls (request/response) and email transmissions (request/response)
+When a developer wants to know if a call they made at 4am was received, we can send them a report.  We could even make an API call for them to retrieve the logs.
 
