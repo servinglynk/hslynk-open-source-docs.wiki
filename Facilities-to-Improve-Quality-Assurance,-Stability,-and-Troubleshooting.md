@@ -7,5 +7,8 @@ Predictable and stable release phases keep new features from constantly introduc
 ## Troubleshooting Facilities
 When things do go wrong, either in development (preferably), or in production some established troubleshooting facilities will speed problem identification and correction.  Some of these features are also NIST and HIPAA suggested or required practices as well.
 
-## 
+## Enabling a test API for developer testing 
+"Try It Now" fea
+Lets developers know it is working
+Makes sure the developer understands how it works (forces them to look at the documentation as they use the web interface.  Hook up to mock service.
 
