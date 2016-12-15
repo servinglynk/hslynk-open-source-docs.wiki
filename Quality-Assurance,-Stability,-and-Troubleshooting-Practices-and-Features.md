@@ -18,3 +18,5 @@ Makes sure the developer understands how it works (forces them to look at the do
 ## Pervasive logging of API calls (request/response) and email transmissions (request/response)
 When a developer wants to know if a call they made at 4am was received, we can send them a report.  We could even make an API call for them to retrieve the logs.
 
+## Guidance for quickly checking live customer (not live mock) APIs 
+using chrome tool: https://chrome.google.com/webstore/detail/advanced-rest-client/hgmloofddffdnphfgcellkdfbfbjeloo?hl=en-US
