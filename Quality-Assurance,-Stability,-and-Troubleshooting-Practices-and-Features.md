@@ -4,19 +4,17 @@
 ## Using Release Versions - Development and Production 
 Predictable and stable release phases keep new features from constantly introducing bugs into customer facing production deployed software.  What may be considered disruptive coding events like hackathons, 3rd party contributors, and short-term projects need not be a problem, as long as our development process is methodical.  All open (and closed) source software development should have predictable phases leading to a production release and maintenance with hotfixes.  Each of these live in separate branches.  Our team (as well as the HOME App team) have previously accepted [this](http://nvie.com/posts/a-successful-git-branching-model/) code maintenance process, but neither team has effectively been able to implement it.  It requires more structure and code segregation, but avoids unanticipated bugs arising from fixes and new features.  Issue [#239](https://github.com/servinglynk/hmis-lynk-open-source-docs/issues/239)
 
-## API Monitoring and alerting
+## API Monitoring and Alerting
 We already have notifications to Slack for Jenkins deployment issues, but this does not monitor for problems during deployment.  We need to know immediately when any of our various microservices are down.  We also need this status change information logged.  The only good way to do this is to deploy or pay for a service (like https://status.io/) that constantly tests our API health under a separate test account we establish.  This monitoring will give us the data we need to advertise our service uptime and performance. Here are the two issues related to this: [#207](https://github.com/servinglynk/hmis-lynk-open-source-docs/issues/207) and [CES #45]( https://github.com/hserv/coordinated-entry/issues/45).
 
 # Troubleshooting Facilities
-When things do go wrong, either in development (preferably), or in production some established troubleshooting facilities will speed problem identification and correction.  Some of these features are also NIST and HIPAA suggested or required practices as well.
+When things do go wrong, either in development (preferably), or in production some established troubleshooting facilities will speed problem identification and correction.  Some of the following features are also NIST and HIPAA suggested or required practices as well.
 
 ## Enabling a test API for developer testing 
-Before they even start coding, our customer developers should be reading and understanding our API documentation.  Many API docs now feature a "Try It Now" feature, that accepts manual input through the web.
-Lets developers know it is working
-Makes sure the developer understands how it works (forces them to look at the documentation as they use the web interface.  Hook up to mock service. Issue [#237](https://github.com/servinglynk/hmis-lynk-open-source-docs/issues/237)
+Before they even start coding, our customer developers should be reading and really understanding our API documentation.  Many API docs now feature a "Try It Now" feature, that accepts manual input through the web.  It also lets developers know the service is working if they don't have the means to set up a rest test client (mentioned later in this document).  How it works typically is that we hook up a mock web service (actually a test account in our actual service) to our [API documentation page](https://anypoint.mulesoft.com/login/#/signin) we already have.  Mulesoft's AnyPoint which we use actually has a configuration setting to link a test endpoint to each API page. Issue [#237](https://github.com/servinglynk/hmis-lynk-open-source-docs/issues/237)
 
 ## Pervasive logging of API calls (request/response) and email transmissions (request/response)
-When a developer wants to know if a call they made at 4am was received, we can send them a report.  We could even make an API call for them to retrieve the logs.  email logging is [issue 104](https://github.com/hserv/coordinated-entry/issues/104)
+When a developer wants to know if a web request they made at, say, 4am was received, we can send them a report after the fact.  This will give them another tool to figure out where issues lie.  We could even make an API call for them to retrieve the logs.  Issue [#52](https://github.com/servinglynk/hmis-lynk-open-source-docs/issues/52). Email logging is [issue 104](https://github.com/hserv/coordinated-entry/issues/104).
 
 ## Guidance for quickly checking live customer (not live mock) APIs 
 using chrome tool: https://chrome.google.com/webstore/detail/advanced-rest-client/hgmloofddffdnphfgcellkdfbfbjeloo?hl=en-US
