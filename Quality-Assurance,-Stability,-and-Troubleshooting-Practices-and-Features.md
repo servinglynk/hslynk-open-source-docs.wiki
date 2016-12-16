@@ -20,13 +20,17 @@ When a developer wants to know if a web request they made at, say, 4am was recei
 Even more relevant and useful to a developer than "Try It Now" API documentation, is helping developers test using an API tool like SOAP-UI or the Chrome [Advanced REST Client](https://chrome.google.com/webstore/detail/advanced-rest-client/hgmloofddffdnphfgcellkdfbfbjeloo?hl=en-US) Chrome browser extension.  It's better, because they can actually try the same failing request their app is attempting to make, against the actual customer account.  We should provide thorough documentation on how to use this tool in our environment, which might be a little tricky because of OAuth tokens needed to make live requests.  Issue [#240](https://github.com/servinglynk/hmis-lynk-open-source-docs/issues/240)
 
 #Stability and Recovery
+These features will help make our system crash less often, and when it does break down, to recover data quickly if necessary.
 
 ## Production Hadoop
-https://github.com/servinglynk/hmis-lynk-open-source-docs/issues/23
+we are currently running a development Hadoop, which is far less stable and scalable than a multizone production Hadoop instance.  Issue [#23](https://github.com/servinglynk/hmis-lynk-open-source-docs/issues/23)
 
 ## Remote backups of Postgres transactional data
+Our relational data service is backed up, but this further safeguards customer data.
 
 ## Load balanced web servers
- 
+Keeps web requests evenly distributed amongst available web servers.  Reduces latency of web requests/responses.  Issue [#187](https://github.com/servinglynk/hmis-lynk-open-source-docs/issues/187)
 
-we don't need 
+## dynamic load-based deployment
+"Spins up" or "spins down" Amazon server instances as needed.  That way, we always have the appropriate number of  servers running. Issue [#31](https://github.com/servinglynk/hmis-lynk-open-source-docs/issues/31 )
+ 
