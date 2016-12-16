@@ -33,4 +33,7 @@ Keeps web requests evenly distributed amongst available web servers.  Reduces la
 
 ## dynamic load-based deployment
 "Spins up" or "spins down" Amazon server instances as needed.  That way, we always have the appropriate number of  servers running. Issue [#31](https://github.com/servinglynk/hmis-lynk-open-source-docs/issues/31 )
+
+## soft deletes for data recovery
+Allows customers to recover from accidental deletes.  Issue [#95](https://github.com/hserv/coordinated-entry/issues/95)
  
