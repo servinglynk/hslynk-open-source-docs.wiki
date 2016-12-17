@@ -7,7 +7,7 @@ Here are the requirements for entity support within HSLynk:
 * global cross-schema functionality (an entity should be able to have its records located in both the 2015 and 2016 schema.
 * Definable attributes for an entity, so we could track different attributes for a park, as opposed to a building. 
   * one common attribute will be latitude and longitude
-  * linked open vocabulary name for the entity will be recommended (like a park would be https://schema.org/Park )
+  * linked open vocabulary name for the entity will be recommended (like a park would be http://dbpedia.org/ontology/Park or https://schema.org/Park), so the rest of the world can figure out what the entity is.
   * standard metadata like "date updated" will be tracked for all entities 
 
 
