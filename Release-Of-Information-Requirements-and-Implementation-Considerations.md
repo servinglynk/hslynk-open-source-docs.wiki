@@ -2,7 +2,7 @@ Releases of Information are client authorizations for their information to be sh
 
 # Requirements
 
-They are not specifically required by HMIS regulations, but are legally underpinned by HIPAA and [42 CFR Part 2](https://www.law.cornell.edu/cfr/text/42/part-2), which can pertain to some HMIS collected information, depending on the program and/or context. Also, HUD Continua of Care often have administrative policies for the collection of client consent.
+Client consent authorizations are not specifically required by HMIS regulations, but are legally underpinned by HIPAA and [42 CFR Part 2](https://www.law.cornell.edu/cfr/text/42/part-2), which can pertain to some HMIS collected information, depending on the program and/or context. Also, HUD Continua of Care often have administrative policies for the collection of client consent.
 
 When a client implicitly (because a sign was overhead stating they are consenting by using the service, etc.) or explicitly (signs a document, or verbal consent), a "release of information" is recorded within the system.  
 
@@ -10,6 +10,10 @@ The release of information has a time span (a start and end date), a set of agen
 
 The release of information is then enforced by access control to the client recorded information.
 
+"Because Consent-to-Share is now in effect, *by default* searches will turn up no results -- no Clients will be displayed.  However, if the user doing the search has proper authorization ("consent") on the relevant fields (e.g., FirstName, LastName), then matching Clients will be returned, and the only information displayed about those Clients will be information that the Client consented to be shared with the org or CoC of the user who ran the search."   
+
 # Implementation Considerations
 
 Discussion of storage and syncing of the consent information: [https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki/HMIS-release-of-information:-upload-strategy](https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki/HMIS-release-of-information:-upload-strategy)
+
+Existing Client Consent API at: https://github.com/hmis-tools/hmis-api-server/blob/master/docs/API.md
