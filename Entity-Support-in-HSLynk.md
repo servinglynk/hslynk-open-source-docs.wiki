@@ -2,7 +2,7 @@ HSLynk will support tracking data on definable general concepts and things, as w
 
 Here are the requirements for entity support within HSLynk:
 
-* ability to associate clients with an entity, retroactively as well 
+* ability to associate clients with an entity, retroactively as well.  Perhaps we could have functionality where one of the counts is converted from just a number to a link to a real client record with identifiers.
 * Read, write, update, delete (CRUD) API accessibility for entities
 * global cross-schema functionality (an entity should be able to have its records located in both the 2015 and 2016 schema.
 * Definable attributes for an entity, so we could track different attributes for a park, as opposed to a building. 
