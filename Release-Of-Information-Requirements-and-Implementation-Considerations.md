@@ -14,7 +14,9 @@ The release of information is then enforced by access control to the client reco
 
 The client's consent to share should be tied to the client's unique global id, not to their HMIS project enrollment or other HMIS or other funding stream construct like Continuum of Care, etc..
 
-The consent will then specify to which entity their information sharing consent is applicable to.  That consent must be tied to a funding stream or other construct, whether it is blanket to an organization (an HMIS defined organization or a generic/global business record), an HMIS project, a Continuum of Care, etc..  Consent can also be granted to certain specific projects and certain organizations. 
+The consent will then specify to which entity their information sharing consent is applicable to.  That consent must be tied to a funding stream or other construct, whether it is blanket to an organization (an HMIS defined organization or a generic/global business record), an HMIS project, a Continuum of Care, etc..  Consent can also be granted to certain specific projects and certain organizations.
+
+A caseworker or other project/organization affiliate with a user id (submitter id) can request client consent.  When that request is made, the state of the client consent is pending.  This request is stored as a transaction and persisted.  If the client accepts the request for consent, then the consent is approved, and that status is persisted as a transaction as well.  Alternatively, if the client accepts the request for consent, then the consent is approved, and that status is persisted as a transaction as well.
 
 # Implementation Considerations
 
