@@ -23,3 +23,5 @@ A caseworker or other project/organization affiliate with a user id (submitter i
 Discussion of storage and syncing of the consent information: [https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki/HMIS-release-of-information:-upload-strategy](https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki/HMIS-release-of-information:-upload-strategy)
 
 Existing Client Consent API at: https://github.com/hmis-tools/hmis-api-server/blob/master/docs/API.md
+
+Should there be the ability for a client to grant/release certain personal identifiers and not others.  Anonymized sharing consent?
