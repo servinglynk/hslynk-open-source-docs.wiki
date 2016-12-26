@@ -22,6 +22,9 @@ A client can specify categories and types of information to be shared.  Granular
 * client personal identifiers (all or none)
 * service records
 * funding stream limitations (specify HMIS projects, organizations, CoCs allowed to see records, specify projects not allowed to access)
+* anonymized consent (a client approved data use for research and other purposes if their personal identifiers are first deidentified).
+
+Support consent deletion.
 
 # Implementation Considerations
 
@@ -29,4 +32,6 @@ Discussion of storage and syncing of the consent information: [https://github.co
 
 Existing Client Consent API at: https://github.com/hmis-tools/hmis-api-server/blob/master/docs/API.md
 
-Should there be the ability for a client to grant/release certain personal identifiers and not others.  Anonymized sharing consent?
+Should there be the ability for a client to grant/release certain personal identifiers and not others.  
+
+/consents/consent DELETE simply inactivates the consent 
