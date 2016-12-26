@@ -19,11 +19,9 @@ The consent will then specify to which entity their information sharing consent 
 A caseworker or other project/organization affiliate with a user id (submitter id) can request client consent.  When that request is made, which type of records are requested, and the state of the client consent is pending.  This request is stored as a transaction and persisted.  If the client accepts the request for consent, then the consent is approved, and that status is persisted as a transaction as well.  Alternatively, if the client accepts the request for consent, then the consent is approved, and that status is persisted as a transaction as well.  Regardless of client approval state, any submissions return a consent ID in the response.  The state of the consent can change of time, and even be retracted (which would cease accessibility to the retracted client information moving forward).
 
 A client can specify categories and types of information to be shared.  Granular client identifiers are not supported, but broad categories of sharing are.  They may include:
--client personal identifiers
--service records
--funding stream limitations 
-
-
+* client personal identifiers (all or none)
+* service records
+* funding stream limitations (specify HMIS projects, organizations, CoCs allowed to see records, specify projects not allowed to access)
 
 # Implementation Considerations
 
