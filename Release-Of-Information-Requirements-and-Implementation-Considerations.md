@@ -10,7 +10,11 @@ The release of information has a time span (a start and end date), a set of agen
 
 The release of information is then enforced by access control to the client recorded information.
 
-"Because Consent-to-Share is now in effect, *by default* searches will turn up no results -- no Clients will be displayed.  However, if the user doing the search has proper authorization ("consent") on the relevant fields (e.g., FirstName, LastName), then matching Clients will be returned, and the only information displayed about those Clients will be information that the Client consented to be shared with the org or CoC of the user who ran the search."   
+"Because Consent-to-Share is now in effect, *by default* searches will turn up no results -- no Clients will be displayed.  However, if the user doing the search has proper authorization ("consent") on the relevant fields (e.g., FirstName, LastName), then matching Clients will be returned, and the only information displayed about those Clients will be information that the Client consented to be shared with the org or CoC of the user who ran the search."
+
+The client's consent to share should be tied to the client's unique global id, not to their HMIS project enrollment or other HMIS or other funding stream construct like Continuum of Care, etc..
+
+The consent will then specify to which entity their information sharing consent is applicable to.  That consent must be tied to a funding stream or other construct, whether it is blanket to an organization (an HMIS defined organization or a generic/global business record), an HMIS project, a Continuum of Care, etc..  Consent can also be granted to certain specific projects and certain organizations. 
 
 # Implementation Considerations
 
