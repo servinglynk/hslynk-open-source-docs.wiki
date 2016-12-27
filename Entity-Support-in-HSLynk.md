@@ -9,7 +9,7 @@ Here are the requirements for entity support within HSLynk:
   * one common attribute will be latitude and longitude
   * linked open vocabulary name for the entity will be recommended (like a park would be http://dbpedia.org/ontology/Park or https://schema.org/Park), so the rest of the world can figure out what the entity is.
   * standard metadata like "date updated" will be tracked for all entities 
-
-
+  * surveys can be linked only to existing entities, not retroactively linked
+  * role based access control to entity creation to avoid duplicate entities, data quality problems, etc.
 
 
