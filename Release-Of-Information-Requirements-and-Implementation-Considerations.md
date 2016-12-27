@@ -34,4 +34,7 @@ Existing Client Consent API at: https://github.com/hmis-tools/hmis-api-server/bl
 
 Should there be the ability for a client to grant/release certain personal identifiers and not others.  
 
-/consents/consent DELETE simply inactivates the consent 
+/consents/
+{consentId} DELETE simply inactivates the consent 
+
+draft API is here: https://anypoint.mulesoft.com/apiplatform/apis/#/portals/organizations/1d2d1eb1-46af-4ee8-aa04-bd79ed2764a3/apis/9952983/versions/129673
