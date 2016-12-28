@@ -28,6 +28,8 @@ Support consent deletion.
 
 # Implementation Considerations
 
+We should try to implement this in phases.  Access control of records should be the first task, then document storage in S3 a later feature.
+
 Discussion of storage and syncing of the consent information: [https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki/HMIS-release-of-information:-upload-strategy](https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki/HMIS-release-of-information:-upload-strategy)
 
 Existing Client Consent API at: https://github.com/hmis-tools/hmis-api-server/blob/master/docs/API.md
