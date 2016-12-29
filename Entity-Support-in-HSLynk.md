@@ -1,5 +1,8 @@
 HSLynk will support tracking data on definable general concepts and things, as well as specific clients.  We'll refer to these general things as "entities".  An entity could be a park, a place, a region, a building, an encampment, etc..  
 
+
+![](https://docs.google.com/drawings/d/1ZEN7y8_PzExmby_nJKqztTJHwHtNkS36YKnBHbxazyw/pub?w=891&h=1322)
+
 Here are the requirements for entity support within HSLynk:
 
 * ability to associate clients with an entity, retroactively as well.  Perhaps we could have functionality where one of the counts is converted from just a number to a link to a real client record with identifiers.
