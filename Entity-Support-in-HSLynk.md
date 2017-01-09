@@ -12,6 +12,7 @@ Here are the requirements for entity support within HSLynk:
 * Definable attributes for an entity, so we could track different attributes for a park, as opposed to a building. 
   * one common attribute will be latitude and longitude
   * linked open vocabulary name for the entity will be recommended (like a park would be http://dbpedia.org/ontology/Park or https://schema.org/Park), so the rest of the world can figure out what the entity is.
+    * We want the administrator to be able to manage/add to the available names that users will see, however, we want to manage at a top level what terms are being used, to avoid a broad use of terms.  Linked Data does have the ability to mark one term as "equivalent-to", which does avoid the need for too much close management of terms: just pick from existing vocabularies and they are already all related as equivalents, or subsets of one another. 
   * RDF in the form of JSON-LD will store the triple relationships.  Subject (Entity) - Verb (relationship) - Direct Object (item tracked) 
   * standard metadata like "date updated" will be tracked for all entities 
   * surveys can be linked only to existing entities, not retroactively linked
