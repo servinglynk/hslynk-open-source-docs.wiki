@@ -22,8 +22,10 @@ Even more relevant and useful to a developer than "Try It Now" API documentation
 #Stability and Recovery
 These features will help make our system crash less often, and when it does break down, to recover data quickly if necessary.
 
-## Production Hadoop
+## Production Databases: Hadoop and PostgreSQL
 we are currently running a development Hadoop, which is far less stable and scalable than a multizone production Hadoop instance.  Issue [#23](https://github.com/servinglynk/hmis-lynk-open-source-docs/issues/23)
+
+Our Postgres should be multi-node to make it more resilient and scalable.  Issue [#247](https://github.com/servinglynk/hmis-lynk-open-source-docs/issues/247)
 
 ## Remote backups of Postgres transactional data
 Our relational data service is backed up, but this further safeguards customer data.  Issue [#241](https://github.com/servinglynk/hmis-lynk-open-source-docs/issues/241)
