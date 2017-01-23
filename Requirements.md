@@ -5,8 +5,7 @@ The Data Warehouse stores and shares out client and project data using the APIs.
 
 ### APIs [Portal](https://anypoint.mulesoft.com/apiplatform/apis/#/portals)
  * HMIS Client Enrollment APIs
-    * [HUD HMIS Data Standard 2014 v2 (aka v2014), released August 2014](https://anypoint.mulesoft.com/apiplatform/apis/#/portals/organizations/1d2d1eb1-46af-4ee8-aa04-bd79ed2764a3/apis/58151/versions/60390)
-    * [HUD HMIS Data Standard 2014 v3 (aka v2015), released September 2015](https://anypoint.mulesoft.com/apiplatform/apis/#/portals/organizations/1d2d1eb1-46af-4ee8-aa04-bd79ed2764a3/apis/62269/versions/64666) 
+    * [HUD HMIS Data Standard 2014 v2 (aka v2014), released August 2014](https://anypoint.mulesoft.com/apiplatform/apis/#/portals/organizations/1d2d1eb1-46af-4ee8-aa04-bd79ed2764a3/apis/58151/versions/60390)A(https://anypoint.mulesoft.com/apiplatform/apis/#/portals/organizations/1d2d1eb1-46af-4ee8-aa04-bd79ed2764a3/apis/62269/versions/64666)
     * HUD HMIS Data Standard 2014 v5 (aka v2016, there will be no v4), to be released August 2016?, link coming soon
     * [Global Household Grouping API, optional for HMIS](https://anypoint.mulesoft.com/apiplatform/apis/#/portals/organizations/1d2d1eb1-46af-4ee8-aa04-bd79ed2764a3/apis/66146/versions/68740) 
  * Coordinated Entry System APIs
@@ -65,7 +64,8 @@ The Data Warehouse stores and shares out client and project data using the APIs.
 ##### APR Report
   * [APR Guidebook - for certain CoC grant funded programs - March 2015, version 8, mainly instructions on how to manually enter into HUD e-SNAPS website](https://www.hudexchange.info/resources/documents/e-snaps-CoC-APR-Guidebook-for-CoC-Grant-Funded-Programs.pdf)
   * [APR Guidebook - for CoC Funded HMIS Dedicated Projects, March 2015, version 7, mainly instructions on how to manually enter into HUD e-SNAPS website](https://www.hudexchange.info/resource/1194/e-snaps-apr-guidebook-for-hmis/)
-  * [APR/ESG CAPER Report Programming Specs (updated for 2014 Data Standards, version 5 released in August 2016)](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/HUD%2BAPR%2Band%2BESG%2BProgramming%2BSpecifications%2Bv5.pdf)
+  * [CoC APR Report Programming Specs(updated January, 2017, to be submitted via the new Sage HMIS Reporting Repository beginning April 1, 2017, supercedes the link below's CoC APR part, but not its ESG part, which is still valid)]()
+  * [ESG CAPER Report Programming Specs (updated for 2014 Data Standards, version 5 released in August 2016, still submitted via eCart, not Sage)](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/HUD%2BAPR%2Band%2BESG%2BProgramming%2BSpecifications%2Bv5.pdf)
   * [APR/ESG CAPER Report Data Element Spreadhseet (updated for 2014 Data Standards, released in June 2015)](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/Master%2BSpreadsheet%2B2015%2BAPR%2BCAPER%2B20150609.xlsx)
     * "The CoC - APR referenced in this document is expected to be available for use by HMIS users on October 1, 2015.  As in previous APR updates, the e-snaps system (HUD’s portal for APR data entry/submission) will be coordinated to coincide with the HMIS APR release.  When that occurs, all old APR versions should be retired from the HMIS and replaced with this new APR.  No other versions will be accepted via e-snaps."
     * [APR generation tool, November 2015](https://www.hudexchange.info/resource/1853/apr-generation-tool/)
