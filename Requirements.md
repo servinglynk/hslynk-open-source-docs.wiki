@@ -65,7 +65,7 @@ The Data Warehouse stores and shares out client and project data using the APIs.
   * [APR Guidebook - for certain CoC grant funded programs - March 2015, version 8, mainly instructions on how to manually enter into HUD e-SNAPS website](https://www.hudexchange.info/resources/documents/e-snaps-CoC-APR-Guidebook-for-CoC-Grant-Funded-Programs.pdf)
   * [APR Guidebook - for CoC Funded HMIS Dedicated Projects, March 2015, version 7, mainly instructions on how to manually enter into HUD e-SNAPS website](https://www.hudexchange.info/resource/1194/e-snaps-apr-guidebook-for-hmis/)
   * [CoC APR Report Programming Specs (updated January, 2017)](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/HUD%2BAPR%2BProgramming%2BSpecifications.pdf)
-    * to be submitted via the new Sage HMIS Reporting Repository in CSV beginning April 1, 2017, supercedes the link below's CoC APR part, but not its ESG part, which is still valid)
+    * to be submitted via the new Sage HMIS Reporting Repository in CSV beginning April 1, 2017, supersedes the link below's CoC APR part, but not its ESG part, which is still valid)
   * [ESG CAPER Report Programming Specs (updated for 2014 Data Standards, version 5 released in August 2016)](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/HUD%2BAPR%2Band%2BESG%2BProgramming%2BSpecifications%2Bv5.pdf)
     * still manually submitted via eCart forms, not Sage, as with the above CoC APR Programming Specs
   * [APR/ESG CAPER Report Data Element Spreadsheet (updated for 2014 Data Standards, released in June 2015)](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/Master%2BSpreadsheet%2B2015%2BAPR%2BCAPER%2B20150609.xlsx)
