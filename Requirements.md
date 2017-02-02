@@ -68,6 +68,7 @@ The Data Warehouse stores and shares out client and project data using the APIs.
     * to be submitted via the new Sage HMIS Reporting Repository in CSV beginning April 1, 2017, supersedes the link below's CoC APR part, but not its ESG part, which is still valid)
   * [ESG CAPER Report Programming Specs (updated for 2014 Data Standards, version 5 released in August 2016)](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/HUD%2BAPR%2Band%2BESG%2BProgramming%2BSpecifications%2Bv5.pdf)
     * still manually submitted via eCart forms, not Sage, as with the above CoC APR Programming Specs
+    * sage demo site: https://demo.sagehmis.info/ 
   * [APR/ESG CAPER Report Data Element Spreadsheet (updated for 2014 Data Standards, released in June 2015)](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/Master%2BSpreadsheet%2B2015%2BAPR%2BCAPER%2B20150609.xlsx)
     * "The CoC - APR referenced in this document is expected to be available for use by HMIS users on October 1, 2015.  As in previous APR updates, the e-snaps system (HUD’s portal for APR data entry/submission) will be coordinated to coincide with the HMIS APR release.  When that occurs, all old APR versions should be retired from the HMIS and replaced with this new APR.  No other versions will be accepted via e-snaps."
     * [APR generation tool, November 2015](https://www.hudexchange.info/resource/1853/apr-generation-tool/)
