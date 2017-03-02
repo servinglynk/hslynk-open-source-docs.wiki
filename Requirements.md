@@ -45,7 +45,7 @@ The Data Warehouse stores and shares out client and project data using the APIs.
 * [HMIS Logical Model / 2015](https://github.com/hmis-interop/logical-model/blob/v4.1.0/doc/logical_model_diagram.pdf)
 * [HMIS Data Dictionary/ Sept. 1, 2015 HMIS Data Standard 2014 v3.1, XML 4.1](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/HMIS%2BData%2BDictionary%2B9%2B2015.pdf)
 * [Logical Model 2014->2015 changes](https://github.com/hmis-interop/logical-model/blob/master/doc/change_lists/logical_model_changes_2014-2015.txt)
-* [HMIS Logical Model / 2014](http://www.hudhdx.info/Resources/Vendors/4_0/HMIS_Logical_Model.pdf)
+* [HMIS Logical Model / 2014](https://github.com/hmis-interop/logical-model/blob/v4.0.0/doc/logical_model_diagram.png)
 * [HMIS Data Dictionary / May 2014 (HMIS Data Standard 2014 v1, XML v 4.0](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/HMIS%2BData%2BDictionary%2BPOSTED%2B5%2B1%2B2014%2B_May%2B1%2B2014_.pdf)
 * [HMIS XSD 4.0.1 / 2014](https://github.com/hmis-interop/xml/blob/v4.0.1/src/HUD_HMIS_Instance.xml)
 * [HMIS XSD (Release Candidate 1) 4.1.0 / 2015](https://github.com/hmis-interop/xml/blob/v4.1.0-rc.1/src/HUD_HMIS.xsd)
