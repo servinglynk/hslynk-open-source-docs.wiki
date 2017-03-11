@@ -80,4 +80,6 @@ streets, in es, or sh in the past three years including today] = "4"
   * AND 
     * IF: Each period separating the occasions must include at least seven nights of living in a situation other than a place not meant for human habitation, in an emergency shelter, or in a safe haven.)
 
+Authoritative definition: see pages 7 and 20 of [HMIS v5.1 Glossary](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/140f7648715cb1176cafcd196020067377988f0c/doc/WikiContent/HMIS-Standard-Reporting-Terminology-Glossary.pdf) for programming instructions
+
 Additional [clarification spreadsheet](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/chronic-homelessness-calculation/CH%20graphic%20for%20programming%20APR%202017%2021%2002.ods?raw=true) for 2016 Chronic Homelessness version
