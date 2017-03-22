@@ -128,4 +128,6 @@ The self-service Data Mart is the functionality of the project whereby data (bot
 # [General Human Services Requirements](General-Human-Services-Requirements)
  
 # [HMIS GUI Requirements - To add ServingLynk Supported HMIS functionality to HOME App](HMIS GUI Requirements)
-  
+
+* HIPAA Compliance (for customers that require it)
+http://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-66r1.pdf
