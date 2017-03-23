@@ -1,0 +1,1 @@
+![Active List View](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/Survey_ERD.png)
