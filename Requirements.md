@@ -57,6 +57,7 @@ The Data Warehouse stores and shares out client and project data using the APIs.
 * [Release of Information](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/Release-Of-Information-Requirements) (not a HUD Requirement, but that comes from the community, when service providers want to share records with each other to improve service delivery, or for analysis/research purposes)
   * Example [form](http://www.ctagroup.org/wp-content/uploads/Santa-Cruz-Release-of-Information.pdf)
 * [Glossary of HMIS Terms - (permanent HUD link)](https://www.hudexchange.info/resources/documents/HMIS-Standard-Reporting-Terminology-Glossary.pdf)
+  * [archived 5.1 glossary](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/2016-HMIS-Data-Standards/HMIS-Standard-Reporting-Terminology-Glossary_v5.1.pdf)
  * [archived version v5.1 Dec., 2016](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/140f7648715cb1176cafcd196020067377988f0c/doc/WikiContent/HMIS-Standard-Reporting-Terminology-Glossary.pdf)
 
 ### Reporting Requirements
