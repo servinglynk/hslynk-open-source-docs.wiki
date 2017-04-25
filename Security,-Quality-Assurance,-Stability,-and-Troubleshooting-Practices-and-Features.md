@@ -11,9 +11,9 @@ We already have notifications to Slack for Jenkins deployment issues, but this d
 
 ## Infrastructure level security
 VPC - **Critical** for customers to be assured that our system is secured.  [Draft of proposed cloud architecture](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/HSLynk_Cloud_Architecture.png)
-Bastian / NAT instance configuration - All supporting systems to be accessible only through NAT or Bastian host
-Cloud monitoring  - Alerts / Notifications on resource thresholds and access. Should use certain tools like fail2ban with customized rules that can prevent unauthorized access to our applications
-Access Logs  - Should have a mechanism to be able to access logs in a secured manner -as this will contain sensitive information.
+* Bastian / NAT instance configuration - All supporting systems to be accessible only through NAT or Bastian host
+* Cloud monitoring  - Alerts / Notifications on resource thresholds and access. Should use certain tools like fail2ban with customized rules that can prevent unauthorized access to our applications
+* Access Logs  - Should have a mechanism to be able to access logs in a secured manner -as this will contain sensitive information.
 
 Access to support systems (Jenkins / Nexus) only through Private subnets.
 Notifications on unusual events
