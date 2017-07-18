@@ -24,7 +24,7 @@ The Data Warehouse stores and shares out client and project data using the APIs.
 > discussing requests, responses, and endpoints, not specific products
 > or business goals.
 
-
+[API Style Guide](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/api-conventions)
 
 ### [Server Side Detail including Access Control](https://docs.google.com/document/d/1uo-Lb753ChwSrwX9RPKC_TZaa5HBMoAiIks2PUZ1UBs/edit?usp=sharing) (Google Doc to be versioned in this repository)
 
