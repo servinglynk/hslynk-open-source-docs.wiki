@@ -1,0 +1,1 @@
+* Use underscores for elements name parts in in JSON, not camel case.
