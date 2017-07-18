@@ -1,1 +1,1 @@
-* Use underscores for elements name parts in in JSON, not camel case.
+* ??Use underscores for elements name parts in in JSON, not camel case.??  Need to decide.  We tend to use Google's conventions (lower camelCased).
