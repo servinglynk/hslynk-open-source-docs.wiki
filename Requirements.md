@@ -114,6 +114,7 @@ The Data Warehouse stores and shares out client and project data using the APIs.
 
 1. [System Performance Report](https://www.hudexchange.info/resource/4483/system-performance-measures-tools/)
 
+1. [Length of Time Homeless Report - Suggested Report for Community Management](https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki/HUD's-Suggested-Length-Of-Time-Homeless-Report-(2017))
 ## CTA Data Mart
  * Upload of HUD? XML 3.0 or 4.0?  [need to verify] after authentication
  * Unduplication of records and import
