@@ -23,7 +23,7 @@ The Data Warehouse stores and shares out client and project data using the APIs.
 > Group](https://groups.google.com/forum/#!forum/hmis-api).  Please 
 > note that that discussion group is vendor-neutral: it is for 
 > discussing requests, responses, and endpoints, not specific products
-> or business goals.
+> or business goals.  That is, they won't necessarily want to hear about HSLynk's code.
 
 [API Style Guide](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/api-conventions)
 
