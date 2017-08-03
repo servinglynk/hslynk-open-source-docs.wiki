@@ -54,20 +54,19 @@ The Data Warehouse stores and shares out client and project data using the APIs.
   * [HMIS CSV 4.1 / 2015](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/HMISCSVSpecifications4_1.pdf)
   * [HMIS Data Dictionary/ Sept. 1, 2015 HMIS Data Standard 2014 v3.1, XML 4.1](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/HMIS%2BData%2BDictionary%2B9%2B2015.pdf)
   * [Logical Model 2014->2015 changes](https://github.com/hmis-interop/logical-model/blob/master/doc/change_lists/logical_model_changes_2014-2015.txt)
+* [Mapping 2014->2015](https://www.hudexchange.info/resources/documents/Instructions-for-Mapping-Existing-HMIS-Data-for-2014-Version-3-HMIS-Data-Standards-Elements.pdf)
 * 2014(v2) HMIS Data Standards
   * [HMIS Logical Model / 2014](https://github.com/hmis-interop/logical-model/blob/v4.0.0/doc/logical_model_diagram.png)
   * [HMIS Data Dictionary / May 2014 (HMIS Data Standard 2014 v1, XML v 4.0](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/HMIS%2BData%2BDictionary%2BPOSTED%2B5%2B1%2B2014%2B_May%2B1%2B2014_.pdf)
   * [HMIS XSD 4.0 / 2014](https://github.com/hmis-interop/xml/blob/v4.0-latest/src/HUD_HMIS_Instance.xml)
   * [HMIS CSV 4.0 / 2014](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/HMISCSVSpecifications4_0FINAL.pdf)
-* [Mapping 2014->2015](https://www.hudexchange.info/resources/documents/Instructions-for-Mapping-Existing-HMIS-Data-for-2014-Version-3-HMIS-Data-Standards-Elements.pdf)
-* [Data Requirements](https://docs.google.com/spreadsheets/d/1ZQrmBSWVghO_s9RH1AGRp44npfqblsU64CyobCkJ_Wc/edit?usp=sharing) from Dept. of Housing and Urban Development (Google Sheet to be versioned in this repository)
 * [Unduplication](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/unduplication-of-new-client-records)
 * [Release of Information](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/Release-Of-Information-Requirements) (not a HUD Requirement, but that comes from the community, when service providers want to share records with each other to improve service delivery, or for analysis/research purposes)
   * Example [form](http://www.ctagroup.org/wp-content/uploads/Santa-Cruz-Release-of-Information.pdf)
 * [Glossary of HMIS Terms - (permanent HUD link)](https://www.hudexchange.info/resources/documents/HMIS-Standard-Reporting-Terminology-Glossary.pdf)
   * [archived 2017 v1 glossary](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/2017-HMIS-Data-Standards/HMIS-Standard-Reporting-Terminology-Glossary_June_2017.pdf)
   * [archived 5.1 glossary](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/2016-HMIS-Data-Standards/HMIS-Standard-Reporting-Terminology-Glossary_v5.1.pdf)
- * [archived version v5.1 Dec., 2016](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/140f7648715cb1176cafcd196020067377988f0c/doc/WikiContent/HMIS-Standard-Reporting-Terminology-Glossary.pdf)
+  * [archived version v5.1 Dec., 2016](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/140f7648715cb1176cafcd196020067377988f0c/doc/WikiContent/HMIS-Standard-Reporting-Terminology-Glossary.pdf)
 
 ### Reporting Requirements
     
