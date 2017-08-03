@@ -7,7 +7,7 @@ The Data Warehouse stores and shares out client and project data using the APIs.
  * HMIS Client Enrollment APIs
     * [HUD HMIS Data Standard 2014 v2 (aka v2014), released August 2014](https://anypoint.mulesoft.com/apiplatform/apis/#/portals/organizations/1d2d1eb1-46af-4ee8-aa04-bd79ed2764a3/apis/58151/versions/60390)
     * [HUD HMIS Data Standard 2014 v3 (aka v2015), released 2015](https://anypoint.mulesoft.com/apiplatform/apis/#/portals/organizations/1d2d1eb1-46af-4ee8-aa04-bd79ed2764a3/apis/62269/versions/64666)
-    * HUD HMIS Data Standard 2014 v5 (aka v2016, there will be no v4) released 2016](https://anypoint.mulesoft.com/apiplatform/apis/#/portals/organizations/1d2d1eb1-46af-4ee8-aa04-bd79ed2764a3/apis/9787905/versions/128643)
+    * [HUD HMIS Data Standard 2014 v5 (aka v2016, there will be no v4) released 2016](https://anypoint.mulesoft.com/apiplatform/apis/#/portals/organizations/1d2d1eb1-46af-4ee8-aa04-bd79ed2764a3/apis/9787905/versions/128643)
     * [Global Household Grouping API, optional for HMIS](https://anypoint.mulesoft.com/apiplatform/apis/#/portals/organizations/1d2d1eb1-46af-4ee8-aa04-bd79ed2764a3/apis/66146/versions/68740) 
  * Coordinated Entry System APIs
     * [Housing unit inventory/shelter bed management API](https://anypoint.mulesoft.com/apiplatform/apis/#/portals/organizations/1d2d1eb1-46af-4ee8-aa04-bd79ed2764a3/apis/58593/versions/60900)
