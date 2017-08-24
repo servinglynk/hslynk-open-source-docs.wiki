@@ -10,7 +10,8 @@ https://github.com/ctagroup/home-app/blob/przemyslaw/imports/api/hmis-api/hmis-c
 authorization is a combination of trusted app id  : app secret and then base64 encoded. (edited)
 
 
- ```const authorization = new Buffer(`${appId}:${appSecret}` || '');
+ ```
+const authorization = new Buffer(`${appId}:${appSecret}` || '');
 
       responseContent = HTTP.post(url, {
         headers: {
@@ -18,4 +19,5 @@ authorization is a combination of trusted app id  : app secret and then base64 e
           Authorization: authorization.toString('base64'),
           Accept: 'application/json',
           'Content-Type': 'application/json',
-        },```
+        },
+```
