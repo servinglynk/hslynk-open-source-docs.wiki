@@ -39,4 +39,4 @@ Should there be the ability for a client to grant/release certain personal ident
 /consents/
 {consentId} DELETE simply inactivates the consent 
 
-draft API is here: https://anypoint.mulesoft.com/apiplatform/apis/#/portals/organizations/1d2d1eb1-46af-4ee8-aa04-bd79ed2764a3/apis/9952983/versions/129673
+The existing implemented API is here: https://anypoint.mulesoft.com/apiplatform/apis/#/portals/organizations/1d2d1eb1-46af-4ee8-aa04-bd79ed2764a3/apis/11319036/versions/141408 It must be activated on a project group level, but be careful doing this, because the default is no sharing access, unless there is consent.
