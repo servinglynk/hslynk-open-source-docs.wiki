@@ -61,7 +61,8 @@ The application (aka client) initiates this flow by directing user's browser to 
 
 In order for a Trusted App (aka client) to be approved, it must implement the OAuth workflow by launching the device's default browser, external to the Trusted App. (The use of an embedded browser is not acceptable.)  
 
-The set of query string parameters supported by the HMISLynk authorization service for Authorization Code Grant Flow are:(TABLE)  
+The set of query string parameters supported by the HMISLynk authorization service for Authorization Code Grant Flow are:
+
 
 An example URL is shown below.
 >     https://www.hmislynk.com/authorization-service/oauth/authorize?
@@ -114,7 +115,7 @@ An example request
 >     POST authorization-service/oauth/token HTTP/1.1
 >     Host: www.hmislynk.com
 >     Authorization: Basic czZCaGRSa3F0MzpnWDFmQmF0M2JW
->     Content-Type: Trusted App/x-www-form-urlencoded;charset=UTF-8
+>     Content-Type: application/x-www-form-urlencoded;charset=UTF-8
 >     Accept: application/json
 >     Accept-Charset: utf-8
 >     grant_type=authorization_code&
