@@ -115,6 +115,7 @@ An example request
 >     POST authorization-service/oauth/token HTTP/1.1
 >     Host: www.hmislynk.com
 >     Authorization: Basic czZCaGRSa3F0MzpnWDFmQmF0M2JW
+>     X-HMIS-TrustedApp-Id : YOUR_TRUSTED_APP_ID
 >     Content-Type: application/x-www-form-urlencoded;charset=UTF-8
 >     Accept: application/json
 >     Accept-Charset: utf-8
