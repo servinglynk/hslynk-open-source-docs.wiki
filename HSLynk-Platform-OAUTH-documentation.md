@@ -105,7 +105,7 @@ For example, the HMISLynk authorization service redirects the browser by sending
 
 After the Trusted App (aka client) receives the authorization code, it should make an HTTPs POST request to HMISLynk's token endpoint to exchange the authorization code for an access token and a refresh token.  
 
-The Trusted App (aka client) makes a request to HMISLynk's token endpoint by adding the following parameters using the "Trusted App/x-www-form-urlencoded" format in the HTTP request entity-body:   
+The Trusted App (aka client) makes a request to HMISLynk's token endpoint by adding the following parameters using the "application/x-www-form-urlencoded" format in the HTTP request entity-body:   
 
 (TABLE)
 The Trusted App (aka client) must specify its credentials (i.e. client id/client secret issued during Trusted App/client registration) using HTTP Basic authentication scheme as defined in RFC2617. The client identifier is used as the username, and the client secret is used as the password.  
