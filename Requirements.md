@@ -17,7 +17,7 @@ The Data Warehouse stores and shares out client and project data using the APIs.
     * [Authorization service](https://anypoint.mulesoft.com/apiplatform/apis/#/portals/organizations/1d2d1eb1-46af-4ee8-aa04-bd79ed2764a3/apis/59480/versions/61861)
     * [User, role, permissions management](https://anypoint.mulesoft.com/apiplatform/apis/#/portals/organizations/1d2d1eb1-46af-4ee8-aa04-bd79ed2764a3/apis/49611/versions/51455/pages/86976)
     * [Client consent/release of information](https://hmis-api.github.io/client-consent-api/)
-    * [global client api, for global searches](https://hmis-api.github.io/global-api/)
+    * [Global client api, for global searches](https://hmis-api.github.io/global-api/)
     * report request 
 
 > For discussion of the HMIS API, please see the [HMIS API Discussion 
