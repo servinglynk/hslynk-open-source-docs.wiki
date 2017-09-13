@@ -8,10 +8,10 @@ The Data Warehouse stores and shares out client and project data using the APIs.
     * [HUD HMIS Data Standard 2014 v2 (aka v2014), released August 2014](https://hmis-api.github.io/2014-hmis-api/)
     * [HUD HMIS Data Standard 2014 v3 (aka v2015), released 2015](https://hmis-api.github.io/2015-hmis-api/)
     * [HUD HMIS Data Standard 2014 v5 (aka v2016, v4 was skipped) released 2016](https://hmis-api.github.io/2016-hmis-api/)
-    * [Global Household Grouping API, optional for HMIS](https://hmis-api.github.io/global-household-api) 
+    * [Global household grouping API, optional for HMIS](https://hmis-api.github.io/global-household-api) 
  * Coordinated Entry System APIs
     * [Housing unit inventory/shelter bed management API](https://hmis-api.github.io/housing-inventory-api)
-    * [Housing matching](https://anypoint.mulesoft.com/apiplatform/apis/#/portals/organizations/1d2d1eb1-46af-4ee8-aa04-bd79ed2764a3/apis/60339/versions/62798)
+    * [Housing matching](https://hmis-api.github.io/housing-matching-service-api/)
     * [Coordinated Entry Surveys/Assessments](https://anypoint.mulesoft.com/apiplatform/apis/#/portals/organizations/1d2d1eb1-46af-4ee8-aa04-bd79ed2764a3/apis/58607/versions/60915) 
  * Administrative APIs
     * [Authorization service](https://hmis-api.github.io/authorization-service-api/)
