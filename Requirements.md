@@ -12,7 +12,7 @@ The Data Warehouse stores and shares out client and project data using the APIs.
  * Coordinated Entry System APIs
     * [Housing unit inventory/shelter bed management API](https://hmis-api.github.io/housing-inventory-api)
     * [Housing matching](https://hmis-api.github.io/housing-matching-service-api/)
-    * [Coordinated Entry Surveys/Assessments](https://anypoint.mulesoft.com/apiplatform/apis/#/portals/organizations/1d2d1eb1-46af-4ee8-aa04-bd79ed2764a3/apis/58607/versions/60915) 
+    * [Coordinated Entry Surveys/Assessments](https://hmis-api.github.io/survey-service-api/) 
  * Administrative APIs
     * [Authorization service](https://hmis-api.github.io/authorization-service-api/)
     * [User, role, permissions management](https://anypoint.mulesoft.com/apiplatform/apis/#/portals/organizations/1d2d1eb1-46af-4ee8-aa04-bd79ed2764a3/apis/49611/versions/51455/pages/86976)
