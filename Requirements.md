@@ -15,7 +15,7 @@ The Data Warehouse stores and shares out client and project data using the APIs.
     * [Coordinated Entry Surveys/Assessments](https://hmis-api.github.io/survey-service-api/) 
  * Administrative APIs
     * [Authorization service](https://hmis-api.github.io/authorization-service-api/)
-    * [User, role, permissions management](https://anypoint.mulesoft.com/apiplatform/apis/#/portals/organizations/1d2d1eb1-46af-4ee8-aa04-bd79ed2764a3/apis/49611/versions/51455/pages/86976)
+    * [User, role, permissions management](https://hmis-api.github.io/user-service-api/)
     * [Client consent/release of information](https://hmis-api.github.io/client-consent-api/)
     * [Global client api, for global searches](https://hmis-api.github.io/global-api/)
     * report request 
