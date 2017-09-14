@@ -7,7 +7,7 @@
  * Coordinated Entry System APIs
     * [**Housing unit inventory/shelter bed management**](https://hmis-api.github.io/housing-inventory-api)  | [**Github**](https://github.com/hmis-api/housing-inventory-api)
     * [**Housing matching**](https://hmis-api.github.io/housing-matching-service-api/)  |  [**Github**](https://github.com/hmis-api/housing-matching-service-api)
-    * [**Surveys/Assessments** for coordinated entry, etc.](https://hmis-api.github.io/survey-service-api/)  | [**Github**](https://github.com/hmis-api/survey-service-api)
+    * [**Surveys/assessments** for coordinated entry, etc.](https://hmis-api.github.io/survey-service-api/)  | [**Github**](https://github.com/hmis-api/survey-service-api)
  * Administrative APIs
     * [**Authorization service**](https://hmis-api.github.io/authorization-service-api/)  |  [**Github**](https://github.com/hmis-api/authorization-service-api)
     * [**User, role, permissions management**](https://hmis-api.github.io/user-service-api/)  |  [**Github**](https://github.com/hmis-api/user-service-api)
