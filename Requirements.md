@@ -10,7 +10,7 @@ The Data Warehouse stores and shares out client and project data using the APIs.
 * [Business Process Model](http://hmisflow.s3data.com/#list) (Bizagi BPMN model versioned in this repository) 
 * [Use of Big Data](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/Big-Data-within-the-Open-HMIS-Data-Warehouse-Project)
 
-## [HSLynk APIs](https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki/HSLynk-API-Documentations)
+## [HSLynk APIs](https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki/HSLynk-API-Documentation)
 
 ## HMIS Requirements
 * handy table of all formats/versions of HMIS: https://github.com/hmis-interop/logical-model/wiki/HMIS-Data-Standard-Versions
