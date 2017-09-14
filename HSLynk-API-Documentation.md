@@ -9,7 +9,7 @@
     * [**Housing matching**](https://hmis-api.github.io/housing-matching-service-api/)  |  [**Github**](https://github.com/hmis-api/housing-matching-service-api)
     * [**Surveys/assessments** for coordinated entry, etc.](https://hmis-api.github.io/survey-service-api/)  | [**Github**](https://github.com/hmis-api/survey-service-api)
  * Administrative APIs
-    * [**Authorization service**](https://hmis-api.github.io/authorization-service-api/)  |  [**Github**](https://github.com/hmis-api/authorization-service-api)
+    * [**Authorization service**](https://hmis-api.github.io/authorization-service-api/)  |  [**Github**](https://github.com/hmis-api/authorization-service-api) [more info](https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki/User-Authorization-and-Access-control-in-HMIS)
     * [**User, role, permissions management**](https://hmis-api.github.io/user-service-api/)  |  [**Github**](https://github.com/hmis-api/user-service-api)
     * [**Client consent/release of information**](https://hmis-api.github.io/client-consent-api/)  |  [**Github**](https://github.com/hmis-api/client-consent-api)
     * [**Global client** for global client searches](https://hmis-api.github.io/global-api/)  |  [**Github**](https://github.com/hmis-api/global-api)
