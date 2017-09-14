@@ -12,7 +12,7 @@
     * [**Authorization service**](https://hmis-api.github.io/authorization-service-api/)  |  [**Github**](https://github.com/hmis-api/authorization-service-api)
     * [**User, role, permissions management**](https://hmis-api.github.io/user-service-api/)  |  [**Github**](https://github.com/hmis-api/user-service-api)
     * [**Client consent/release of information**](https://hmis-api.github.io/client-consent-api/)  |  [**Github**](https://github.com/hmis-api/client-consent-api)
-    * [Global client api, for global searches](https://hmis-api.github.io/global-api/)  |  [**Github**](https://github.com/hmis-api/global-api)
+    * [**Global client** for global client searches](https://hmis-api.github.io/global-api/)  |  [**Github**](https://github.com/hmis-api/global-api)
 
 Coming soon:
 * HMIS Report APIs
