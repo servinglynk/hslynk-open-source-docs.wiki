@@ -1,18 +1,23 @@
  * HMIS Client Enrollment APIs
-    * [HUD HMIS Data Standard 2014 v2 (aka v2014), released August 2014](https://hmis-api.github.io/2014-hmis-api/) [Github](https://github.com/hmis-api/2014-hmis-api)
-    * [HUD HMIS Data Standard 2014 v3 (aka v2015), released 2015](https://hmis-api.github.io/2015-hmis-api/)
-    * [HUD HMIS Data Standard 2014 v5 (aka v2016, v4 was skipped) released 2016](https://hmis-api.github.io/2016-hmis-api/)
-    * [Global household grouping API, optional for HMIS](https://hmis-api.github.io/global-household-api) 
+    * [HUD HMIS Data Standard 2014 v2 (aka v2014), released August 2014](https://hmis-api.github.io/2014-hmis-api/) [**Github**](https://github.com/hmis-api/2014-hmis-api)
+    * [HUD HMIS Data Standard 2014 v3 (aka v2015), released 2015](https://hmis-api.github.io/2015-hmis-api/)  [**Github**](https://github.com/hmis-api/2015-hmis-api)
+    * [HUD HMIS Data Standard 2014 v5 (aka v2016, v4 was skipped) released 2016](https://hmis-api.github.io/2016-hmis-api/)  [**Github**](https://github.com/hmis-api/2016-hmis-api)
+    * [HUD HMIS Data Standard 2017 v1.2 (aka v2017) released 2017 **coming soon**]()  [**Github**](https://github.com/hmis-api/2017-hmis-api)
+    * [Global household grouping API, optional for HMIS](https://hmis-api.github.io/global-household-api)   [**Github**](https://github.com/hmis-api/global-household-api)
  * Coordinated Entry System APIs
-    * [Housing unit inventory/shelter bed management API](https://hmis-api.github.io/housing-inventory-api)
-    * [Housing matching](https://hmis-api.github.io/housing-matching-service-api/)
-    * [Coordinated Entry Surveys/Assessments](https://hmis-api.github.io/survey-service-api/) 
+    * [Housing unit inventory/shelter bed management API](https://hmis-api.github.io/housing-inventory-api) [**Github**](https://github.com/hmis-api/housing-inventory-api)
+    * [Housing matching](https://hmis-api.github.io/housing-matching-service-api/) [**Github**](https://github.com/hmis-api/housing-matching-service-api)
+    * [Surveys/Assessments for coordinated entry, etc.](https://hmis-api.github.io/survey-service-api/) [**Github**](https://github.com/hmis-api/survey-service-api)
  * Administrative APIs
-    * [Authorization service](https://hmis-api.github.io/authorization-service-api/)
-    * [User, role, permissions management](https://hmis-api.github.io/user-service-api/)
-    * [Client consent/release of information](https://hmis-api.github.io/client-consent-api/)
-    * [Global client api, for global searches](https://hmis-api.github.io/global-api/)
-    * report request 
+    * [Authorization service](https://hmis-api.github.io/authorization-service-api/) [**Github**](https://github.com/hmis-api/authorization-service-api)
+    * [User, role, permissions management](https://hmis-api.github.io/user-service-api/) [**Github**](https://github.com/hmis-api/user-service-api)
+    * [Client consent/release of information](https://hmis-api.github.io/client-consent-api/) [**Github**](https://github.com/hmis-api/client-consent-api)
+    * [Global client api, for global searches](https://hmis-api.github.io/global-api/) [**Github**](https://github.com/hmis-api/global-api)
+
+Coming soon:
+* HMIS Report APIs
+* Service Transaction APIs
+* Service Resource APIs 
 
 For discussion of the HMIS API, please see the [HMIS API Discussion Group](https://groups.google.com/forum/#!forum/hmis-api).  Please note that that discussion group is vendor-neutral: it is for discussing requests, responses, and endpoints, not specific products or business goals.  That is, they won't necessarily want to hear about HSLynk's code.
 
