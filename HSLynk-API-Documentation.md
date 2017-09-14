@@ -2,7 +2,7 @@
     * [**HUD HMIS Data Standard 2014 v2 (aka v2014)**, released August 2014](https://hmis-api.github.io/2014-hmis-api/) | [**github**](https://github.com/hmis-api/2014-hmis-api)
     * [**HUD HMIS Data Standard 2014 v3 (aka v2015)**, released 2015](https://hmis-api.github.io/2015-hmis-api/) |   [**github**](https://github.com/hmis-api/2015-hmis-api)
     * [**HUD HMIS Data Standard 2014 v5 (aka v2016)**, v4 was skipped,released 2016](https://hmis-api.github.io/2016-hmis-api/)  |  [**github**](https://github.com/hmis-api/2016-hmis-api)
-    * [/*coming soon/* **HUD HMIS Data Standard 2017 v1.2 (aka v2017)** released 2017 ]()  |  [**github**](https://github.com/hmis-api/2017-hmis-api)
+    * [\*coming soon\* **HUD HMIS Data Standard 2017 v1.2 (aka v2017)** released 2017 ]()  |  [**github**](https://github.com/hmis-api/2017-hmis-api)
     * [**Global household grouping** optional for HMIS](https://hmis-api.github.io/global-household-api)  |   [**github**](https://github.com/hmis-api/global-household-api)
  * Coordinated Entry System APIs
     * [**Housing unit inventory/shelter bed management**](https://hmis-api.github.io/housing-inventory-api)  | [**github**](https://github.com/hmis-api/housing-inventory-api)
