@@ -10,3 +10,12 @@
 #condiderations
 * local microservice and Postgres db database deployment is low-hanging fruit, whereas local deployment of a Hadoop/HBase (or lightweight mappable equivalent) may be more difficult, so it could be achieved in a later phase
 * enterprise deployment features like VPC, load balancing, API monitoring services VPN access, etc. is excluded from developer deployment support
+
+corresponding issue: https://github.com/servinglynk/hmis-lynk-open-source-docs/issues/346
+
+related issues: 
+https://github.com/servinglynk/hmis-lynk-open-source-docs/issues/324
+https://github.com/servinglynk/hmis-lynk-open-source-docs/issues/237
+https://github.com/servinglynk/hmis-lynk-open-source-docs/issues/298
+https://github.com/servinglynk/hmis-lynk-open-source-docs/issues/46
+https://github.com/servinglynk/hmis-lynk-open-source-docs/issues/69
