@@ -1,5 +1,11 @@
 # List of required features
-* 
+* ability to deploy HSLynk microservices in a sandboxed local environment with fictitious (test) data, including logging features
+* microservices generally use PostgreSQL data, and local deployment of a PostgreSQL database will be necessary
+* documentation of local deployment steps and a non-production equivalent of the existing [production onboarding workflow](https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki/Developer-Onboarding-Process)
 
 # List of desirable features
 * 
+
+#condiderations
+* local microservice and Postgres db database deployment is low-hanging fruit, whereas local deployment of a Hadoop/HBase (or lightweight mappable equivalent) may be more difficult, so it could be achieved in a later phase
+* enterprise deployment features like VPC, load balancing, API monitoring services VPN access, etc. is excluded from developer deployment support
