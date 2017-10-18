@@ -5,7 +5,7 @@ Gap between HOME APP's requriements for bulding a survey and current HMIS capabi
 
 > When asked about the redundancy in maintaining the same set of picklist values for different questions - HOME APP mentioned that, its highly unlikely that two questions will have the picklist values. Also, HOME APP Team mentioned, maintaining picklist values is always at the expense of messing up the surveys as changing the picklist values accidently can potentially jeopordize all the questions where this picklist is used. 
 
-Speaking with Surya, it's not about the independence of picklists and questions (that is good to avoid redundancy, which other customers may want), but about the embedding of a snapshot of a picklist at a point in time of creation with the question.  How do we minimally alter our schema to provide this.
+from Eric: Speaking with Surya, it's not about the independence of picklists and questions (that is good to avoid redundancy, which other customers may want), but about the embedding of a snapshot of a picklist at a point in time of creation with the question.  How do we minimally alter our schema to provide this.
 
 --------------------------------------------------------------------------------------------------------------------------
 **Ability to store survey definition**
