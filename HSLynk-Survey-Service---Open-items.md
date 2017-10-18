@@ -11,6 +11,8 @@ Speaking with Surya, it's not about the independence of picklists and questions 
 **Ability to store survey definition**
 > Secondly, HSLynk currently do not provide the ability to build an entire survey - more specifically , score calculation due to the complex nature of these surveys. Given the type of surveys and possibility to create the custom surveys, there is no standard model that HSLynk can provide to be able to define the rules for score calcualtions or any other rules to efficiently administer a survey.
 
+from Eric: We do currently provide the ability to store surveys.  We do not store complex score computation beyond summation of sections.  We agreed with the Vi-SPDAT process that HOME app would calculate and override scores. We could store the rules with an additional feature, but in the meantime, the partner app can store the survey scoring rules. 
+
 > However, for HOME APP to be able to use HSLynk , there should be a way to store or maintain the survey definition (which includes not only the sections, questions and answers but also the rules and score determining logic associated with the survey). One of the proposals that was discussed is to maintain the survey definition as a JSON document in HSLynk so , the survey can be stored in HSLynk and can be retrevied by HOME App's survey builder. 
 
 > Sample survey definition (the output from the survey builder looks like this)
