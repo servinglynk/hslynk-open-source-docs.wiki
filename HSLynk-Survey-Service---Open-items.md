@@ -12,6 +12,8 @@ Gap between HOME APP's requriements for bulding a survey and current HMIS capabi
 > However, for HOME APP to be able to use HSLynk , there should be a way to store or maintain the survey definition (which includes not only the sections, questions and answers but also the rules and score determining logic associated with the survey). One of the proposals that was discussed is to maintain the survey definition as a JSON document in HSLynk so , the survey can be stored in HSLynk and can be retrevied by HOME App's survey builder. 
 
 > Sample survey definition (the output from the survey builder looks like this)
+* https://github.com/ctagroup/home-app/blob/surveys/imports/config/surveys/viSpdatFamily2.js
+* https://github.com/ctagroup/home-app/blob/surveys/imports/config/surveys/viSpdatSingle2.0.1.js
 
 --------------------------------------------------------------------------------------------------------------------------
 **Ability to store complex responses**
