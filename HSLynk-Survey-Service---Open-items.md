@@ -24,6 +24,6 @@ Gap between HOME APP's requriements for bulding a survey and current HMIS capabi
 > HOME APP mentioned that there could be client who belong to 2014 taking the 2017 survey . In this scenario there is no way they can post the responses as the client cann't be found in 2017 schema and possibly update client's information from the survey responses. HOME APP would like HSLynk to be able to identify these clients based on the dedup ID and migrate the client to the schema year to which the survey belongs to. Essentially, we need to deal with the client's dedup ID as opposed to client id, so we can migrate the client / create the client in the new version speicific schema.
 --------------------------------------------------------------------------------------------------------------------------
 **HOME APP's sample survey tool**
-Need to login to home.ctagroup.org to view this
+(Need to login to home.ctagroup.org to view this)
 * https://home.ctagroup.org/responses/new?clientId=4JppiAtbiPwcAya8t&surveyId=viSpdatFamily2
 
