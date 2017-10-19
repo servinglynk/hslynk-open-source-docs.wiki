@@ -3,6 +3,7 @@
 * local storage.  Microservices generally use PostgreSQL data, and local deployment of a PostgreSQL database will be necessary
 * documentation of local deployment steps and a non-production equivalent of the existing [production onboarding workflow](https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki/Developer-Onboarding-Process)
 * documentation of pull requests and community review process
+* Code linting / style guide
 
 # List of desirable features
 * 
