@@ -5,7 +5,7 @@
     * [**HUD HMIS Data Standard 2017 v1.2 (aka v2017)** released in 2017 ](https://hmis-api.github.io/2017-hmis-api)  |  [**github**](https://github.com/hmis-api/2017-hmis-api)
     * [**Global household grouping** optional for HMIS](https://hmis-api.github.io/global-household-api)  |   [**github**](https://github.com/hmis-api/global-household-api)
  * Coordinated Entry System APIs
-    * [**Housing unit inventory/shelter bed management**](https://hmis-api.github.io/housing-inventory-api)  | [**github**](https://github.com/hmis-api/housing-inventory-api)
+    * **Housing unit inventory/shelter bed management** [**v1** (save to desktop and open in browser)](https://raw.githubusercontent.com/hmis-api/housing-inventory-api/v1.0.0/api-markup/api.1.0.html), [**v2**](https://hmis-api.github.io/housing-inventory-api/) | [**github**](https://github.com/hmis-api/housing-inventory-api)
     * [**Housing matching**](https://hmis-api.github.io/housing-matching-service-api/)  |  [**github**](https://github.com/hmis-api/housing-matching-service-api)
     * **Surveys/assessments** for coordinated entry, HMIS, etc.. [**v1** (save to desktop and open in browser)](https://raw.githubusercontent.com/hmis-api/survey-service-api/v1/index.html), [**v2**](https://hmis-api.github.io/survey-service-api/)  | [**github**](https://github.com/hmis-api/survey-service-api)
  * Administrative APIs
