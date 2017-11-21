@@ -4,7 +4,7 @@
     * [**HUD HMIS Data Standard 2014 v3 (aka v2015)**, released in 2015](https://hmis-api.github.io/2015-hmis-api/) |   [**github**](https://github.com/hmis-api/2015-hmis-api)
     * [**HUD HMIS Data Standard 2014 v5 (aka v2016)**, v4 was skipped, v5 released in 2016](https://hmis-api.github.io/2016-hmis-api/)  |  [**github**](https://github.com/hmis-api/2016-hmis-api)
     * [**HUD HMIS Data Standard 2017 v1.2 (aka v2017)** released in 2017 ](https://hmis-api.github.io/2017-hmis-api)  |  [**github**](https://github.com/hmis-api/2017-hmis-api)
-    * **Global household membership grouping** optional for HMIS [**v2** (save to desktop and open in browser)](https://raw.githubusercontent.com/hmis-api/global-household-api/v2.0/index.html), [**v3**](https://hmis-api.github.io/global-household-api)  |   [**github**](https://github.com/hmis-api/global-household-api)
+    * **Global household membership grouping** optional for HMIS [**v2** (save to desktop and open in browser)](https://github.com/hmis-api/global-household-api/blob/v2.0.0/index.html), [**v3**](https://hmis-api.github.io/global-household-api)  |   [**github**](https://github.com/hmis-api/global-household-api)
  * Coordinated Entry System APIs
     * **Housing unit inventory/shelter bed management** [**v1** (save to desktop and open in browser)](https://raw.githubusercontent.com/hmis-api/housing-inventory-api/v1.0.0/api-markup/api.1.0.html), [**v2**](https://hmis-api.github.io/housing-inventory-api/) | [**github**](https://github.com/hmis-api/housing-inventory-api)
     * **Housing matching** [**v1** (save to desktop and open in browser)](https://raw.githubusercontent.com/hmis-api/housing-matching-service-api/v1/index.html),
