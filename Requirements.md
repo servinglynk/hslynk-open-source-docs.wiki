@@ -89,14 +89,12 @@ The Data Warehouse stores and shares out client and project data using the APIs.
 #### Other Reports
     
 1. [Runaway and Homeless Youth - Performance Progress Report (RHYMIS PPR)](http://www.acf.hhs.gov/programs/fysb/resource/rhy-ppr)  Received 3/3/2015: "From a conversation this morning with Javier, communities are still waiting on the requirements from HUD/FYSB. RHYMIS reporting won't be done until October 2015. Family and Youth Services Bureau will start testing this summer and have the requirements and hopefully report ready for October."  November 4, 2015 update.  This is a CSV export format that uses hashing.  Details are [here](https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki/RHY-Export-Format).
-  
 1. Bed Inventory Tracking see [Google Requirements Doc](https://docs.google.com/a/ejahn.net/document/d/1uo-Lb753ChwSrwX9RPKC_TZaa5HBMoAiIks2PUZ1UBs/edit#heading=h.ddn5w8x102q1) on this topic
-
 1. [System Performance Report](https://www.hudexchange.info/resource/4483/system-performance-measures-tools/)
  * [Report Specs](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/HUD_Report_Specs/PATH_Programming_Specs.pdf)
 1. [Length of Time Homeless Report - Suggested Report for Community Management](https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki/HUD's-Suggested-Length-Of-Time-Homeless-Report-(2017))
 1. [HHS PATH Report](https://www.hudexchange.info/resource/5212/final-hmis-programming-specifications-path-annual-report/HHS_PATH_Report//HMIS-Programming-Specifications-PATH-Annual-Report.pdf)
- * [Report Specs](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/)
+  * [Report Specs](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/)
 
 ## Coordinated Entry System (CES) Service Requirements 
  * Assessment and Custom Survey Builder [Requirements](https://github.com/hserv/coordinated-entry/wiki/custom-survey-service#functional-requirements)
