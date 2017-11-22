@@ -96,10 +96,6 @@ The Data Warehouse stores and shares out client and project data using the APIs.
 * [Report Specs](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/HUD_Report_Specs/PATH_Programming_Specs.pdf)
 
 1. [Length of Time Homeless Report - Suggested Report for Community Management](https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki/HUD's-Suggested-Length-Of-Time-Homeless-Report-(2017))
-## CTA Data Mart
- * Upload of HUD? XML 3.0 or 4.0?  [need to verify] after authentication
- * Unduplication of records and import
- * Storage in HBase for analysis by Tableau as Data Source
 
 1. HHS PATH Report (see: https://www.hudexchange.info/resource/5212/final-hmis-programming-specifications-path-annual-report/HHS_PATH_Report//HMIS-Programming-Specifications-PATH-Annual-Report.pdf)
 * [Report Specs](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/)
