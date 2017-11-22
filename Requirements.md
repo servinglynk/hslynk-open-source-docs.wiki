@@ -101,6 +101,9 @@ The Data Warehouse stores and shares out client and project data using the APIs.
  * Unduplication of records and import
  * Storage in HBase for analysis by Tableau as Data Source
 
+1. HHS PATH Report (see: https://www.hudexchange.info/resource/5212/final-hmis-programming-specifications-path-annual-report/HHS_PATH_Report//HMIS-Programming-Specifications-PATH-Annual-Report.pdf)
+* [Report Specs](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/)
+
 ## Coordinated Entry System (CES) Service Requirements 
  * Assessment and Custom Survey Builder [Requirements](https://github.com/hserv/coordinated-entry/wiki/custom-survey-service#functional-requirements)
  * Housing Matching Service [Requirements](https://github.com/hserv/coordinated-entry/wiki/housing-matching-service#functional-requirements)
