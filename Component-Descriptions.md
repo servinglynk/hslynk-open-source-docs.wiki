@@ -49,3 +49,6 @@
 * sync-general
 * sync-years
 * sync
+* hmis-survey-api
+* housing-matching
+* housing_inventory
