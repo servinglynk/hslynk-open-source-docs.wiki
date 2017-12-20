@@ -1,5 +1,5 @@
-config/hive	
-hive-query-executor	
+* config/hive	
+* hive-query-executor	
 hmis-admin	
 hmis-authorization-service	
 hmis-base-model	
