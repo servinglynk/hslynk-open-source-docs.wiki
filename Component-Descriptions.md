@@ -1,51 +1,51 @@
 * config/hive	
 * hive-query-executor	
-hmis-admin	
-hmis-authorization-service	
-hmis-base-model	
-hmis-base-serialize
-hmis-base-service
-hmis-bulk-loader-v2014
-hmis-bulk-loader-v2015
-hmis-chronichomeless-v2014
-hmis-client-dedup
-hmis-client-deidentify
-hmis-clientapi-v2014
-hmis-clientapi-v2015
-hmis-clientapi-v2016
-hmis-clientapi-v2017
-hmis-core-client
-hmis-core-common
-hmis-developer-service
-hmis-global-household
-hmis-globalapi
-hmis-hud-reports
-hmis-load-processor-v2014
-hmis-load-processor-v2015
-hmis-load-processor-v2016
-hmis-load-processor-v2017
-hmis-model-v2014
-hmis-model-v2015
-hmis-model-v2016
-hmis-model-v2017
-hmis-notification-core
-hmis-notification-service
-hmis-report-core
-hmis-report-service
-hmis-s3-client
-hmis-serialize-v2014
-hmis-serialize-v2015
-hmis-serialize-v2016
-hmis-serialize-v2017
-hmis-service-v2014
-hmis-service-v2015
-hmis-service-v2016
-hmis-service-v2017
-hmis-survey-views
-hmis-sync
-hmis-upload-service
-hmis-user-service
-notification-service/.settings
-sync-general
-sync-years
-sync
+* hmis-admin	
+* hmis-authorization-service	
+* hmis-base-model	
+* hmis-base-serialize
+* hmis-base-service
+* hmis-bulk-loader-v2014
+* hmis-bulk-loader-v2015
+* hmis-chronichomeless-v2014
+* hmis-client-dedup
+* hmis-client-deidentify
+* hmis-clientapi-v2014
+* hmis-clientapi-v2015
+* hmis-clientapi-v2016
+* hmis-clientapi-v2017
+* hmis-core-client
+* hmis-core-common
+* hmis-developer-service
+* hmis-global-household
+* hmis-globalapi
+* hmis-hud-reports
+* hmis-load-processor-v2014
+* hmis-load-processor-v2015
+* hmis-load-processor-v2016
+* hmis-load-processor-v2017
+* hmis-model-v2014
+* hmis-model-v2015
+* hmis-model-v2016
+* hmis-model-v2017
+* hmis-notification-core
+* hmis-notification-service
+* hmis-report-core
+* hmis-report-service
+* hmis-s3-client
+* hmis-serialize-v2014
+* hmis-serialize-v2015
+* hmis-serialize-v2016
+* hmis-serialize-v2017
+* hmis-service-v2014
+* hmis-service-v2015
+* hmis-service-v2016
+* hmis-service-v2017
+* hmis-survey-views
+* hmis-sync
+* hmis-upload-service
+* hmis-user-service
+* notification-service/.settings
+* sync-general
+* sync-years
+* sync
