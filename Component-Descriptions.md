@@ -1,5 +1,3 @@
-* config/hive	
-* hive-query-executor	
 * hmis-admin	
 * hmis-authorization-service	
 * hmis-base-model	
@@ -42,13 +40,10 @@
 * hmis-service-v2016
 * hmis-service-v2017
 * hmis-survey-views
-* hmis-sync
 * hmis-upload-service
 * hmis-user-service
-* notification-service/.settings
 * sync-general
 * sync-years
-* sync
 * hmis-survey-api
 * housing-matching
 * housing_inventory
