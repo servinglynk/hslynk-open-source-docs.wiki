@@ -4,7 +4,7 @@ _You will be asked if you would like to continue as the certificate is not secur
 
 -------------------------------------------------------------------------------------------------------------------------
 _**Click on the link to download the OpenVPN client plug in and install OpenVPN Client - screen shot below**_
-![](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/vpn/2.png)
+![](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/vpn/6.png)
 
 -------------------------------------------------------------------------------------------------------------------------
 _**Once its installed, you can now login to VPN using the following details.**_
