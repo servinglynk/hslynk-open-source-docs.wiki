@@ -3,7 +3,7 @@ _**(You will be asked if you would like to continue as the certificate is not se
 ![](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/vpn/1.png)
 ![](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/vpn/2.png)
 
-
+-------------------------------------------------------------------------------------------------------------------------
 **_Click on the link to download the OpenVPN client plug in and install OpenVPN Client._**
 
 ### Once its installed, you can now login to VPN using the following details.
