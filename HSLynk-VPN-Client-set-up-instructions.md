@@ -1,13 +1,13 @@
-### From your browser, go to https://vpn.hmislynk.com
-_**(You will be asked if you would like to continue as the certificate is not secured - screen shot below from a Windows machine. This message might appear differently on MAC. Accept and continue. This is due to the default self-signed certificate that comes with OpenVPN installation.)**_
+_**From your browser, go to https://vpn.hmislynk.com**_
+_You will be asked if you would like to continue as the certificate is not secured - screen shot below from a Windows machine. This message might appear differently on MAC. Accept and continue. This is due to the default self-signed certificate that comes with OpenVPN installation._
 ![](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/vpn/2.png)
 
 -------------------------------------------------------------------------------------------------------------------------
-### Click on the link to download the OpenVPN client plug in and install OpenVPN Client - screen shot below
+_**Click on the link to download the OpenVPN client plug in and install OpenVPN Client - screen shot below**_
 ![](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/vpn/2.png)
 
 -------------------------------------------------------------------------------------------------------------------------
-### Once its installed, you can now login to VPN using the following details.
+_**Once its installed, you can now login to VPN using the following details.**_
 
 `VPN Host : vpn.hmislynk.com`
 `Username : Provided by HSLynk team`
@@ -15,5 +15,5 @@ _**(You will be asked if you would like to continue as the certificate is not se
 
 ![](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/vpn/5.png)
 -------------------------------------------------------------------------------------------------------------------------
-### If you are successfully connected, you should be able to access internal HSLynk tools/applications for which access is granted.
+_**If you are successfully connected, you should be able to access internal HSLynk tools/applications for which access is granted.**_
 
