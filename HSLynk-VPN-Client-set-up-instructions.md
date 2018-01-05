@@ -1,5 +1,5 @@
 ### From your browser, go to https://vpn.hmislynk.com
-_**(You will be asked if you would like to continue as the certificate is not secured - screen shot below. Accept and continue. This is due to the default self-signed certificate that comes with OpenVPN installation)**_
+_**(You will be asked if you would like to continue as the certificate is not secured - screen shot below from a Windows machine. This message might appear differently on MAC. Accept and continue. This is due to the default self-signed certificate that comes with OpenVPN installation.)**_
 ![](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/vpn/2.png)
 
 -------------------------------------------------------------------------------------------------------------------------
