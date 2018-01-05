@@ -17,12 +17,12 @@ _**(You will be asked if you would like to continue as the certificate is not se
 ![](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/vpn/5.png)
 Once you are successfully connected, you should be able to access internal HSLynk tools/applications for which access is granted.
 
-Instructions to connect to Impala
+### Instructions to connect to Impala
 Using the client (DB visulizer or falcon client) please try connecting to the following address
 
-host: impala-internal.hmislynk.com
-port : 21050
-you have DB name, username and password for impala
+`host: impala-internal.hmislynk.com`
+`port : 21050`
+`you have DB name, username and password for impala`
 
 *3* Please also try connecting to our DB using the following information
 host : db-internal.hmislynk.com
