@@ -1,6 +1,5 @@
 ### From your browser, go to https://vpn.hmislynk.com
 _**(You will be asked if you would like to continue as the certificate is not secured - screen shot below. Accept and continue. This is due to the default self-signed certificate that comes with OpenVPN installation)**_
-![](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/vpn/1.png)
 ![](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/vpn/2.png)
 
 -------------------------------------------------------------------------------------------------------------------------
@@ -16,8 +15,9 @@ _**Once its installed, you can now login to VPN using the following details.**_
 `Password : Provided by HSLynk team`
 
 ![](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/vpn/5.png)
-Once you are successfully connected, you should be able to access internal HSLynk tools/applications for which access is granted.
 
+Once you are successfully connected, you should be able to access internal HSLynk tools/applications for which access is granted.
+-------------------------------------------------------------------------------------------------------------------------
 ### Instructions to connect to Impala
 Using the client (DB visulizer or falcon client) please try connecting to the following address
 
