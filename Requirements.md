@@ -54,20 +54,7 @@ The Data Warehouse stores and shares out client and project data using the APIs.
   * [CoC APR ESG CAPER Report Programming Specs (updated August, 2017)](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/2017-HMIS-Data-Standards/CoC_APR_and%20_ESG_CAPER_HMIS-Programming-Specifications.pdf)
     * to be submitted via the new Sage HMIS Reporting Repository in CSV beginning April 1, 2017)
     * sage demo site: https://demo.sagehmis.info/ 
-  * [APR/ESG CAPER Report Data Element Spreadsheet (updated for 2014 Data Standards, released in June 2015)](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/Master%2BSpreadsheet%2B2015%2BAPR%2BCAPER%2B20150609.xlsx)
-    * "The CoC - APR referenced in this document is expected to be available for use by HMIS users on October 1, 2015.  As in previous APR updates, the e-snaps system (HUD’s portal for APR data entry/submission) will be coordinated to coincide with the HMIS APR release.  When that occurs, all old APR versions should be retired from the HMIS and replaced with this new APR.  No other versions will be accepted via e-snaps."
-    * [APR generation tool, November 2015](https://www.hudexchange.info/resource/1853/apr-generation-tool/)
-      * "The APR Generation Tool can be used by grantees whose Homeless Management Information System (HMIS) has not yet been programmed to generate an Annual Performance Report (APR). This tool is a resource for vendors and communities to help them develop the Continuum of Care (CoC) APRs.  The Report Generation Tool can be used to understand the programming specifications in depth and as an option for programming the HMIS to generate an APR."
-    * [handy table shells summarizing these reports, version 1.2 from Sept. 10, 2015](https://github.com/servinglynk/open-hmis-data-warehouse/blob/master/doc/WikiContent/CoC%2BAPR%2Band%2BESG%2BCAPER%2Btables.pdf)
-  * [ESG CAPER CSV Export Specs v1.1, July 31, 2015 - to be used for reporting starting October 1, 2015](https://github.com/servinglynk/open-hmis-data-warehouse/blob/master/doc/WikiContent/ESG%2BCAPER%2BCSV%2BRequirements.pdf)
-    * "Beginning October 1, 2015 eCart is required to be used to report on the Emergency Solutions Grant as the jurisdiction’s annual report is due.  Recipients must collect from each subrecipient an ESG CAPER report in the prescribed CSV format generated from their HMIS data on each project funded by ESG."
-  * [CoC APR and ESG CAPER Master Spreadsheet of Data Elements, June 9, 2015](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/Master%2BSpreadsheet%2B2015%2BAPR%2BCAPER%2B20150609.xlsx)
-  * Here is the [ECart tool](https://github.com/servinglynk/open-hmis-data-warehouse/blob/master/doc/WikiContent/ECART%2BImport%2BTool.xlsm) you feed the ESG CAPER CSV export into 
-  * [CoC APR and ESG CAPER Tables Shells, Sept. 10, 2015, version 1.2](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/CoC%2BAPR%2Band%2BESG%2BCAPER%2Btables%2B2015%2Bv1.2%2Bposted%2B0910.pdf)
-  * [APR Entering Data into HUD Site - may be a little dated](https://www.hudexchange.info/resources/documents/e-snaps-CoC-APR-Guidebook-for-CoC-Grant-Funded-Programs.pdf)
-  * [APR Test Data](https://github.com/servinglynk/hmis-lynk-open-source-docs/tree/master/doc/apr_test_data)
-  * [APR example - Indianapolis (this may be a little out-of-date, since there have been programming changes))] (http://indycoc.org/wp-content/uploads/2014/04/chip-hmis-apr-for-year-end-8-1-12-7-31-13.pdf)
-  * [Video Tutorial - older](https://www.hudexchange.info/resource/coc-apr/index_scale.html)
+  * [APR Test Data (for older version I believe)](https://github.com/servinglynk/hmis-lynk-open-source-docs/tree/master/doc/apr_test_data)
   * [Definition of Chronic Homelessness](https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki/Chronic-Homelessness-Calculation)
   
 ##### AHAR Report 
