@@ -58,11 +58,9 @@ The Data Warehouse stores and shares out client and project data using the APIs.
   * [Definition of Chronic Homelessness](https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki/Chronic-Homelessness-Calculation)
   
 ##### AHAR Report 
-  * [AHAR Report Requirements - Pseudocode expected soon from HUD](https://www.hudexchange.info/resources/documents/Introductory-Guide-to-the-2015-AHAR.pdf)
-  * [AHAR XML Schema for 2015 XML submission to HUD, updated Fall 2015](http://www.hudhdx.info/Resources/Vendors/ahar/2_0_4/HUD_HMIS_AHAR_2_0_4.xsd) 
-  * [Data Mapping Document for 2014->2015 AHAR](https://www.hudexchange.info/resources/documents/Data-Mapping-Instructions-for-2015-AHAR.pdf)
-  * [AHAR XML Sample Instance, for 2.0.3, needs to be updated for 2.0.4](http://www.hudhdx.info/Resources/Vendors/ahar/2_0_3/eAHAR_Instance.xml)
-  * [a nice example 2012 AHAR Report with table shells and non-required graphics] (http://ocpartnership.net/images/website/1064/files/2012_ahar_report_645.pdf)
+  * [AHAR Report Requirements - recently rewritten, 2017 Pseudocode expected soon from HUD]()
+  * [AHAR CSV Schema for 2017 XML submission to HUD, updated Spring 2017]() 
+  * [AHAR CSV Sample Instance, for vX.X, coming soon](] ()
 
 ##### [SSVF Export VA Data Guide](https://www.va.gov/HOMELESS/ssvf/docs/VA_Data_Guide_FY2015_September_2014.pdf)
 
