@@ -57,14 +57,14 @@ The Data Warehouse stores and shares out client and project data using the APIs.
   * [APR Test Data (for older version I believe)](https://github.com/servinglynk/hmis-lynk-open-source-docs/tree/master/doc/apr_test_data)
   * [Definition of Chronic Homelessness](https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki/Chronic-Homelessness-Calculation)
   
-##### AHAR Report 
-  * [AHAR Report Requirements - recently rewritten, 2017 Pseudocode expected soon from HUD]()
-  * [AHAR CSV Schema for 2017 XML submission to HUD, updated Spring 2017]() 
-  * [AHAR CSV Sample Instance, for vX.X, coming soon](] ()
+##### AHAR LSA Report 
+  * [AHAR LSA Report Requirements - recently rewritten, 2017 Pseudocode expected soon from HUD]()
+  * [AHAR LSA CSV Schema for 2017 XML submission to HUD, updated Spring 2017]() 
+  * [AHAR LSA CSV Sample Instance, for vX.X, coming soon](] ()
 
 ##### [SSVF Export VA Data Guide](https://www.va.gov/HOMELESS/ssvf/docs/VA_Data_Guide_FY2015_September_2014.pdf)
 
-##### HIC and PIT Reports
+##### AHAR HIC and AHAR PIT Reports
   * [PIT and APR alignment/overlap doc, released in January 2016](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/PIT-Data-Collection.pdf)
   * [HIC and PIT Guidance, March 2015](https://www.hudexchange.info/resource/4453/2015-hic-and-pit-data-submission-guidance/)
   * [Housing Inventory Chart(HIC) and Point In Time (PIT) Survey Requirements](https://www.google.com/url?q=https%3A%2F%2Fwww.hudexchange.info%2Fresources%2Fdocuments%2FNotice-CPD-14-014-2015-HIC-PIT-Data-Collection-Notice.pdf&sa=D&sntz=1&usg=AFQjCNFuReOPS1_kQFTx-MRZiRMjGa5A8w)  Received 3/9/2015 from HUD: "PIT and HIC counts have guidance, but HUD does not anticipate releasing programming specifications on those as there is no requirement to generate them from the HMIS."
