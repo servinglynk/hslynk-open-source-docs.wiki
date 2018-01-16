@@ -51,9 +51,7 @@ The Data Warehouse stores and shares out client and project data using the APIs.
 #### Critical HUD Reports
 
 ##### APR Report
-  * [APR Guidebook - for certain CoC grant funded programs - March 2015, version 8, mainly instructions on how to manually enter into HUD e-SNAPS website](https://www.hudexchange.info/resources/documents/e-snaps-CoC-APR-Guidebook-for-CoC-Grant-Funded-Programs.pdf)
-  * [APR Guidebook - for CoC Funded HMIS Dedicated Projects, March 2015, version 7, mainly instructions on how to manually enter into HUD e-SNAPS website](https://www.hudexchange.info/resource/1194/e-snaps-apr-guidebook-for-hmis/)
-  * [CoC APR Report Programming Specs (updated June, 2017)](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/2017-HMIS-Data-Standards/CoC_APR_and%20_ESG_CAPER_HMIS-Programming-Specifications_June_2017.pdf)
+  * [CoC APR ESG CAPER Report Programming Specs (updated August, 2017)](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/2017-HMIS-Data-Standards/CoC_APR_and%20_ESG_CAPER_HMIS-Programming-Specifications.pdf)
     * to be submitted via the new Sage HMIS Reporting Repository in CSV beginning April 1, 2017)
     * sage demo site: https://demo.sagehmis.info/ 
   * [APR/ESG CAPER Report Data Element Spreadsheet (updated for 2014 Data Standards, released in June 2015)](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/Master%2BSpreadsheet%2B2015%2BAPR%2BCAPER%2B20150609.xlsx)
