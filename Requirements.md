@@ -77,7 +77,7 @@ The Data Warehouse stores and shares out client and project data using the APIs.
 1. [System Performance Report](https://www.hudexchange.info/resource/4483/system-performance-measures-tools/)
    * [Report Specs](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/HUD_Report_Specs/System-Performance-Measures-HMIS-Programming-Specifications.pdf)
    * [Table Shells](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/HUD_Report_Specs/System-Performance-Measures-Table-Shells.pdf)
-   *[Explanatory Videos of the 7 Measures](https://www.hudexchange.info/trainings/system-performance-measures/)
+   * [Explanatory Videos of the 7 Measures](https://www.hudexchange.info/trainings/system-performance-measures/)
 1. [Length of Time Homeless Report - Suggested Report for Community Management](https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki/HUD's-Suggested-Length-Of-Time-Homeless-Report-(2017))
 1. [HHS PATH Report](https://www.hudexchange.info/resource/5212/final-hmis-programming-specifications-path-annual-report/HHS_PATH_Report//HMIS-Programming-Specifications-PATH-Annual-Report.pdf)
    * [Report Specs](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/)
