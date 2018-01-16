@@ -57,18 +57,19 @@ The Data Warehouse stores and shares out client and project data using the APIs.
   * [APR Test Data (for older version I believe)](https://github.com/servinglynk/hmis-lynk-open-source-docs/tree/master/doc/apr_test_data)
   * [Definition of Chronic Homelessness](https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki/Chronic-Homelessness-Calculation)
   
-##### AHAR LSA Report 
+##### AHAR LSA Report (2018 in draft version now; expected release March 2018, due September 2018)
   * [AHAR LSA Report Requirements - recently rewritten, 2017 Pseudocode expected soon from HUD]()
   * [AHAR LSA CSV Schema for 2017 XML submission to HUD, updated Spring 2017]() 
   * [AHAR LSA CSV Sample Instance, for vX.X, coming soon](] ()
 
-##### [SSVF Export VA Data Guide](https://www.va.gov/HOMELESS/ssvf/docs/VA_Data_Guide_FY2015_September_2014.pdf)
-
-##### AHAR HIC and AHAR PIT Reports
+##### AHAR HIC and AHAR PIT Reports (new 2018 release in draft version now; expected release March 2018, due September 2018)
   * [PIT and APR alignment/overlap doc, released in January 2016](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/PIT-Data-Collection.pdf)
   * [HIC and PIT Guidance, March 2015](https://www.hudexchange.info/resource/4453/2015-hic-and-pit-data-submission-guidance/)
   * [Housing Inventory Chart(HIC) and Point In Time (PIT) Survey Requirements](https://www.google.com/url?q=https%3A%2F%2Fwww.hudexchange.info%2Fresources%2Fdocuments%2FNotice-CPD-14-014-2015-HIC-PIT-Data-Collection-Notice.pdf&sa=D&sntz=1&usg=AFQjCNFuReOPS1_kQFTx-MRZiRMjGa5A8w)  Received 3/9/2015 from HUD: "PIT and HIC counts have guidance, but HUD does not anticipate releasing programming specifications on those as there is no requirement to generate them from the HMIS."
   
+##### [SSVF Export VA Data Guide](https://www.va.gov/HOMELESS/ssvf/docs/VA_Data_Guide_FY2015_September_2014.pdf)
+
+
 #### Other Reports
     
 1. [Runaway and Homeless Youth - Performance Progress Report (RHYMIS PPR)](http://www.acf.hhs.gov/programs/fysb/resource/rhy-ppr)  Received 3/3/2015: "From a conversation this morning with Javier, communities are still waiting on the requirements from HUD/FYSB. RHYMIS reporting won't be done until October 2015. Family and Youth Services Bureau will start testing this summer and have the requirements and hopefully report ready for October."  November 4, 2015 update.  This is a CSV export format that uses hashing.  Details are [here](https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki/RHY-Export-Format).
@@ -79,6 +80,7 @@ The Data Warehouse stores and shares out client and project data using the APIs.
 1. [Length of Time Homeless Report - Suggested Report for Community Management](https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki/HUD's-Suggested-Length-Of-Time-Homeless-Report-(2017))
 1. [HHS PATH Report](https://www.hudexchange.info/resource/5212/final-hmis-programming-specifications-path-annual-report/HHS_PATH_Report//HMIS-Programming-Specifications-PATH-Annual-Report.pdf)
    * [Report Specs](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/)
+1. [HUD HMIS Data Quality Report]
 
 ## Coordinated Entry System (CES) Service Requirements 
  * Assessment and Custom Survey Builder [Requirements](https://github.com/hserv/coordinated-entry/wiki/custom-survey-service#functional-requirements)
