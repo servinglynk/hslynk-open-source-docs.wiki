@@ -1,4 +1,5 @@
 We follow: http://nvie.com/posts/a-successful-git-branching-model/
+
 Additionally:
 * For tagging hotfix release versions, we use v[major.minor.patch]: example: "v2.6.34".
 * Hotfix release branches are named: hotfix-[major.minor.patch].  example: "hotfix-2.6.34".
