@@ -1,4 +1,5 @@
 We follow: http://nvie.com/posts/a-successful-git-branching-model/
+and for version numbering, we use: https://semver.org/
 
 Additionally:
 * For tagging hotfix release versions, we use v[major.minor.patch]: example: "v2.6.34".
