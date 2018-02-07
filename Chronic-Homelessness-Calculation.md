@@ -26,7 +26,7 @@ Chronically homeless. (1) An individual who:
 from [Oct 2015 Glossary](https://www.hudexchange.info/resources/documents/HMIS-Standard-Reporting-Terminology-Glossary.pdf)
 
 
-# **2016 HMIS Data Standards**
+# **2016 and later HMIS Data Standards**
 published December 4, 2015, in the Federal Register (80 FR 75791) 
 
 ## Prose:
