@@ -1,5 +1,6 @@
 Maven part: 
 [in the maven part, if you set <doCheck> to true, it won't build if there are uncommitted files]
+
 `
 <build>
         <finalName>HSLynk</finalName>
@@ -55,6 +56,7 @@ Maven part:
 `
 
 and this is version.properties which lives in src/main/resources:
+
 `
 version=${project.version}
 name=${project.name}
@@ -65,6 +67,7 @@ branch=${scmBranch}
 
 And some logging:
 
+`
 public static void logVersion() {
         Properties properties = new Properties();
         InputStream in = null;
@@ -97,3 +100,4 @@ public static void logVersion() {
                 }
             }
         }
+`
