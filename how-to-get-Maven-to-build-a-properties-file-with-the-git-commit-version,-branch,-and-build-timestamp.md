@@ -57,17 +57,17 @@ Maven part:
 
 and this is version.properties which lives in src/main/resources:
 
-`
+```
 version=${project.version}
 name=${project.name}
 revision=${buildNumber}
 timestamp=${timestamp}
 branch=${scmBranch}
-`
+```
 
 And some logging:
 
-`
+```
 public static void logVersion() {
         Properties properties = new Properties();
         InputStream in = null;
@@ -100,4 +100,4 @@ public static void logVersion() {
                 }
             }
         }
-`
+```
