@@ -2,7 +2,7 @@ Maven part:
 [in the maven part, if you set <doCheck> to true, it won't build if there are uncommitted files]
 
 ``
-<build>
+<build></br>
     <finalName>HSLynk</finalName>
     <resources>
         <resource>
