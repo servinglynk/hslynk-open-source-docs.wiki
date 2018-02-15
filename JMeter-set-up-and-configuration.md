@@ -44,13 +44,18 @@ You need to get familiar with the following JMeter concepts to be able to test H
 http://jmeter.apache.org/usermanual/test_plan.html
 
 * Configuring user defined variables
+![](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/jmeter/User_defined_varibles.PNG)
 * Creating a Thread group
+![](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/jmeter/Thread_group.PNG)
 * Configuring HTTP sampler (to invoke a REST API)
+![](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/jmeter/Sample_Http_Request.PNG)
 * Configuring HTTP header manager
+![](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/jmeter/HTTP_Header_manager.PNG)
 * Configuring JSON Path extractor (to extract a value from a API response and use the value as an input for the subsequent API call). For example, the session token that is returned by Login API need to be sent as a Authorization Header for the next request. So, you will extract the session token using JSON Path extractor to be able to use that in other API calls.
 ![](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/jmeter/Json_path_Extractor.PNG)
 * Configuring Listeners (Summary report, view results in table, view summary report etc..)
-* Configuring Assertions (Response  assertion, Duration assertion etc..)
+https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/jmeter/View_results_tree.PNG
+* You can also add assertions as needed to verify the test results with expected results.
 
 
 HSLynk API enforces Trusted App Id and Authorization token to be sent as part of HTTP request headers. In order to obtain authorization token, the /sessions API need to invoked first with a valid username / password and the token returned by the API should be passed on as a header, for subsequent API calls. 
