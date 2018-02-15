@@ -34,12 +34,13 @@ https://archive.apache.org/dist/jmeter/binaries/
 + **STEP 4.2:** Extract zip file
 + **STEP 4.3:** Copy the jar files from the extracted location 2- _\JMeterPlugins-ExtrasLibs-1.3.1\lib\ext_ to the following location _\<JMeter 3.0 extracted location>\lib\ext_ 
 
-![](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/jmeter/plugins_download.PNG)
+![](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/jmeter/Plugins.PNG)
 
 ***
 Once these steps are complete, you can start using JMeter.
 
 **STEP 5:** Start JMeter
+![](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/jmeter/start_JMeter.PNG)
 ***
 Start JMeter by executing the jar file located in _\<JMeter 3.0 extracted location>\bin\ApacheJMeter.jar_ (double click on the jar file)
 https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/jmeter/start_JMeter.PNG
