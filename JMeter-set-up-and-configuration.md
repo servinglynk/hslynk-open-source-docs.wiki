@@ -48,7 +48,7 @@ http://jmeter.apache.org/usermanual/test_plan.html
 * Configuring HTTP sampler (to invoke a REST API)
 * Configuring HTTP header manager
 * Configuring JSON Path extractor (to extract a value from a API response and use the value as an input for the subsequent API call). For example, the session token that is returned by Login API need to be sent as a Authorization Header for the next request. So, you will extract the session token using JSON Path extractor to be able to use that in other API calls.
-https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/jmeter/Json_path_Extractor.PNG
+![](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/jmeter/Json_path_Extractor.PNG)
 * Configuring Listeners (Summary report, view results in table, view summary report etc..)
 * Configuring Assertions (Response  assertion, Duration assertion etc..)
 
