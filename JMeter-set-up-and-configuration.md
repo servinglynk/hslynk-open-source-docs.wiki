@@ -10,7 +10,7 @@ This is the version the APIs have been tested with and steps below will focus on
 
 You can download JMeter 3.0 from the following link 
 https://archive.apache.org/dist/jmeter/binaries/
-
+![](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/jmeter/JMeter_download.PNG)
 **STEP 2: Extract zip file**
 
 ***
@@ -20,7 +20,8 @@ https://archive.apache.org/dist/jmeter/binaries/
 
 **STEP 3 :** Add Plug in 1 : JMeterPlugins-Extras-1.3.1.zip
 ***
-+ **STEP 3.1:** Download the plug-in above from the following link
++ **STEP 3.1:** Download the plug-in above from the following link http://jmeterplugins.com/downloads/index.html
+![](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/jmeter/plugins_download.PNG)
 + **STEP 3.2:** Extract zip file
 + **STEP 3.3:** Copy the jar files from the extracted location 1 - _JMeterPlugins-Extras-1.3.1\lib\ext_ to the following location _\<JMeter 3.0 extracted location>\lib\ext _
 
@@ -29,8 +30,11 @@ https://archive.apache.org/dist/jmeter/binaries/
 **STEP 4 :** Plug in 2 : JMeterPlugins-ExtrasLibs-1.3.1.zip
 ***
 + **STEP 4.1:** Download the plug-in above from the following http://jmeterplugins.com/downloads/index.html
+![](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/jmeter/plugins_download.PNG)
 + **STEP 4.2:** Extract zip file
 + **STEP 4.3:** Copy the jar files from the extracted location 2- _\JMeterPlugins-ExtrasLibs-1.3.1\lib\ext_ to the following location _\<JMeter 3.0 extracted location>\lib\ext_ 
+
+![](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/jmeter/plugins_download.PNG)
 
 ***
 Once these steps are complete, you can start using JMeter.
@@ -38,7 +42,7 @@ Once these steps are complete, you can start using JMeter.
 **STEP 5:** Start JMeter
 ***
 Start JMeter by executing the jar file located in _\<JMeter 3.0 extracted location>\bin\ApacheJMeter.jar_ (double click on the jar file)
-
+https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/jmeter/start_JMeter.PNG
 **_Note_:**
 You need to get familiar with the following JMeter concepts to be able to test HSLynk APIs.
 http://jmeter.apache.org/usermanual/test_plan.html
