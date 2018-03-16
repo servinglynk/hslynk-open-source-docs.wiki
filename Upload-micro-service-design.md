@@ -107,3 +107,6 @@ DATE_CREATED  | Audit fields
 DATE_UPDATED  | Audit fields
 CREATED_BY | Audit fields
 UPDATED_BY | Audit fields
+
+## Other use cases
+Once the documents are uploaded we can set up rules to notify the concerned teams. For instance, once a report is generated and uploaded, the targeted users can be sent an e-mail with the link to the report. 
