@@ -8,7 +8,7 @@
  * Coordinated Entry System APIs
     * **Housing unit inventory/shelter bed management** [**v1** (save to desktop and open in browser)](https://raw.githubusercontent.com/hmis-api/housing-inventory-api/v1.0.0/api-markup/api.1.0.html), [**v2**](https://hmis-api.github.io/housing-inventory-api/) | [**github**](https://github.com/hmis-api/housing-inventory-api)
     * **Housing matching** [**v1** (save to desktop and open in browser)](https://raw.githubusercontent.com/hmis-api/housing-matching-service-api/v1/index.html),[**v2** (save to desktop and open in browser)](https://raw.githubusercontent.com/hmis-api/housing-matching-service-api/v2/index.html),
- [**v3**](https://hmis-api.github.io/housing-matching-service-api/) |  [**github**](https://github.com/hmis-api/housing-matching-service-api)
+ [**v3**](https://hmis-api.github.io/housing-matching-service-api/) |  [**github**](https://github.com/hmis-api/housing-matching-service-api/tree/v3.0.0)
     * **Surveys/assessments** for coordinated entry, HMIS, etc.. [**v1** (save to desktop and open in browser)](https://raw.githubusercontent.com/hmis-api/survey-service-api/v1/index.html), [**v2** (save to desktop and open in browser)](https://raw.githubusercontent.com/hmis-api/survey-service-api/v2/index.html), [**v3**](https://hmis-api.github.io/survey-service-api), | [**github**](https://github.com/hmis-api/survey-service-api/tree/v3.1.1)
  * Global and Administrative APIs
     * [**Authorization service**](https://hmis-api.github.io/authorization-service-api/), [more info](https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki/User-Authorization-and-Access-control-in-HMIS) |  [**github**](https://github.com/hmis-api/authorization-service-api) 
