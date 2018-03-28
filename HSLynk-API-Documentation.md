@@ -1,5 +1,5 @@
  * HMIS APIs
-    * [**HUD HMIS XML and CSV bulk file upload, API v1 docs**](https://hmis-api.github.io/hmis-bulk-api/) | [**github v1**](https://github.com/hmis-api/hmis-bulk-api/tree/v1.0.0)
+    * [**HUD HMIS XML and CSV bulk file upload, API v1 docs**](https://hmis-api.github.io/hmis-bulk-api/) | [**github**](https://github.com/hmis-api/hmis-bulk-api/tree/v1.0.0)
     * [**HUD HMIS Data Standard 2014v2 (aka v2014 released in August 2014), API v1.1 docs**](https://hmis-api.github.io/2014-hmis-api/) | [**github**](https://github.com/hmis-api/2014-hmis-api/tree/v1.1.0)
     * [**HUD HMIS Data Standard 2014v3 (aka v2015 released in 2015), API v1.1 docs**](https://hmis-api.github.io/2015-hmis-api/) |   [**github**](https://github.com/hmis-api/2015-hmis-api/tree/v1.1.0)
     * [**HUD HMIS Data Standard 2014v5 (aka v2016, v4 was skipped, v5 released in 2016), API v1.1 docs**](https://hmis-api.github.io/2016-hmis-api/)  |  [**github**](https://github.com/hmis-api/2016-hmis-api/tree/v1.1.0)
@@ -12,7 +12,7 @@
     * **Surveys/assessments** for coordinated entry, HMIS, etc.. [**v1** (save to desktop and open in browser)](https://raw.githubusercontent.com/hmis-api/survey-service-api/v1/index.html), [**v2** (save to desktop and open in browser)](https://raw.githubusercontent.com/hmis-api/survey-service-api/v2/index.html), [**v3**](https://hmis-api.github.io/survey-service-api/)  | [**github**](https://github.com/hmis-api/survey-service-api)
  * Administrative APIs
     * [**Authorization service**](https://hmis-api.github.io/authorization-service-api/), [more info](https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki/User-Authorization-and-Access-control-in-HMIS) |  [**github**](https://github.com/hmis-api/authorization-service-api) 
-    * [**User, role, permissions management**](https://hmis-api.github.io/user-service-api/)  |  [**github**](https://github.com/hmis-api/user-service-api)
+    * [**User, role, permissions management,  API v1 docs**](https://hmis-api.github.io/user-service-api/)  |  [**github**](https://github.com/hmis-api/user-service-api)
     * [**Client consent/release of information**](https://hmis-api.github.io/client-consent-api/)  |  [**github**](https://github.com/hmis-api/client-consent-api)
     * [**Global client** for global client searches](https://hmis-api.github.io/global-api/)  |  [**github**](https://github.com/hmis-api/global-api)
     * [**Developer service** for developer companies to register and create trusted apps](https://hmis-api.github.io/developer-service-api/)  |  [**github**](https://github.com/hmis-api/global-household-api/tree/v3.0.0)
