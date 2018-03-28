@@ -15,7 +15,7 @@
     * [**User, role, permissions management**](https://hmis-api.github.io/user-service-api/)  |  [**github**](https://github.com/hmis-api/user-service-api)
     * [**Client consent/release of information**](https://hmis-api.github.io/client-consent-api/)  |  [**github**](https://github.com/hmis-api/client-consent-api)
     * [**Global client** for global client searches](https://hmis-api.github.io/global-api/)  |  [**github**](https://github.com/hmis-api/global-api)
-    * [**Developer service** for developer companies to register and create trusted apps](https://hmis-api.github.io/developer-service-api/)  |  [**github**](https://github.com/hmis-api/developer-service-api)
+    * [**Developer service** for developer companies to register and create trusted apps](https://hmis-api.github.io/developer-service-api/)  |  [**github**](https://github.com/hmis-api/global-household-api/tree/v3.0.0)
 
 Coming soon:
 * HMIS Report APIs
