@@ -5,8 +5,10 @@ For the purposes of longitudinal reporting and normalizing data for upload or re
 
 #Implementation
 An API flag (perhaps a url query parameter) for "map-to-year" with a version specific year value.  So: GET .../v2015/clients/{client_id}"?map-to-rear=2014" requested from the v2015 APIs would "downconvert" that particular element to v2014 in the response.
+* migrations would not be persisted in any way: they are simply represented within API responses or serialized output formats (HMIS CSV or XML)
 
 # Additional thoughts:
 * Daisy-chaining conversions.  Since versions are typically convertible up or down one major year version, the process would convert (under the hood) in two steps to go from v2014 -> v2016
 * There would be a standard error code in an unconvertible situation, say, where the data element no longer exists in the target version.
+* we already have a reporting solution for longitudinal studies: the Big Data Warehouse has all the schema versions in a single table, with a column for the HMIS version (2010, 2014, etc.).  It is possible we could also store migrated values, but that would be for a specific customer view, once requested.  If such a view were to become popular, we could continue working on it for all customers.
 
