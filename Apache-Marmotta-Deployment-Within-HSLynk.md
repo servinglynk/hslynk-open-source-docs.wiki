@@ -9,9 +9,9 @@ Some of the advantages that LDP bring are:
 
 # LDP Support
 
-LDP uses containers (LDPC) to represent a collection of links to other resources. For example. the following figure illustrates the use of containers and resources (LDPR). First, we have a projects collection, which have the park and survey entities. Next, a survey might have questions, so a resource is also a container.
+LDP uses containers (LDPC) to represent a collection of links to other resources. For example. the following figure illustrates the use of containers and resources (LDPR). First, we have a projects collection, which have the park and encampment entities. Next, an encampment might have temporary shelters, so a resource is also a container. 
 
-![ldp](http://i64.tinypic.com/2z4eiq9.jpg)
+![ldp](http://i63.tinypic.com/1zpl6ds.png)
 
 # Architecture
 
