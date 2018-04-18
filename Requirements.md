@@ -89,8 +89,8 @@ The Data Warehouse stores and shares out client and project data using the APIs.
  * Housing Inventory Service [Requirements](https://github.com/hserv/coordinated-entry/wiki/housing-inventory-service#functional-requirements-of-housing-inventory-storage-component)
 
 # [General Human Services Requirements](General-Human-Services-Requirements)
- 
-# [HMIS GUI Requirements - To add ServingLynk Supported HMIS functionality to HOME App](HMIS GUI Requirements)
+ * [Entity Support to track anything as Linked Open Data (RDF/JSON-LD)](https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki/Entity-Support-in-HSLynk)
+ * [HMIS GUI Requirements - To add ServingLynk Supported HMIS functionality to HOME App](HMIS GUI Requirements)
 
 # [HIPAA Compliance](http://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-66r1.pdf)
  * for customers that require it
