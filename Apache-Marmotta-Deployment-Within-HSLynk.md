@@ -11,7 +11,7 @@ Some of the advantages that LDP bring are:
 
 LDP uses containers (LDPC) to represent a collection of links to other resources. For example. the following figure illustrates the use of containers and resources (LDPR). First, we have a projects collection, which have the park and encampment entities. Next, an encampment might have temporary shelters, so a resource is also a container. 
 
-![ldp](http://i63.tinypic.com/1zpl6ds.png)
+![ldp](http://i65.tinypic.com/15rjl92.png)
 
 # Architecture
 
@@ -41,7 +41,7 @@ The actual pipeline can be split into two steps, 1) a user request access to the
 # An example of LDP support
 The following example shows the interaction for a user that has generated an OAuth2 token and is trying to get information about a park.
 
-![example](http://i64.tinypic.com/bim8fp.png)
+![example](http://i63.tinypic.com/2ylocut.png)
 
 # Full steps:
 1. LDP Authentication request from an external 3rd-party web client to HSLynk Gateway/OAuth 2 Server
