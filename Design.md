@@ -21,3 +21,4 @@
 * [Release of Information - Upload Strategy](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/HMIS-release-of-information:-upload-strategy)
 * [Data Model Documentation](http://52.10.66.47:8080/dbdocs/)
 * [Record History Tracking and Updates from Legacy Systems (via bulk upload XML/CSV and APIs](https://docs.google.com/presentation/d/16mozcRhOhfPFGtRca_V_z3EflTPs8686ZF0TI6q3scI/edit?usp=sharing)
+* [Entity Support to track anything as Linked Open Data (RDF/JSON-LD)](https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki/Apache-Marmotta-Deployment-Within-HSLynk)
