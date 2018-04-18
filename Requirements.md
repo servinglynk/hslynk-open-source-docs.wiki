@@ -90,6 +90,9 @@ The Data Warehouse stores and shares out client and project data using the APIs.
 
 # [General Human Services Requirements](General-Human-Services-Requirements)
  * [Entity Support to track anything as Linked Open Data (RDF/JSON-LD)](https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki/Entity-Support-in-HSLynk)
+  * case management (notes, plans, etc.)
+  * human services needs and service transactions to taxonomy
+  * HMIS point-in-time-count
  * [HMIS GUI Requirements - To add ServingLynk Supported HMIS functionality to HOME App](HMIS GUI Requirements)
 
 # [HIPAA Compliance](http://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-66r1.pdf)
