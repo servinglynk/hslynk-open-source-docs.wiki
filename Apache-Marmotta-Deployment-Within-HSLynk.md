@@ -27,21 +27,21 @@ In general, the Marmotta Access Layer could be described as  follows:
 The actual pipeline can be split into two steps, 1) a user request access to the LDP functionality and 2) a user makes LDP requests.
 
 ## Getting access to LDP functionality
-1. An external third-party client (requester) asks for access to the LDP functionality to the HSLync Access Layer
-2. HSLynk Access Layer authenticates the user and returns an OAuth2 token to the requester, which is used to make LDP calls.
+1. An external third-party client (requester) asks for access to the LDP functionality to the _HSLync Access Layer_
+2. _HSLynk Access Layer_ authenticates the user and returns an OAuth2 token to the requester, which is used to make LDP calls.
 
 ## LDP request
 1. A user makes an LDP request
-2. The authentication component validates the OAuth2 token through the HSLynk Access Layer. If the token is invalid, an HTTP 401 (unauthorized) status is generated.
-3. The Marmotta Access Layer asks the HSLynk Access Layer for an access policy for the presented OAuth2 token. This policy has information of the type of requests a user can make, groups, roles, properties, etc.
-4. The authorization action component checks if the user is able to make the request (e.g. GET, POST, PUT, DELETE, etc.) based on the policy obtained. If the user does not has sufficient rights, an HTTP 403 (forbidden) status is returned.
-5. The authorization request component makes the LDP request to the LDP server and returns only the triples that the user has access to. These triples are filtered based on the policy obtained.
+2. The _authentication component_ validates the OAuth2 token through the _HSLynk Access Layer_.
+3. _HSLynk Access Layer_ returns to _Marmotta Access Layer_ an access policy for the presented OAuth2 token. This policy has information of the type of requests a user can make, groups, roles, properties, etc. If the token is invalid, an HTTP 401 (unauthorized) status is generated.
+4. The _authorization action_ component checks if the user is able to make the request (e.g. GET, POST, PUT, DELETE, etc.) based on the policy obtained. If the user does not has sufficient rights, an HTTP 403 (forbidden) status is returned.
+5. The _authorization request_ component makes the LDP request to the LDP server and returns only the triples that the user has access to. These triples are filtered based on the policy obtained.
 6. The requester obtains the results of a call.
 
 # An example of LDP support
 The following example shows the interaction for a user that has generated an OAuth2 token and is trying to get information about a park.
 
-![example](http://i63.tinypic.com/2ylocut.png)
+![example](http://i68.tinypic.com/2lk5z6x.jpg)
 
 # Full steps:
 1. LDP Authentication request from an external 3rd-party web client to HSLynk Gateway/OAuth 2 Server
