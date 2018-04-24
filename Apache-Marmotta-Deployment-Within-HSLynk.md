@@ -17,12 +17,11 @@ LDP uses containers (LDPC) to represent a collection of links to other resources
 
 The support of LD in HSLynk will need the implementation of a module to manage access and authentication to the HSLynk platform and the resources of the LDP server. For instance, Apache Marmotta is the LD server used. The interaction of HSLynk and the new LD components are illustrated in the following figure.
 
-![architecture](http://i64.tinypic.com/28unwar.jpg)
+![architecture](http://i68.tinypic.com/2rw8egi.png)
 
 In general, the Marmotta Access Layer could be described as  follows:
 - Authentication component checks if a user requesting a resource has a valid OAuth2 token.
 - Authorization action checks if a user has the necessary rights to access a resource.
-- An authorization request is in charge to make a request to the LDP server and filter resources in order to generate a response with only resources a user has access to.
 
 The actual pipeline can be split into two steps, 1) a user request access to the LDP functionality and 2) a user makes LDP requests.
 
@@ -35,13 +34,13 @@ The actual pipeline can be split into two steps, 1) a user request access to the
 2. The _authentication component_ validates the OAuth2 token through the _HSLynk Access Layer_.
 3. _HSLynk Access Layer_ returns to _Marmotta Access Layer_ an access policy for the presented OAuth2 token. This policy has information of the type of requests a user can make, groups, roles, properties, etc. If the token is invalid, an HTTP 401 (unauthorized) status is generated.
 4. The _authorization action_ component checks if the user is able to make the request (e.g. GET, POST, PUT, DELETE, etc.) based on the policy obtained. If the user does not has sufficient rights, an HTTP 403 (forbidden) status is returned.
-5. The _authorization request_ component makes the LDP request to the LDP server and returns only the triples that the user has access to. These triples are filtered based on the policy obtained.
+5. The _LDP action_ component makes the LDP request to the LDP server.
 6. The requester obtains the results of a call.
 
 # An example of LDP support
 The following example shows the interaction for a user that has generated an OAuth2 token and is trying to get information about a park.
 
-![example](http://i68.tinypic.com/2lk5z6x.jpg)
+![example](http://i67.tinypic.com/2dlsr2g.png)
 
 # Full steps:
 1. LDP Authentication request from an external 3rd-party web client to HSLynk Gateway/OAuth 2 Server
@@ -53,6 +52,20 @@ The following example shows the interaction for a user that has generated an OAu
 7. MAL make request through the LDP server.
 8. MAL filters the response based on policy information access.
 9. MAL returns the LDP REST response to the external 3rd-party web client.
+
+
+# Future Improvements
+A main feature that _Mamotta Access Layer_ could bring to HSLynk is not only return resources based on HTTP requests access, but also in filter information to a triple-level. In other words, return resources that a user can query and filter results based on access restrictions.
+
+In order to acomplish this. The actual _LDP action component_ will need to change, adding the following behaviour (see the changes below).
+
+- An authorization request is in charge to make a request to the LDP server and filter resources in order to generate a response with only resources a user has access to, and This _authorization request_ component makes the LDP request to the LDP server and returns only the triples that the user has access to. These triples are filtered based on the policy obtained.
+
+![architecture](http://i64.tinypic.com/28unwar.jpg)
+
+## An example of the complete pipeline when filtering triples
+
+![future_example](http://i68.tinypic.com/2lk5z6x.jpg)
 
 # Considerations
 * Access Control: Making sure a user can only see data from the project they are a member of (or also from projects sharing with their project).  HSLynk already has a service allowing/disallowing this.
