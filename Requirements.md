@@ -57,10 +57,10 @@ The Data Warehouse stores and shares out client and project data using the APIs.
   * [APR Test Data (for older version I believe)](https://github.com/servinglynk/hmis-lynk-open-source-docs/tree/master/doc/apr_test_data)
   * [Definition of Chronic Homelessness](https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki/Chronic-Homelessness-Calculation)
   
-##### AHAR LSA Report (2018 in draft version now; expected release March 2018, due September 2018)
-  * [AHAR LSA Report Requirements - recently rewritten, 2017 Pseudocode expected soon from HUD]()
-  * [AHAR LSA CSV Schema for 2017 XML submission to HUD, updated Spring 2017]() 
-  * [AHAR LSA CSV Sample Instance, for vX.X, coming soon](] ()
+##### AHAR LSA Report (expected released April 2018, due September 2018)
+  * [AHAR LSA Report Requirements v1.0 April 2018](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/2017-HMIS-Data-Standards/AHAR_Report/LSA%20Specifications%20v1_0_20180417.pdf)
+  * [AHAR LSA CSV Dictionary for Sept. 2018 to HUD](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/2017-HMIS-Data-Standards/AHAR_Report/LSA%20Dictionary_final_20180417_1_.xlsx) 
+  * [AHAR LSA CSV Test Data, for LSA v1.0] (https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/2017-HMIS-Data-Standards/AHAR_Report/HMIS_test_kit_BETA_4_6_2018.zip)
 
 ##### AHAR HIC and AHAR PIT Reports (new 2018 release in draft version now; expected release March 2018, due September 2018)
   * [PIT and APR alignment/overlap doc, released in January 2016](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/PIT-Data-Collection.pdf)
