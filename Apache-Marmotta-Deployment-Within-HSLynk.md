@@ -21,16 +21,16 @@ The support of LD in HSLynk will need the implementation of a control module cal
 
 In general, the Marmotta Access Layer's function could be described as follows:
 - MAL receives a client LDPR request with an OAuth2 token.  The token was obtained by the client earlier directly from the HAL (using https://app.swaggerhub.com/apis/hslynk/hmis-authorization_service/1.0.0#/default/GET_authorize ).
-- MAL forwards the request onto HAL for an "accepAuthorization action checks if a user has the necessary rights to access a resource.
+- MAL forwards the request onto HAL for a simple "accept" or "reject" determination (using standard HTTP Auth codes).  HAL checks if a user has the necessary rights to access a resource.
+- If the HAL sends back an "accept" message, the MAL fulfills the request for the client, fetching the requested LDPR and transmitting it back to the client.
 
-The actual pipeline can be split into two steps, 1) a user request access to the LDP functionality and 2) a user makes LDP requests.
-
-## Getting access to LDP functionality
-1. An external third-party client (requester) asks for access to the LDP functionality to the _HSLync Access Layer_
-2. _HSLynk Access Layer_ authenticates the user and returns an OAuth2 token to the requester, which is used to make LDP calls.
+The actual pipeline can be split into two steps, 1) user requests access to HSLynk and 2) a user makes LDP requests to MAL
+## Getting access to HSLynk
+1. An external third-party client (requester) asks for access to the LDP functionality to the _HSLynk Access Layer_
+2. _HSLynk Access Layer_ authenticates the user and returns an OAuth2 token to the requester, which is used to later make LDP request calls.
 
 ## LDP request
-1. A user makes an LDP request
+1. A client requester makes an LDP request to MAL
 2. The _authentication component_ validates the OAuth2 token through the _HSLynk Access Layer_.
 3. _HSLynk Access Layer_ returns to _Marmotta Access Layer_ an access policy for the presented OAuth2 token. This policy has information of the type of requests a user can make, groups, roles, properties, etc. If the token is invalid, an HTTP 401 (unauthorized) status is generated.
 4. The _authorization action_ component checks if the user is able to make the request (e.g. GET, POST, PUT, DELETE, etc.) based on the policy obtained. If the user does not has sufficient rights, an HTTP 403 (forbidden) status is returned.
