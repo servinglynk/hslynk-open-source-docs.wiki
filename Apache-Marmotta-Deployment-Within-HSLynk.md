@@ -9,7 +9,7 @@ Some of the advantages that LDP bring are:
 
 # LDP Support
 
-LDP uses containers (LDPC) to represent a collection of links to other resources. For example. the following figure illustrates the use of containers and resources (LDPR). First, we have a projects collection, which have the park and encampment entities. Next, an encampment might have temporary shelters, so a resource is also a container. 
+LDP uses containers (LDPC) to represent a collection of links to other resources. For example. the following figure illustrates the use of containers and resources (LDPR). First, we have a projects collection, which has the park and encampment entities. Next, an encampment might have temporary shelters, so a resource is also a container. 
 
 ![ldp](http://i65.tinypic.com/15rjl92.png)
 
@@ -17,7 +17,7 @@ LDP uses containers (LDPC) to represent a collection of links to other resources
 
 The support of LD in HSLynk will need the implementation of a control module called the Marmotta Access Layer (MAL) to receive client requests, verify authorization from the HSLynk Access Layer (HAL), and return (if authorized by the HAL) the requested resources of the LDP server to the client. For instance, Apache Marmotta is the LD server used. The interaction of HSLynk and the new LD components are illustrated in the following figure.
 
-![architecture](http://i68.tinypic.com/2rw8egi.png)
+![architecture](http://i67.tinypic.com/2nqyycg.png)
 
 In general, the Marmotta Access Layer's function could be described as follows:
 - MAL receives a client LDPR request with an OAuth2 token.  The token was obtained by the client earlier directly from the HAL (using https://app.swaggerhub.com/apis/hslynk/hmis-authorization_service/1.0.0#/default/GET_authorize ).
@@ -32,27 +32,27 @@ The actual pipeline can be split into two steps, 1) user requests access to HSLy
 ## LDP request
 1. A client requester makes an LDP request to MAL.
 2. The MAL forward the request onto the HAL for an accept/reject message.  If the token is invalid, an HTTP 401 (unauthorized) status is generated.  The HAL then checks if the user is able to make the request (e.g. GET, POST, PUT, DELETE, etc.) based on access control information it possesses. If the user does not has sufficient rights, an HTTP 403 (forbidden) status is returned to MAL which forwarded it onto the client requester.
-5. If the HAL determines the user does has sufficient rightsto make the call a "accept" message is returned to MAL which has the _LDP action_ component makes the LDP request to the LDP server.
+5. If the HAL determines the user does has sufficient rights to make the call a "accept" message is returned to MAL which has the _LDP action_ component makes the LDP request to the LDP server.
 6. The requester obtains the results of a call.
 
 # An example of LDP support
 The following example shows the interaction for a user that has generated an OAuth2 token and is trying to get information about a park.
 
-![example](http://i67.tinypic.com/2dlsr2g.png)
+![example](http://i67.tinypic.com/2u8v4b7.png)
 
 # Full steps:
 1. LDP Authentication request from an external 3rd-party web client to HSLynk Gateway/OAuth 2 Server
 2. HSLynk OAuth 2 Server authenticates and sends back to the 3rd party web client an OAuth2 token they can use to make further requests (no HAL in this step; that comes later)
-3. 3rd party web client makes an LDP resource request to the Marmotta Access Layer (MAL) with the OAuth2 token they just obtained, attached to it.  LDP requests will have a projectId in the URI (eg GET /project/{projectId}/park/tree).  There will be a LDP-BC for each /project/{projectid}
+3. 3rd party web client makes an LDP resource request to the Marmotta Access Layer (MAL) with the OAuth2 token they just obtained, attached to it.  LDP requests will have a _projectId_ in the URI (eg GET /project/{projectId}/park/tree).  There will be a LDP-BC for each /project/{projectid}
 4. The full LDP request with OAuth token gets forwarded to HSLynk Access Layer (HAL) for an authorization "accept/reject" determination which is sent back to the MAL.
 7. If it receives an "accept" from the HAL, the MAL make a request through the LDP server.
 8. MAL returns the LDP REST response to the external 3rd-party web client.
 
 
 # Future Improvements
-A main feature that _Marmotta Access Layer_ could bring to HSLynk is not only return resources based on HTTP requests access, but also in filter information to a triple-level. In other words, return resources that a user can query and filter results based on access restrictions.
+A main feature that _Marmotta Access Layer_ could bring to HSLynk is that it will not only return resources based on HTTP requests access but will also be able to filter information on a triple-level approach. In other words, return resources that a user can query and filter results based on access restrictions.
 
-In order to acomplish this. The actual _LDP action component_ will need to change, adding the following behaviour (see the changes below).
+In order to accomplish this, the actual _LDP action component_ will need to change by adding the following behavior (see the changes below).
 
 - An authorization request is in charge to make a request to the LDP server and filter resources in order to generate a response with only resources a user has access to, and This _authorization request_ component makes the LDP request to the LDP server and returns only the triples that the user has access to. These triples are filtered based on the policy obtained.
 
