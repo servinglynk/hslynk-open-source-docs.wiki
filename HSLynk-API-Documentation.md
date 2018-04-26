@@ -7,8 +7,8 @@
     * **Global household membership grouping (optional for HMIS)** [**v2**](https://app.swaggerhub.com/apis/hslynk/global-household/2.0.0), [**v3**](https://hmis-api.github.io/global-household-api)  |   [**github**](https://github.com/hmis-api/global-household-api/tree/v3.0.0)
  * Coordinated Entry System APIs
     * **Housing unit inventory/shelter bed management** [**v1**](https://app.swaggerhub.com/apis/hslynk/housing-inventory/1.0.0), [**v2**](https://hmis-api.github.io/housing-inventory-api/) | [**github**](https://github.com/hmis-api/housing-inventory-api)
-    * **Housing matching** [**v1** (save to desktop and open in browser)](https://raw.githubusercontent.com/hmis-api/housing-matching-service-api/v1/index.html),[**v2** (save to desktop and open in browser)](https://raw.githubusercontent.com/hmis-api/housing-matching-service-api/v2/index.html),
- [**v3**](https://hmis-api.github.io/housing-matching-service-api/) |  [**github**](https://github.com/hmis-api/housing-matching-service-api/tree/v3.0.0)
+    * **Housing matching** [**v1**](https://app.swaggerhub.com/apis/hslynk/housing-matching_service/1.0.0),[**v2**](https://app.swaggerhub.com/apis/hslynk/housing-matching_service/2.0.0),
+ [**v3**](https://app.swaggerhub.com/apis/hslynk/housing-matching_service/3.0.0) |  [**github**](https://github.com/hmis-api/housing-matching-service-api/tree/v3.0.0)
     * **Surveys/assessments** for coordinated entry, HMIS, etc.. [**v1** (save to desktop and open in browser)](https://raw.githubusercontent.com/hmis-api/survey-service-api/v1/index.html), [**v2** (save to desktop and open in browser)](https://raw.githubusercontent.com/hmis-api/survey-service-api/v2/index.html), [**v3**](https://hmis-api.github.io/survey-service-api), | [**github**](https://github.com/hmis-api/survey-service-api/tree/v3.1.1)
  * Global and Administrative APIs
     * [**Authorization service, API v1 docs**](https://hmis-api.github.io/authorization-service-api/), [more info](https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki/User-Authorization-and-Access-control-in-HMIS) |  [**github**](https://github.com/hmis-api/authorization-service-api/tree/v1.0.0) 
