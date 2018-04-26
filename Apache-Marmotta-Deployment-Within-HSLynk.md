@@ -21,7 +21,7 @@ The support of LD in HSLynk will need the implementation of a control module cal
 
 In general, the Marmotta Access Layer's function could be described as follows:
 - MAL receives a client LDPR request with an OAuth2 token.  The token was obtained by the client earlier directly from the HAL (using https://app.swaggerhub.com/apis/hslynk/hmis-authorization_service/1.0.0#/default/GET_authorize ).
-- Authorization action checks if a user has the necessary rights to access a resource.
+- MAL forwards the request onto HAL for an "accepAuthorization action checks if a user has the necessary rights to access a resource.
 
 The actual pipeline can be split into two steps, 1) a user request access to the LDP functionality and 2) a user makes LDP requests.
 
