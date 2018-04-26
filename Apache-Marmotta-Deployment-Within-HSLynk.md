@@ -15,7 +15,7 @@ LDP uses containers (LDPC) to represent a collection of links to other resources
 
 # Architecture
 
-The support of LD in HSLynk will need the implementation of a module to manage access and authentication to the HSLynk platform and the resources of the LDP server. For instance, Apache Marmotta is the LD server used. The interaction of HSLynk and the new LD components are illustrated in the following figure.
+The support of LD in HSLynk will need the implementation of a control module to receive client requests, verify authorization from the HSLynk Access Layer, and return (if authorized) the requested resources of the LDP server to the client. For instance, Apache Marmotta is the LD server used. The interaction of HSLynk and the new LD components are illustrated in the following figure.
 
 ![architecture](http://i68.tinypic.com/2rw8egi.png)
 
