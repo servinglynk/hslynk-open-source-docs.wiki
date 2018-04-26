@@ -43,16 +43,14 @@ The following example shows the interaction for a user that has generated an OAu
 # Full steps:
 1. LDP Authentication request from an external 3rd-party web client to HSLynk Gateway/OAuth 2 Server
 2. HSLynk OAuth 2 Server authenticates and sends back to the 3rd party web client an OAuth2 token they can use to make further requests (no HAL in this step; that comes later)
-3. 3rd party web client makes an LDP resource request with the OAuth2 token they just obtained, attached to it.  LDP requests will have a projectId in the URI (eg GET /project/{projectId}/park/tree).  There will be a LDP-BC for each /project/{projectid}
-4. LDP request gets routed to Marmotta Access Layer (MAL) for processing
-5. MAL gets from HSLynk Access Layer (HAL) the user policy associated with the presented OAuth2 token.  HAL gives to MAL the project group, role, etc.
-6. MAL determines, based on these policy, role, etc. whether this user can make this kind of request (GET/POST/PUT,etc).  [that is, MAL validates the request using the policy information]
-7. MAL make a request through the LDP server.
+3. 3rd party web client makes an LDP resource request to the Marmotta Access Layer (MAL) with the OAuth2 token they just obtained, attached to it.  LDP requests will have a projectId in the URI (eg GET /project/{projectId}/park/tree).  There will be a LDP-BC for each /project/{projectid}
+4. The full LDP request with OAuth token gets forwarded to HSLynk Access Layer (HAL) for an authorization "accept/reject" determination which is sent back to the MAL.
+7. If it receives an "accept" from the HAL, the MAL make a request through the LDP server.
 8. MAL returns the LDP REST response to the external 3rd-party web client.
 
 
 # Future Improvements
-A main feature that _Mamotta Access Layer_ could bring to HSLynk is not only return resources based on HTTP requests access, but also in filter information to a triple-level. In other words, return resources that a user can query and filter results based on access restrictions.
+A main feature that _Marmotta Access Layer_ could bring to HSLynk is not only return resources based on HTTP requests access, but also in filter information to a triple-level. In other words, return resources that a user can query and filter results based on access restrictions.
 
 In order to acomplish this. The actual _LDP action component_ will need to change, adding the following behaviour (see the changes below).
 
