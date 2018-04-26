@@ -30,11 +30,9 @@ The actual pipeline can be split into two steps, 1) user requests access to HSLy
 2. _HSLynk Access Layer_ authenticates the user and returns an OAuth2 token to the requester, which is used to later make LDP request calls.
 
 ## LDP request
-1. A client requester makes an LDP request to MAL
-2. The _authentication component_ validates the OAuth2 token through the _HSLynk Access Layer_.
-3. _HSLynk Access Layer_ returns to _Marmotta Access Layer_ an access policy for the presented OAuth2 token. This policy has information of the type of requests a user can make, groups, roles, properties, etc. If the token is invalid, an HTTP 401 (unauthorized) status is generated.
-4. The _authorization action_ component checks if the user is able to make the request (e.g. GET, POST, PUT, DELETE, etc.) based on the policy obtained. If the user does not has sufficient rights, an HTTP 403 (forbidden) status is returned.
-5. The _LDP action_ component makes the LDP request to the LDP server.
+1. A client requester makes an LDP request to MAL.
+2. The MAL forward the request onto the HAL for an accept/reject message.  If the token is invalid, an HTTP 401 (unauthorized) status is generated.  The HAL then checks if the user is able to make the request (e.g. GET, POST, PUT, DELETE, etc.) based on access control information it possesses. If the user does not has sufficient rights, an HTTP 403 (forbidden) status is returned to MAL which forwarded it onto the client requester.
+5. If the HAL determines the user does has sufficient rightsto make the call a "accept" message is returned to MAL which has the _LDP action_ component makes the LDP request to the LDP server.
 6. The requester obtains the results of a call.
 
 # An example of LDP support
