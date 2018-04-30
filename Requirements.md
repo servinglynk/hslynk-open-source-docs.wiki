@@ -51,10 +51,10 @@ The Data Warehouse stores and shares out client and project data using the APIs.
 #### Critical HUD Reports
 
 ##### APR Report
-  * [CoC APR ESG CAPER Report Programming Specs 
-    * [report Specs](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/2017-HMIS-Data-Standards/HUD%20APR%20_%20CAPER%20%20Programming%20Specifications\%202018%2004%2027.docx), updated April, 2018
-    * to be submitted via the new Sage HMIS Reporting Repository in CSV beginning April 1, 2017)
-    * sage demo site: https://demo.sagehmis.info/
+  * CoC APR and ESG CAPER Report 
+    * [report programming specs](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/2017-HMIS-Data-Standards/HUD%20APR%20_%20CAPER%20%20Programming%20Specifications\%202018%2004%2027.docx), updated April, 2018
+      * to be submitted via the new Sage HMIS Reporting Repository in CSV beginning April 1, 2017)
+      * sage demo site: https://demo.sagehmis.info/
     * (older versions of spec: updated August, 2017)](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/2017-HMIS-Data-Standards/CoC_APR_and%20_ESG_CAPER_HMIS-Programming-Specifications.pdf)
   * [APR Test Data (for older version I believe)](https://github.com/servinglynk/hmis-lynk-open-source-docs/tree/master/doc/apr_test_data)
   * [Definition of Chronic Homelessness](https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki/Chronic-Homelessness-Calculation)
