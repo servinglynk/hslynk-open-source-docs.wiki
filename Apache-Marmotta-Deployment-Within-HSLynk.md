@@ -48,8 +48,10 @@ The following example shows the interaction for a user that has generated an OAu
 7. If it receives an "accept" from the HAL, the MAL make a request through the LDP server.
 8. MAL returns the LDP REST response to the external 3rd-party web client.
 
-# Synching to the HSLynk Data Warehouse
+# Querying the Triplestore directly via a SPARQL endpoint
+* The users using the Marmotta triplestore SPARQL endpoint would be analysts, doing read-only queries at first. Eventually, we could also create triggers based on SPARQL results. They would be only restricted by project group at first.
 
+# Synching to the HSLynk Data Warehouse
 * One-way sync job that syncs from the triplestore to HBase.
 * Scheduler updates HBase data at certain time interval 
 * For user access to the HBase Hive views, we already have an LDAP server containing credentials that restrict the views to users by project group.  This could eventually be modified to restrict by project and subgroups of projects.  We already have this functionality with the global projects. 
