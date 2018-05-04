@@ -52,7 +52,8 @@ The following example shows the interaction for a user that has generated an OAu
 
 * One-way sync job that syncs from the triplestore to HBase.
 * Scheduler updates HBase data at certain time interval 
-* As far as user access to the HBase Hive views, we already have an LDAP server containing credentials that restrict the views to users by project group.  This could eventually be modified to restrict by project and subgroups of projects.  We already have this functionality with the global projects. 
+* For user access to the HBase Hive views, we already have an LDAP server containing credentials that restrict the views to users by project group.  This could eventually be modified to restrict by project and subgroups of projects.  We already have this functionality with the global projects. 
+* Hive views can be programmed to inspect the RDF in HBase, and use the contents to construct/filter the view.  It's not as ad hoc or feature-rich as SPARQL queries, but at least it would be together with the rest of our data already in HBase.  It would be interesting though, to do composite/federated queries that joined results found in both the Marmotta triplestore (from a SPARQL query) and from HBase (from a SQL query over Hive).
 
 # Future Improvements
 A main feature that _Marmotta Access Layer_ could bring to HSLynk is that it will not only return resources based on HTTP requests access but will also be able to filter information on a triple-level approach. In other words, return resources that a user can query and filter results based on access restrictions.
