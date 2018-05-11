@@ -72,3 +72,4 @@ In order to accomplish this, the actual _LDP action component_ will need to chan
 
 # Considerations
 * Access Control: Making sure a user can only see data from the project they are a member of (or also from projects sharing with their project).  HSLynk already has a service allowing/disallowing this.
+* We will provide example Service Transaction and Case Management preliminary vocabularies with examples.  They can relate to this initial Services vocabulary: http://www.visualdataweb.de/webvowl/#iri=https://raw.githubusercontent.com/airs-linked-data/lov/latest/src/airs_vocabulary.ttl
