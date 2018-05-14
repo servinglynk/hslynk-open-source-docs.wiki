@@ -56,13 +56,14 @@ The Data Warehouse stores and shares out client and project data using the APIs.
       * to be submitted via the new Sage HMIS Reporting Repository in CSV beginning April 1, 2017)
       * sage demo site: https://demo.sagehmis.info/
     * (older versions of spec: updated August, 2017)](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/2017-HMIS-Data-Standards/CoC_APR_and%20_ESG_CAPER_HMIS-Programming-Specifications.pdf)
-  * [APR Test Data (for older version I believe)](https://github.com/servinglynk/hmis-lynk-open-source-docs/tree/master/doc/apr_test_data)
+  * [APR Test Data](https://github.com/servinglynk/hslynk-open-source-docs/tree/master/doc/)
   * [Definition of Chronic Homelessness](https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki/Chronic-Homelessness-Calculation)
   
 ##### AHAR LSA Report (expected released April 2018, due September 2018)
   * [AHAR LSA Report Requirements v1.0 April 2018](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/2017-HMIS-Data-Standards/AHAR_Report/LSA%20Specifications%20v1_0_20180417.pdf)
   * [AHAR LSA CSV Dictionary for Sept. 2018 to HUD](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/2017-HMIS-Data-Standards/AHAR_Report/LSA%20Dictionary_final_20180417_1_.xlsx) 
-  * [AHAR LSA CSV Test Data, for LSA v1.0](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/2017-HMIS-Data-Standards/AHAR_Report/HMIS_test_kit_BETA_4_6_2018.zip)
+  * [AHAR LSA CSV Test Data, for LSA v1.0](https://github.com/servinglynk/hslynk-open-source-docs/blob/master/doc/WikiContent/2017-HMIS-Data-Standards/HMIS_Sample_Client_Data-Test_Kit.zip)
+* [AHAR LSA CSV Sample Report, for LSA v1.0](https://github.com/servinglynk/hslynk-open-source-docs/blob/master/doc/WikiContent/2017-HMIS-Data-Standards/AHAR_Report/Sample_AHAR_Report.zip)
 
 ##### AHAR HIC and AHAR PIT Reports (new 2018 release in draft version now; expected release March 2018, due September 2018)
   * [PIT and APR alignment/overlap doc, released in January 2016](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/PIT-Data-Collection.pdf)
