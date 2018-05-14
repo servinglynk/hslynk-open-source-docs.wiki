@@ -56,7 +56,7 @@ The Data Warehouse stores and shares out client and project data using the APIs.
       * to be submitted via the new Sage HMIS Reporting Repository in CSV beginning April 1, 2017)
       * sage demo site: https://demo.sagehmis.info/
     * (older versions of spec: updated August, 2017)](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/2017-HMIS-Data-Standards/CoC_APR_and%20_ESG_CAPER_HMIS-Programming-Specifications.pdf)
-  * [APR Test Data](https://github.com/servinglynk/hslynk-open-source-docs/tree/master/doc/)
+  * [APR Test Data](https://github.com/servinglynk/hslynk-open-source-docs/blob/master/doc/WikiContent/2017-HMIS-Data-Standards/HMIS_Sample_Client_Data-Test_Kit.zip)
   * [Definition of Chronic Homelessness](https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki/Chronic-Homelessness-Calculation)
   
 ##### AHAR LSA Report (expected released April 2018, due September 2018)
