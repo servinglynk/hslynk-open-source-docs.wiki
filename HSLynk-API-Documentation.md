@@ -1,7 +1,7 @@
- * See our [new API site](https://hmislynk.com/hmis-api/index.html) the old API docs are below, but will be taken down soon.
+ * See our [new API site](https://hmislynk.com/hmis-api/index.html).  Links to specific APIs within it are below.
 
 * HMIS APIs
-    * [**HUD HMIS XML and CSV bulk file upload, API v1 docs**](https://hmis-api.github.io/hmis-bulk-api/) | [**github**](https://github.com/hmis-api/hmis-bulk-api/tree/v1.0.0)
+    * [**HUD HMIS XML and CSV bulk file upload**](https://hslynk.com/hmis-api/index.html?urls.primaryName=Bulk%20Upload%20Api) | [**github**](https://github.com/hmis-api/hmis-bulk-api)
     * [**HUD HMIS Data Standard 2014v2 (aka v2014 released in August 2014), API v1.1 docs**](https://hmis-api.github.io/2014-hmis-api/) | [**github**](https://github.com/hmis-api/2014-hmis-api/tree/v1.1.0)
     * [**HUD HMIS Data Standard 2014v3 (aka v2015 released in 2015), API v1.1 docs**](https://hmis-api.github.io/2015-hmis-api/) |   [**github**](https://github.com/hmis-api/2015-hmis-api/tree/v1.1.0)
     * [**HUD HMIS Data Standard 2014v5 (aka v2016, v4 was skipped, v5 released in 2016), API v1.1 docs**](https://hmis-api.github.io/2016-hmis-api/)  |  [**github**](https://github.com/hmis-api/2016-hmis-api/tree/v1.1.0)
