@@ -15,7 +15,7 @@
  * [**Authorization service**](https://hslynk.com/hmis-api/index.html?urls.primaryName=Authorization%20Service%20Api), [more info](https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki/User-Authorization-and-Access-control-in-HMIS) |  [**github**](https://github.com/hmis-api/authorization-service-api) 
  * [**User, role, permissions management**](https://hslynk.com/hmis-api/index.html?urls.primaryName=User%20Service%20%20Api)  |  [**github**](https://github.com/hmis-api/user-service-api)
  * [**Client consent/release of information**](https://hslynk.com/hmis-api/index.html?urls.primaryName=Client%20Consent%20Api)  |  [**github**](https://github.com/hmis-api/client-consent-api)
- * [**Global client, API v1 docs** for global client searches](https://hmis-api.github.io/global-api/)  |  [**github**](https://github.com/hmis-api/global-api/tree/v1.3.0)
+ * [**Global APIs** for global client searches, global projects, global enrollment management, etc.](https://hslynk.com/hmis-api/index.html?urls.primaryName=Global%20Api)  |  [**github**](https://github.com/hmis-api/global-api)
  * [**Developer service, API v1 docs** for developer companies to register and create trusted apps](https://hmis-api.github.io/developer-service-api/)  |  [**github**](https://github.com/hmis-api/developer-service-api/tree/v1.0.0)
 
 Coming soon:
