@@ -2,7 +2,7 @@ Generic enrollments are linked to global enrollments, just as HMIS version speci
 
 Generic enrollments can be used for any purpose, and have nothing to do necessarily with HMIS data standards. Generic enrollments must support a few simple and mostly optional fields:
 
-Service transactions, needs, and other client transactional records can be linked to the generic enrollment via the global enrollment id.
+Service transactions, needs, and other client transactional records can be linked to the generic enrollment via the global enrollment id.  Surveys are already linked via the global enrollment ID.  With the global enrollment ID, any generic enrollments and/or HUD HMIS enrollments, surveys, and entities for a given client can be retrieved.
 
 * generic enrollment id: type id
 * global enrollment id: type id
