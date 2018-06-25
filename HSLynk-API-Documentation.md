@@ -7,11 +7,11 @@
     * [**HUD HMIS Data Standard 2014v5 (aka v2016, v4 was skipped, v5 released in 2016)**](https://hslynk.com/hmis-api/index.html?urls.primaryName=2016%20Apis)  |  [**github**](https://github.com/hmis-api/2016-hmis-api)
     * [**HUD HMIS Data Standard 2017v1.2 (aka v2017, released in 2017)** ](https://hslynk.com/hmis-api/index.html?urls.primaryName=2017%20Apis)  |  [**github**](https://github.com/hmis-api/2017-hmis-api)
     * [**Global household membership grouping (optional for HMIS)**](https://hmislynk.com/hmis-api/index.html?urls.primaryName=Global%20Household%20Api)  |   [**github**](https://github.com/hmis-api/global-household-api)
- * Coordinated Entry System APIs
+ * Coordinated Entry System API Docs
     * [**Housing unit inventory/shelter bed management**](https://hslynk.com/hmis-api/index.html?urls.primaryName=Housing%20inventory%20Api) | [**github**](https://github.com/hmis-api/housing-inventory-api)
     * [**Housing matching**](https://hslynk.com/hmis-api/index.html?urls.primaryName=Housing%20Match%20Service%20Api) |  [**github**](https://github.com/hmis-api/housing-matching-service-api)
     * [**Surveys/assessments**](https://hslynk.com/hmis-api/index.html?urls.primaryName=Survey%20Service%20Api) for coordinated entry, HMIS, etc.. | [**github**](https://github.com/hmis-api/survey-service-api)
- * Global and Administrative APIs
+ * Global and Administrative API Docs
     * [**Authorization service**](https://hslynk.com/hmis-api/index.html?urls.primaryName=Authorization%20Service%20Api), [more info](https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki/User-Authorization-and-Access-control-in-HMIS) |  [**github**](https://github.com/hmis-api/authorization-service-api) 
     * [**User, role, permissions management**](https://hslynk.com/hmis-api/index.html?urls.primaryName=User%20Service%20%20Api)  |  [**github**](https://github.com/hmis-api/user-service-api)
     * [**Client consent/release of information**](https://hslynk.com/hmis-api/index.html?urls.primaryName=Client%20Consent%20Api)  |  [**github**](https://github.com/hmis-api/client-consent-api)
