@@ -4,9 +4,9 @@ Generic enrollments are linked to global enrollments, just as HMIS version speci
 * date created 
 * global household id (optional): type id , The ID of a household associated with this enrollment
 * data collection stages (optional): type enumeration
-    1) at entry
-    2) during enrollment
-    3) at exit
+    * at entry
+    * during enrollment
+    * at exit
 
 
 
