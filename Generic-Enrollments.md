@@ -1,4 +1,6 @@
-Generic enrollments are linked to global enrollments, just as HMIS version specific schema are linked to global enrollments.  Generic enrollments can be used for any purpose, and have nothing to do with HMIS data standards. Generic enrollments must support a few simple and mostly optional fields:
+Generic enrollments are linked to global enrollments, just as HMIS version specific schema are linked to global enrollments.  That way, a global enrollment can span multiple HMIS version specific data standard years.  A global enrollment can also link one or more  HMIS version specific data standard years with a single generic enrollment, to track non-HMIS aspects of an enrollment.  
+
+Generic enrollments can be used for any purpose, and have nothing to do necessarily with HMIS data standards. Generic enrollments must support a few simple and mostly optional fields:
 
 * generic enrollment id: type id
 * global enrollment id: type id
@@ -17,8 +19,3 @@ Generic enrollments are linked to global enrollments, just as HMIS version speci
   * ~~at entry~~  
   * ~~during enrollment~~  
   * ~~at exit~~
-
-
-
-
-
