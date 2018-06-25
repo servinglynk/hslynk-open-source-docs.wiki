@@ -13,7 +13,7 @@
     * [**Surveys/assessments**](https://hslynk.com/hmis-api/index.html?urls.primaryName=Survey%20Service%20Api) for coordinated entry, HMIS, etc.. | [**github**](https://github.com/hmis-api/survey-service-api)
  * Global and Administrative APIs
     * [**Authorization service**](https://hslynk.com/hmis-api/index.html?urls.primaryName=Authorization%20Service%20Api), [more info](https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki/User-Authorization-and-Access-control-in-HMIS) |  [**github**](https://github.com/hmis-api/authorization-service-api) 
-    * [**User, role, permissions management, API v1 docs**](https://hmis-api.github.io/user-service-api/)  |  [**github**](https://github.com/hmis-api/user-service-api/tree/v1.0.0)
+    * [**User, role, permissions management**](https://hslynk.com/hmis-api/index.html?urls.primaryName=User%20Service%20%20Api)  |  [**github**](https://github.com/hmis-api/user-service-api)
     * [**Client consent/release of information, API v1 docs**](https://hmis-api.github.io/client-consent-api/)  |  [**github**](https://github.com/hmis-api/client-consent-api/tree/v1.0.0)
     * [**Global client, API v1 docs** for global client searches](https://hmis-api.github.io/global-api/)  |  [**github**](https://github.com/hmis-api/global-api/tree/v1.3.0)
     * [**Developer service, API v1 docs** for developer companies to register and create trusted apps](https://hmis-api.github.io/developer-service-api/)  |  [**github**](https://github.com/hmis-api/developer-service-api/tree/v1.0.0)
