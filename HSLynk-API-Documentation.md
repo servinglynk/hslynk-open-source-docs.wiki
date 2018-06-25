@@ -1,6 +1,6 @@
  * See our [new API site](https://hmislynk.com/hmis-api/index.html).  Links to specific APIs within it are below.
 
-* HMIS API Docs
+# HMIS API Docs
     * [**HUD HMIS XML and CSV bulk file upload**](https://hslynk.com/hmis-api/index.html?urls.primaryName=Bulk%20Upload%20Api) | [**github**](https://github.com/hmis-api/hmis-bulk-api)
     * [**HUD HMIS Data Standard 2014v2 (aka v2014 released in August 2014)**](https://hslynk.com/hmis-api/index.html?urls.primaryName=2014%20Apis) | [**github**](https://github.com/hmis-api/2014-hmis-api/)
     * [**HUD HMIS Data Standard 2014v3 (aka v2015 released in 2015)**](https://hslynk.com/hmis-api/index.html?urls.primaryName=2015%20Apis) |   [**github**](https://github.com/hmis-api/2015-hmis-api)
@@ -11,7 +11,7 @@
     * [**Housing unit inventory/shelter bed management**](https://hslynk.com/hmis-api/index.html?urls.primaryName=Housing%20inventory%20Api) | [**github**](https://github.com/hmis-api/housing-inventory-api)
     * [**Housing matching**](https://hslynk.com/hmis-api/index.html?urls.primaryName=Housing%20Match%20Service%20Api) |  [**github**](https://github.com/hmis-api/housing-matching-service-api)
     * [**Surveys/assessments**](https://hslynk.com/hmis-api/index.html?urls.primaryName=Survey%20Service%20Api) for coordinated entry, HMIS, etc.. | [**github**](https://github.com/hmis-api/survey-service-api)
- * Global and Administrative API Docs
+ # Global and Administrative API Docs
     * [**Authorization service**](https://hslynk.com/hmis-api/index.html?urls.primaryName=Authorization%20Service%20Api), [more info](https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki/User-Authorization-and-Access-control-in-HMIS) |  [**github**](https://github.com/hmis-api/authorization-service-api) 
     * [**User, role, permissions management**](https://hslynk.com/hmis-api/index.html?urls.primaryName=User%20Service%20%20Api)  |  [**github**](https://github.com/hmis-api/user-service-api)
     * [**Client consent/release of information**](https://hslynk.com/hmis-api/index.html?urls.primaryName=Client%20Consent%20Api)  |  [**github**](https://github.com/hmis-api/client-consent-api)
