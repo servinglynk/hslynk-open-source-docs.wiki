@@ -10,6 +10,7 @@ Generic enrollments are linked to global enrollments, just as HMIS version speci
 * end date: type date-time
 * inactive: type boolean
 * global household id (optional): type id ; The ID of a household associated with this enrollment
+
 [the following are removed, since they would be in the transactional records within Entity Support]
 * ~~data collection stages (optional): type enumeration~~
   * ~~at entry~~  
