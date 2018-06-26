@@ -25,4 +25,5 @@ Service transactions, needs, and other client transactional records can be linke
 
 ![generic enrollments and their relationship to other constructs](https://docs.google.com/drawings/d/e/2PACX-1vQdnbLvMm4JWtlxk2WXPF5hgMY8_YDExZT8IiENYHBXxMT13dkxU-qsu3xXX7ltPyQjcNuM60k7qe2F/pub?w=960&h=600)
 
-
+Expected functionality:
+* Since each generic enrollment is tied to a global project, if a client consent period for allowing access to one or more global projects expires, then access to the generic enrollment data will also expire with the consent expiration.
