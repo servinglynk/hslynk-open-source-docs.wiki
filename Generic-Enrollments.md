@@ -5,7 +5,7 @@ Generic enrollments can be used for any purpose, and have nothing to do necessar
 
 * generic enrollment id: type id
 * global enrollment id: type id
-* project id: type id
+* global project id: type id
 * date created: type date-time
 * date updated: type date-time
 * user creating: type user id
