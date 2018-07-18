@@ -21,10 +21,11 @@
  * [Reporting Security](https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki/Hadoop-Cloudera-Kerberos-Documentation)
 * [Release of Information - Upload Strategy](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/HMIS-release-of-information:-upload-strategy)
 * Data Model Documentation
-  See each version specific schema:
+
+https://github.com/servinglynk/hslynk-open-source-docs/wiki/HSLynk-PostgreSQL-operational-schema-locations-and-documentation
+Also, see each version specific schema:
 
 ` ~/git/hslynk-open-source$ find ./ -type f -name *.sql`
-
 ` ./hmis-model-v2014/HMISModel_v2014.sql`
 
 ` ./hmis-model-v2014/HMISModel_stagv2014.sql`
