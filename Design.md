@@ -25,8 +25,8 @@
 https://github.com/servinglynk/hslynk-open-source-docs/wiki/HSLynk-PostgreSQL-operational-schema-locations-and-documentation
 Also, see each version specific schema:
 
-` ~/git/hslynk-open-source$ find ./ -type f -name *.sql`
-` ./hmis-model-v2014/HMISModel_v2014.sql`
+``` ~/git/hslynk-open-source$ find ./ -type f -name *.sql
+./hmis-model-v2014/HMISModel_v2014.sql```
 
 ` ./hmis-model-v2014/HMISModel_stagv2014.sql`
 
