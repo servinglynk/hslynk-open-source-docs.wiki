@@ -13,6 +13,8 @@ LDP uses containers (LDPC) to represent a collection of links to other resources
 
 ![ldp](http://i65.tinypic.com/15rjl92.png)
 
+See our HSLynk specific usage docs for LDP: https://github.com/hserv/entity-tracking/wiki/Linked-Data-Platform-APIs-(LDP)-in-Apache-Marmotta
+
 # Architecture
 
 The support of LD in HSLynk will need the implementation of a control module called the Marmotta Access Layer (MAL) to receive client requests, verify authorization from the HSLynk Access Layer (HAL), and return (if authorized by the HAL) the requested resources of the LDP server to the client. For instance, Apache Marmotta is the LD server used. The interaction of HSLynk and the new LD components are illustrated in the following figure.
