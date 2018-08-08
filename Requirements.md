@@ -29,7 +29,7 @@ The Data Warehouse stores and shares out client and project data using the APIs.
 * 2015(v3) HMIS Data Standards
   * [HMIS Logical Model / 2015](https://github.com/hmis-interop/logical-model/blob/v4.1.0/doc/logical_model_diagram.pdf)
   * [HMIS XSD 4.1 / 2015](https://github.com/hmis-interop/xml/blob/v4.1-latest/src/HUD_HMIS.xsd)
-  * [HMIS CSV 4.1 / 2015](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/HMISCSVSpecifications4_1.pdf)
+  * [HMIS CSV 4.1 / 2015](https://github.com/servinglynk/hslynk-open-source-docs/blob/master/doc/WikiContent/2015-HMIS-Data-Standards/HMISCSVSpecifications4_1.pdf)
   * [HMIS Data Dictionary/ Sept. 1, 2015 HMIS Data Standard 2014 v3.1, XML 4.1](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/HMIS%2BData%2BDictionary%2B9%2B2015.pdf)
   * [Logical Model 2014->2015 changes](https://github.com/hmis-interop/logical-model/blob/master/doc/change_lists/logical_model_changes_2014-2015.txt)
   * [Mapping 2014->2015](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/2015-HMIS-Data-Standards/Mapping%20to%20Version%203%202015%2007%2031.docx)
