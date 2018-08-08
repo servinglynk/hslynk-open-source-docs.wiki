@@ -37,7 +37,7 @@ The Data Warehouse stores and shares out client and project data using the APIs.
   * [HMIS Logical Model / 2014](https://github.com/hmis-interop/logical-model/blob/v4.0.0/doc/logical_model_diagram.png)
   * [HMIS Data Dictionary / May 2014 (HMIS Data Standard 2014 v1, XML v 4.0](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/HMIS%2BData%2BDictionary%2BPOSTED%2B5%2B1%2B2014%2B_May%2B1%2B2014_.pdf)
   * [HMIS XSD 4.0 / 2014](https://github.com/hmis-interop/xml/blob/v4.0-latest/src/HUD_HMIS_Instance.xml)
-  * [HMIS CSV 4.0 / 2014](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/HMISCSVSpecifications4_0FINAL.pdf)
+  * [HMIS CSV 4.0 / 2014](https://github.com/servinglynk/hslynk-open-source-docs/blob/master/doc/WikiContent/2014-HMIS-Data-Standards/HMISCSVSpecifications4_0FINAL.pdf)
 * [Unduplication](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/unduplication-of-new-client-records)
 * [Release of Information](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/Release-Of-Information-Requirements) (not a HUD Requirement, but that comes from the community, when service providers want to share records with each other to improve service delivery, or for analysis/research purposes)
   * Example [form](http://www.ctagroup.org/wp-content/uploads/Santa-Cruz-Release-of-Information.pdf)
