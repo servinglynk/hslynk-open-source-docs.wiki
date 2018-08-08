@@ -15,8 +15,8 @@ The Data Warehouse stores and shares out client and project data using the APIs.
 ## HMIS Requirements
 * handy table of all formats/versions of HMIS: https://github.com/hmis-interop/logical-model/wiki/HMIS-Data-Standard-Versions
 * a [detailed spreadsheet](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/DS+mapping+document.ods) of all the data element changes throughout all the years.  Check out the "master" tab.
-* 2017(2017-v1.2) HMIS Data Standards
-  * [HMIS Data Dictionary / 2017 (HMIS Data Standard 2017-v1.2)](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/2017-HMIS-Data-Standards/HMIS-Data-Dictionary-v1.2-2017-06-02.pdf)
+* 2017(2017-v1.3) HMIS Data Standards
+  * [HMIS Data Dictionary / 2017 (HMIS Data Standard 2017-v1.3)](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/2017-HMIS-Data-Standards/HMIS-Data-Dictionary-v1.3-2018-03.pdf)
   * [HMIS 2017 Mapping to Previous Versions](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/2017-HMIS-Data-Standards/2017_mapping.xlsx)
   * [HMIS June 2017 (v1) Glossary](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/2017-HMIS-Data-Standards/HMIS-Standard-Reporting-Terminology-Glossary_June_2017.pdf)
   * [Mapping 2016->2017](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/2017-HMIS-Data-Standards/2017_mapping.xlsx)
