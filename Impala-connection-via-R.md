@@ -1,5 +1,7 @@
 Apache Impala (incubating) enables low-latency interactive SQL queries on data stored in HDFS, Amazon S3, Apache Kudu, and Apache HBase. With the availability of the R package implyr on CRAN and GitHub, it’s now possible to query Impala from R using the popular package dplyr.
 
+The very first thing you need is install R and RStudio.
+
 **implyr** is a SQL backend to
 [dplyr](https://cran.r-project.org/package=dplyr) for [Apache
 Impala](https://impala.apache.org), the massively parallel processing
