@@ -26,12 +26,6 @@ You can install the latest release of implyr from CRAN:
 install.packages("implyr")
 ```
 
-Or you can install the current development version from GitHub:
-
-``` r
-devtools::install_github("ianmcook/implyr")
-```
-
 You must also install a package and driver to provide connectivity to
 Impala.
 
@@ -61,28 +55,6 @@ performance and compatibility.
     README](https://cran.r-project.org/package=odbc/README.html#installation)
     and the [Impala ODBC driver installation
     guide](https://www.cloudera.com/content/www/en-us/documentation/other/connectors/impala-odbc/latest/Cloudera-ODBC-Driver-for-Impala-Install-Guide.pdf).
-
-#### JDBC Connectivity
-
-Package [RJDBC](https://cran.r-project.org/package=RJDBC) can provide
-access to Impala through JDBC.
-
-1.  Ensure that the system where your R code will run has a Java Runtime
-    Environment (JRE) installed.
-
-2.  Install the RJDBC package from CRAN:
-    
-    ``` r
-    install.packages("RJDBC")
-    ```
-
-3.  Download and install the latest version of the [Impala JDBC driver
-    from
-    Cloudera](https://www.cloudera.com/downloads/connectors/impala/jdbc.html).
-
-4.  Complete the installation and configuration steps described in the
-    [Impala JDBC driver installation
-    guide](https://www.cloudera.com/content/www/en-us/documentation/other/connectors/impala-jdbc/latest/Cloudera-JDBC-Driver-for-Impala-Install-Guide.pdf).
 
 ## Connecting to Impala
 
@@ -130,64 +102,25 @@ impala <- src_impala(
 The returned object `impala` provides a remote dplyr data source to
 Impala.
 
-For more information about which arguments you can pass to
-`src_impala()` when using ODBC connectivity, see
-`?"dbConnect,OdbcDriver-method"` and the
-[Authentication](#authentication) section below.
-
-#### JDBC Connectivity
-
-Load the RJDBC package:
-
+Sample Code:
 ``` r
-library(RJDBC)
-```
-
-Initialize the Java Virtual Machine (JVM) by calling `.jinit()` and
-passing a vector containing the paths to all the Impala JDBC driver JAR
-files as the `classpath`
-argument:
-
-``` r
-impala_classpath <- list.files(path = "/path/to/jdbc/driver", pattern = "\\.jar$", full.names = TRUE)
-.jinit(classpath = impala_classpath)
-```
-
-If an error occurs, you may need to first set the `JAVA_HOME`
-environment variable:
-
-``` r
-Sys.setenv(JAVA_HOME = "/path/to/java/home/")
-```
-
-Create a JDBC driver object:
-
-``` r
-drv <- JDBC(
-  driverClass = "com.cloudera.impala.jdbc41.Driver",
-  classPath = impala_classpath,
-  identifier.quote = "`"
+library(odbc)
+library(implyr)
+library(dplyr)
+drv <- odbc::odbc()
+impala <- src_impala(
+  drv = drv,
+  driver = "/opt/cloudera/impalaodbc/lib/universal/libclouderaimpalaodbc.dylib", # driver url.
+  host = "impala-internal.hmislynk.com",
+  port = 21050,
+  database = "db",
+  uid = "usename",
+  pwd = "password",
+  UseSasl=1,
+  AuthMech=3
 )
+src_tbls(impala)
+client_tbl <- tbl(impala, sql("SELECT dedup_client_id FROM client"))
+client_tbl
 ```
 
-If you are using the JDBC version 4.0 driver, specify
-`com.cloudera.impala.jdbc4.Driver`. If you are using the JDBC version
-4.1 driver, specify `com.cloudera.impala.jdbc41.Driver`.
-
-Call `src_impala()` to connect to Impala and create a dplyr data source.
-In the call to `src_impala()`, specify a JDBC connection string as the
-first argument. Optionally, specify a username as the second argument
-and a password as the third argument. For
-example:
-
-``` r
-impala <- src_impala(drv, "jdbc:impala://host:21050", "username", "password")
-```
-
-Or include the username and password (or other authentication
-properties) in the connection
-string:
-
-``` r
-impala <- src_impala(drv, "jdbc:impala://host:21050;UID=username;PWD=password")
-```
