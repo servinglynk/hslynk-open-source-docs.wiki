@@ -1,0 +1,2 @@
+* [Connect to the Big Data Warehouse with R](https://github.com/servinglynk/hslynk-open-source-docs/wiki/Impala-connection-via-R)
+* [Populate HMIS Data Elements with the Survey Tool](https://github.com/hserv/coordinated-entry/wiki/Gathering-HUD-HMIS-Responses-with-the-Survey-Tool)
