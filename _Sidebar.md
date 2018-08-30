@@ -1,4 +1,4 @@
-* [How-Tos](https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki/How-Tos)
+* [How-Tos](https://github.com/servinglynk/hslynk-open-source-docs/wiki/HSLynk-How-Tos)
 
 * [APIs](https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki/HSLynk-API-Documentation)
 
