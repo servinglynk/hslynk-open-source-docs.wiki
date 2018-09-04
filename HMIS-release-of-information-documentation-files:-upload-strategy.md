@@ -1,5 +1,5 @@
 ## Purpose
-The idea behind this wiki page is to give direction to store HMIS release of information upload strategy data with in HMISWarehouse.
+The idea behind this wiki page is to give direction to store HMIS release of information and other client documentation data with in HMISWarehouse.
 
 ## Solution
 Hence the idea is to store the file in PostgreSQL via a LOB/BYTEA column.
