@@ -1,3 +1,5 @@
+**Data Warehouse Schema Documentation coming soon! 
+
 Entity Relational Diagram (ERD) files and docs can be found here:
 
 ## HMIS Version Specific Schemas
