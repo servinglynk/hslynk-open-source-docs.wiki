@@ -10,7 +10,18 @@ _**Click on the link to download the OpenVPN client plug in and install OpenVPN 
 
 ![](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/vpn/6.png) .  
 
-## For Ubuntu or other Gnome desktop systems:
+
+-------------------------------------------------------------------------------------------------------------------------
+_**Once its installed, you can now login to VPN using the following details.**_
+
+>  VPN Host : vpn.hmislynk.com
+
+>  Username : Provided by HSLynk team
+
+>  Password : Provided by HSLynk team
+
+![](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/vpn/5.png)
+## For Ubuntu or other Gnome Desktop systems:
 
 If you are using Ubuntu Linux, the NetworkManager can load the client.ovpn file you can download by clicking "Yourself (user-locked profile)".  
 
@@ -25,17 +36,7 @@ Then toggle the connection on, and browser to the Hue or connect to whatever ser
 
 ![](https://github.com/servinglynk/hslynk-open-source-docs/raw/master/doc/vpn/openvpn_ubuntu2.png)
 
-
--------------------------------------------------------------------------------------------------------------------------
-_**Once its installed, you can now login to VPN using the following details.**_
-
->  VPN Host : vpn.hmislynk.com
-
->  Username : Provided by HSLynk team
-
->  Password : Provided by HSLynk team
-
-![](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/vpn/5.png)
+## Using Connected VPN 
 -------------------------------------------------------------------------------------------------------------------------
 _**If you are successfully connected, you should be able to access internal HSLynk tools/applications for which access is granted.**_
 
