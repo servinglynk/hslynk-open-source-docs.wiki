@@ -34,3 +34,4 @@ _**Once its installed, you can now login to VPN using the following details.**_
 -------------------------------------------------------------------------------------------------------------------------
 _**If you are successfully connected, you should be able to access internal HSLynk tools/applications for which access is granted.**_
 
+Note: currently, there is a bug, and Hue must be accessed using https:// .  Using http:// will not redirect.
