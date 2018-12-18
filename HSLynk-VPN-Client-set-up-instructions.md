@@ -7,8 +7,18 @@ _**Click on the link to download the OpenVPN client plug in and install OpenVPN 
 
 ![](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/vpn/6.png) .  
 
-If you are using Ubuntu Linux, the NetworkManager can load the client.ovpn file you can download by clicking "Yourself (user-locked profile)".  Then, open Network Settings app (NetworkManager) and add a new VPN connection from a file (don't select OpenVPN, as one might expect).  Then toggle the connection on, and browser to the Hue or connect to whatever service you are authorized to.
+If you are using Ubuntu Linux, the NetworkManager can load the client.ovpn file you can download by clicking "Yourself (user-locked profile)".  
 
+![](https://github.com/servinglynk/hslynk-open-source-docs/raw/master/doc/vpn/openvpn.png)
+
+Then, open Network Settings app (NetworkManager) and add a new VPN connection from a file (don't select OpenVPN, as one might expect).  
+
+![](https://github.com/servinglynk/hslynk-open-source-docs/raw/master/doc/vpn/openvpn1.png)
+
+
+Then toggle the connection on, and browser to the Hue or connect to whatever service you are authorized to.
+
+![](https://github.com/servinglynk/hslynk-open-source-docs/raw/master/doc/vpn/openvpn2.png)
 
 
 -------------------------------------------------------------------------------------------------------------------------
