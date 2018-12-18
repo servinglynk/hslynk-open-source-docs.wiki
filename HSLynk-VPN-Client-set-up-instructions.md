@@ -1,4 +1,7 @@
 _**From your browser, go to https://vpn.hmislynk.com**_
+
+## For Windows and Mac:
+
 _You will be asked if you would like to continue as the certificate is not secured - screenshot below from a Windows machine. This message might appear differently on Mac. Accept and continue. This is due to the default self-signed certificate that comes with OpenVPN installation._
 ![](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/vpn/2.png)
 
@@ -6,6 +9,8 @@ _You will be asked if you would like to continue as the certificate is not secur
 _**Click on the link to download the OpenVPN client plug in and install OpenVPN Client - screen shot below**_
 
 ![](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/vpn/6.png) .  
+
+## For Ubuntu or other Gnome desktop systems:
 
 If you are using Ubuntu Linux, the NetworkManager can load the client.ovpn file you can download by clicking "Yourself (user-locked profile)".  
 
