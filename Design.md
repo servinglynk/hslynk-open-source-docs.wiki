@@ -21,7 +21,7 @@
 * [Impala connection to R](https://github.com/servinglynk/hslynk-open-source-docs/wiki/Impala-connection-via-R)
  * [Reporting Security](https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki/Hadoop-Cloudera-Kerberos-Documentation)
 * [Release of Information - Upload Strategy](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/HMIS-release-of-information:-upload-strategy)
-* Data Model Documentation: https://github.com/servinglynk/hslynk-open-source-docs/wiki/HSLynk-PostgreSQL-operational-schema-locations-and-documentation .  
+* Data Model Documentation: https://github.com/servinglynk/hslynk-open-source-docs/wiki/HSLynk-PostgreSQL-operational-database-mschema-locations-and-documentation
   * https://hslynk.com/hmis-api/db/2017/dbdocs/index.html
   * https://hslynk.com/hmis-api/db/2016/dbdocs/index.html
   * https://hslynk.com/hmis-api/db/2015/dbdocs/index.html
