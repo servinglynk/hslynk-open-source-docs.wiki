@@ -15,9 +15,9 @@ Entity Relational Diagram (ERD) files and docs can be found here:
 
 ## Survey and Housing Match CES Schemas
 
-* https://hslynk.com/hmis-api/db/survey/dbdocs/index.html
+* https://hslynk.com/hmis-api/db/survey/dbdocs/index.html source DDL file: https://github.com/hserv/coordinated-entry/blob/master/hmis-survey-api/survey_model.sql
 
-* https://hslynk.com/hmis-api/db/housinginventory/dbdocs/index.html
+* https://hslynk.com/hmis-api/db/housinginventory/dbdocs/index.html source DDL file: https://github.com/hserv/coordinated-entry/blob/master/housing_inventory/housing_inventory_model.sql
 
 Also, you can directly view each schema using the following technique:
 
