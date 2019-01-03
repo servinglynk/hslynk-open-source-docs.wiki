@@ -21,21 +21,7 @@
 * [Impala connection to R](https://github.com/servinglynk/hslynk-open-source-docs/wiki/Impala-connection-via-R)
  * [Reporting Security](https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki/Hadoop-Cloudera-Kerberos-Documentation)
 * [Release of Information - Upload Strategy](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/HMIS-release-of-information:-upload-strategy)
-* Data Model Documentation: https://github.com/servinglynk/hslynk-open-source-docs/wiki/HSLynk-PostgreSQL-operational-database-mschema-locations-and-documentation
-  * https://hslynk.com/hmis-api/db/2017/dbdocs/index.html
-  * https://hslynk.com/hmis-api/db/2016/dbdocs/index.html
-  * https://hslynk.com/hmis-api/db/2015/dbdocs/index.html
-  * https://hslynk.com/hmis-api/db/2014/dbdocs/index.html
-  * https://hslynk.com/hmis-api/db/survey/dbdocs/index.html
-  * https://hslynk.com/hmis-api/db/housinginventory/dbdocs/index.html
-
-Also, you can directly view each schema:
-
-`~/git/hslynk-open-source$ find ./ -type f -name *.sql`
-./hmis-model-v2014/HMISModel_v2014.sql ./hmis-model-v2014/HMISModel_stagv2014.sql ./hmis-notification-core/notificationdb.sql ./hmis-model-v2017/HMISModel_v2017.sql ./hmis-base-model/HMISBase_Model.sql ./hmis-base-model/SSN_DOB_Encryption.sql ./hmis-base-model/MasterData.sql ./hmis-base-model/Client_Consent.sql ./hmis-model-v2015/HMISModel_stagv2015.sql ./hmis-model-v2015/HMISModel_v2015.sql ./hmis-model-v2016/HMISModel_v2016.sql 
-
-`~/git/coordinated-entry$ find ./ -type f -name *.sql`
-./housing_inventory/housing_inventory_model.sql ./hmis-survey-api/survey_model.sql ./housing-matching/src/main/resources/models/housing-matching.sql
+* [Data Model Documentation](https://github.com/servinglynk/hslynk-open-source-docs/wiki/HSLynk-PostgreSQL-operational-database-mschema-locations-and-documentation)
 
 Tracking and Updates from Legacy Systems (via bulk upload XML/CSV and APIs](https://docs.google.com/presentation/d/16mozcRhOhfPFGtRca_V_z3EflTPs8686ZF0TI6q3scI/edit?usp=sharing)
 * [Entity Support to track anything as Linked Open Data (RDF/JSON-LD)](https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki/Apache-Marmotta-Deployment-Within-HSLynk)
