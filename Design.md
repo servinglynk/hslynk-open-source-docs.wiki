@@ -26,6 +26,8 @@
   * https://hslynk.com/hmis-api/db/2016/dbdocs/index.html
   * https://hslynk.com/hmis-api/db/2015/dbdocs/index.html
   * https://hslynk.com/hmis-api/db/2014/dbdocs/index.html
+  * https://hslynk.com/hmis-api/db/survey/dbdocs/index.html
+  * https://hslynk.com/hmis-api/db/housinginventory/dbdocs/index.html
 
 Also, you can directly view each schema:
 
