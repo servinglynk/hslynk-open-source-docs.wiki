@@ -13,5 +13,16 @@ Entity Relational Diagram (ERD) files and docs can be found here:
 
 ## Global Schemas
 
-## Survey and CES Schemas
+## Survey and Housing Match CES Schemas
 
+* https://hslynk.com/hmis-api/db/survey/dbdocs/index.html
+
+* https://hslynk.com/hmis-api/db/housinginventory/dbdocs/index.html
+
+Also, you can directly view each schema using the following technique:
+
+`~/git/hslynk-open-source$ find ./ -type f -name *.sql`
+./hmis-model-v2014/HMISModel_v2014.sql ./hmis-model-v2014/HMISModel_stagv2014.sql ./hmis-notification-core/notificationdb.sql ./hmis-model-v2017/HMISModel_v2017.sql ./hmis-base-model/HMISBase_Model.sql ./hmis-base-model/SSN_DOB_Encryption.sql ./hmis-base-model/MasterData.sql ./hmis-base-model/Client_Consent.sql ./hmis-model-v2015/HMISModel_stagv2015.sql ./hmis-model-v2015/HMISModel_v2015.sql ./hmis-model-v2016/HMISModel_v2016.sql 
+
+`~/git/coordinated-entry$ find ./ -type f -name *.sql`
+./housing_inventory/housing_inventory_model.sql ./hmis-survey-api/survey_model.sql ./housing-matching/src/main/resources/models/housing-matching.sql
