@@ -1,4 +1,5 @@
-![HSLynk logo](https://about.hslynk.com/@@site-logo/hslynk.png)**Welcome to the HSLynk Open Source Data Warehouse wiki!** ![](https://licensebuttons.net/l/by-sa/3.0/88x31.png)
+![HSLynk logo](https://about.hslynk.com/@@site-logo/hslynk.png)
+**Welcome to the HSLynk Open Source Data Warehouse wiki!** ![](https://licensebuttons.net/l/by-sa/3.0/88x31.png)
 
 [![Join the chat at https://gitter.im/hslynk/Lobby](https://badges.gitter.im/hslynk/Lobby.svg)](https://gitter.im/hslynk/Lobby?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
 
