@@ -9,9 +9,10 @@ https://www.cloudera.com/downloads/connectors/impala/odbc/2-6-0.html
 
 I've seen better performance when connecting to impala.
 
-After you've successfully installed the driver you need to select "Cloudera Hadoop" for the data source.
+After you've successfully installed the driver you need to select "Cloudera Hadoop" for the data source and it should take you to the screen below.
 
 ![](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/hadoop/hadoopconnect.png)
+
 Once you select "Cloudera Hadoop" option you would get a screen like above where you can provide the type, authentication, transport, username and password.
 
 You should be able to connect once you specify all the information above.
