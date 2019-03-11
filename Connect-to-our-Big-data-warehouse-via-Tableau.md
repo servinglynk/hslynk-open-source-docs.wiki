@@ -17,5 +17,7 @@ Once you select "Cloudera Hadoop" option you would get a screen like above where
 
 You should be able to connect once you specify all the information above.
 
+PS: We'll provide you the server, username and password via a secure channel.
+
 
 
