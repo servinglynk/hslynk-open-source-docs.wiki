@@ -1,4 +1,5 @@
-The very essential thing you need to do when connecting to Hslynk big data warehouse via Tableua is making sure you have the correct driver installed.
+The very essential thing you need to do when connecting to the HSLynk big data warehouse via Tableau is making sure you have the correct driver installed.
+
 We're on Cloudera version 5.10 and you can get the correct version of the drivers from cloudera's website.
 
 Driver for Hive.
