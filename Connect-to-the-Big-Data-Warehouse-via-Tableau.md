@@ -8,7 +8,7 @@ https://www.cloudera.com/downloads/connectors/hive/odbc/2-5-12.html
 Driver for Impala.
 https://www.cloudera.com/downloads/connectors/impala/odbc/2-6-0.html
 
-I've seen better performance when connecting to impala.
+We've seen better performance when connecting to Impala.
 
 After you've successfully installed the driver you need to select "Cloudera Hadoop" for the data source and it should take you to the screen below.
 
