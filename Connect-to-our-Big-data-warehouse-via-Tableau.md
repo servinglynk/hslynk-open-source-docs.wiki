@@ -1,6 +1,6 @@
 The very essential thing you need to do when connecting to the HSLynk big data warehouse via Tableau is making sure you have the correct driver installed.
 
-We're on Cloudera version 5.10 and you can get the correct version of the drivers from cloudera's website.
+We're on Cloudera version 5.10 and you can get the correct version of the drivers from Cloudera's website.
 
 Driver for Hive.
 https://www.cloudera.com/downloads/connectors/hive/odbc/2-5-12.html
