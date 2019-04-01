@@ -14,6 +14,7 @@ When a call is made to HMIS API from a trusted app, HMIS Authorization intercept
 Once the trusted app access is determined, the next level of access control is at the profile level. When the call is made to the HMIS API from an authorized trusted app, Authorization interceptor will determine with the Profile that the user belongs to, has access to the specific API for which request is made. If the Profile doesn't have access, the interceptor will proceed with next check (Permission sets) before rejecting the user's request.
 ### 3. Permission sets (User level access)
 Access to specific API can be determined based on Profile and then based on the permission sets assigned to the user. If the Profile does not have access to specific API, Authorization interceptor looks at the permission sets for the user to see if the API is granted access for the user. If there is no permission sets that are assigned to the user that provides the access to that API to the user, the request / call will be rejected.
+[Permissions Spreadsheet](https://docs.google.com/spreadsheets/d/1CT2rRItjzAiO7_KPI-rY3qCTMpoRwErNL8nXlRxanRk/edit?usp=sharing)
 
 ### 4. Role level access 
 In HMIS role level access is used to provide access at Record / entity rules. While profiles / permission sets deals with object level access (via POST / GET / DELETE / PUT API) - Record level access can be set up using roles.  A set of records (for instance enrollments) can be shared from organization to another organization (to a specific role using Sharing Rule API).
