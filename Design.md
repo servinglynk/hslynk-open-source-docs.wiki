@@ -7,7 +7,7 @@
   * [2 Factor Authorization User Documentation](https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki/Two-Factor-Authentication)
   * [HMIS Bulk Upload Design](https://github.com/servinglynk/open-hmis-data-warehouse/wiki/Bulk-Uploader-Design)
     * [Newer File Storage Design](https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki/Upload-micro-service-design)
-  * [User Authorization and Access Control Design](https://github.com/servinglynk/open-hmis-data-warehouse/wiki/User-Authorization-and-Access-control-in-HMIS)
+  * [User Authorization and Access Control Design](https://github.com/servinglynk/open-hmis-data-warehouse/wiki/User-Authorization-and-Access-control-in-HSLynk)
     * [Developer Onboarding Process](https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki/Developer-Onboarding-Process)
 * [Microservices Approach](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/Micro-Services-Approach)
   * [Communication between layers (Factory Approach) explanation and dialog ](https://github.com/servinglynk/hslynk-open-source-docs/wiki/Communication-between-layers---Factory-Approach)
