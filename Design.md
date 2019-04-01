@@ -11,7 +11,7 @@
     * [Developer Onboarding Process](https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki/Developer-Onboarding-Process)
 * [Microservices Approach](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/Micro-Services-Approach)
   * [Communication between layers (Factory Approach) explanation and dialog ](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/Communication-between-layers-(Factory-Approach))
-  * [Diagram of difference between Factory approach and only having dependency injection](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/Communication-between-Layers-(Factory-Approach) Design)
+  * [Diagram of difference between factory approach and only having dependency injection](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/Communication-between-Layers--Factory-Approach Design)
   * [Detailed microservice design notes](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/HMIS-Detailed-Design-Notes)
   * [Notification Service Design Diagram](https://raw.githubusercontent.com/servinglynk/hmis-lynk-open-source-docs/master/doc/WikiContent/Notification_Service.png)
   * [Message Queue for Notifications Discussion](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/Design-consideration-to-use-MQ-for-Notifications-and-Reporting-Request.)
