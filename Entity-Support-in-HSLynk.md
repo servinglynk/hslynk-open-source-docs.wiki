@@ -5,6 +5,8 @@ HSLynk will support tracking data on definable general concepts and things, as w
 
 ![](https://docs.google.com/drawings/d/1ZEN7y8_PzExmby_nJKqztTJHwHtNkS36YKnBHbxazyw/pub?w=1269&h=2975)
 
+Client code example here: https://github.com/hserv/entity-tracking/wiki/How-to-Use-Linked-Data-Platform-APIs-(LDP)-in-Apache-Marmotta
+
 # Requirements
 
 * ability to associate clients with an entity, retroactively as well.  Perhaps we could have functionality where one of the counts is converted from just a number to a link to a real client record with identifiers.
