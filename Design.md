@@ -22,6 +22,5 @@
  * [Reporting Security](https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki/Hadoop-Cloudera-Kerberos-Documentation)
 * [Release of Information - Upload Strategy](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/HMIS-release-of-information:-upload-strategy)
 * [Data Model Documentation](https://github.com/servinglynk/hslynk-open-source-docs/wiki/HSLynk-PostgreSQL-operational-database-schema-locations-and-documentation)
-
-Tracking and Updates from Legacy Systems (via bulk upload XML/CSV and APIs](https://docs.google.com/presentation/d/16mozcRhOhfPFGtRca_V_z3EflTPs8686ZF0TI6q3scI/edit?usp=sharing)
+* [Tracking and Updates from Legacy Systems (via bulk upload XML/CSV and APIs](https://docs.google.com/presentation/d/16mozcRhOhfPFGtRca_V_z3EflTPs8686ZF0TI6q3scI/edit?usp=sharing)
 * [Entity Support to track anything as Linked Open Data (RDF/JSON-LD)](https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki/Apache-Marmotta-Deployment-Within-HSLynk)
