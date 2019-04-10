@@ -12,6 +12,7 @@ Entity Relational Diagram (ERD) files and docs can be found here:
 * https://api.hslynk.com/db/2014/dbdocs/index.html source DDL file: https://github.com/servinglynk/hslynk-open-source/blob/master/hmis-model-v2014/HMISModel_v2014.sql
 
 ## Global Schemas
+* to be added soon (issue [#590](https://github.com/servinglynk/hslynk-open-source-docs/issues/590))
 
 ## Survey and Housing Match CES Schemas
 
