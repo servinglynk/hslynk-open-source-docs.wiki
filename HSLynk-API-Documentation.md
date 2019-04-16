@@ -1,4 +1,4 @@
- * See our [new API site](https://hmislynk.com/hmis-api/index.html).  Links to specific APIs within it are below.
+ * See our [new API site](https://api.hslynk.com).
 
 # HMIS API Docs
  * [**HUD HMIS XML and CSV bulk file upload**](https://hslynk.com/hmis-api/index.html?urls.primaryName=Bulk%20Upload%20Api) | [**github**](https://github.com/hmis-api/hmis-bulk-api)
