@@ -26,7 +26,7 @@ The Data Warehouse stores and shares out client and project data using the APIs.
   * [HMIS 2017 Mapping to Previous Versions](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/2017-HMIS-Data-Standards/2017_mapping.xlsx)
   * [HMIS June 2017 (v1) Glossary](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/2017-HMIS-Data-Standards/HMIS-Standard-Reporting-Terminology-Glossary_June_2017.pdf)
   * [Mapping 2016->2017](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/2017-HMIS-Data-Standards/2017_mapping.xlsx)
-  * [HMIS XML 6.1.2 / 2017]()
+  * [HMIS XML 6.1.2 / 2017](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/2017-HMIS-Data-Standards/HUD_HMIS_XML_v6.1.2.xsd)
   * [HMIS CSV 6.11 / 2017](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/2017-HMIS-Data-Standards/HMISCSVSpecifications6_11.docx)
   * [HMIS CSV 6.12 / 2017](https://github.com/servinglynk/hslynk-open-source-docs/blob/19f5362f214231d32e79295759e4837961343a2c/doc/WikiContent/2017-HMIS-Data-Standards/HMIS_CSV_Specifications.pdf)
 * 2016(v5) HMIS Data Standards
