@@ -15,7 +15,7 @@ The Data Warehouse stores and shares out client and project data using the APIs.
 * handy table of all formats/versions of HMIS: https://github.com/hmis-interop/logical-model/wiki/HMIS-Data-Standard-Versions
 * a [detailed spreadsheet](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/DS+mapping+document.ods) of all the data element changes throughout all the years.  Check out the "master" tab.
 * 2020 (May 2019 v1.1) HMIS Data Standards
-* [HMIS Data Dictionary / 2020 (HMIS Data Standard 2020-v1.1)]()
+* [HMIS Data Dictionary / 2020 (HMIS Data Standard 2020-v1.1)](https://github.com/servinglynk/hslynk-open-source-docs/blob/master/doc/WikiContent/2020-HMIS-Data-Standards/2020_HMIS_Data_Dictionary.docx)
   * [HMIS 2020 Mapping to Previous Versions]()
   * [HMIS 2020 Glossary]()
   * [Mapping 2017->2020]()
