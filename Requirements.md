@@ -1,6 +1,6 @@
 
-#  Data Warehouse Requirements
-The Data Warehouse stores and shares out client and project data using the APIs.  The Data Mart is a subproject of the overall Data Warehouse project, whereby the client and project data are published in a deidentified/obfuscated fashion, so client confidentiality is not compromised.
+#  HSLynk Requirements
+HSLynk stores and shares out client and project data using the APIs.  The Data Warehouse is a subproject of the overall HSLynk project, whereby the client and project data are published in a deidentified/obfuscated fashion, so client confidentiality is not compromised.
 
 ## [Overall System Requirements](https://docs.google.com/spreadsheets/d/1UEtWNQEhKeNQNpiK0jfLKH4FRFKsuT8pgKUO1ZenmPQ/edit?usp=sharing) 
 
