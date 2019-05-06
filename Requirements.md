@@ -1,4 +1,10 @@
-__TOC__
+Overall System Requirements
+HMIS Requirements
+Reporting Requirements
+Coordinated Entry System (CES) Service Requirements
+General Human Services Requirements
+HIPAA Compliance
+
 
 HSLynk stores and shares out client and project data using the APIs.  The Data Warehouse is a subproject of the overall HSLynk project, whereby the client and project data are published in a deidentified/obfuscated fashion, so client confidentiality is not compromised.
 
@@ -10,7 +16,7 @@ HSLynk stores and shares out client and project data using the APIs.  The Data W
   * [code site](https://kenai.com/projects/openempi/sources/source-repository/content/trunk/openempi/core/src/main/java/org/openhie/openempi/matching/fellegisunter/ProbabilisticMatchingService.java?rev=150) 
 * [Use of Big Data](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/Big-Data-within-the-Open-HMIS-Data-Warehouse-Project)
 
-## [HSLynk APIs](https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki/HSLynk-API-Documentation)
+## [HSLynk APIs](https://api.hslynk.com)
 
 ### HMIS Requirements
 * handy table of all formats/versions of HMIS: https://github.com/hmis-interop/logical-model/wiki/HMIS-Data-Standard-Versions
@@ -18,7 +24,7 @@ HSLynk stores and shares out client and project data using the APIs.  The Data W
 #### 2020 (May 2019 v1.1) HMIS Data Standards
   * [HMIS Data Dictionary / 2020 (HMIS Data Standard 2020-v1.1)](https://github.com/servinglynk/hslynk-open-source-docs/blob/master/doc/WikiContent/2020-HMIS-Data-Standards/2020_HMIS_Data_Dictionary.docx)
   * [HMIS 2020 Mapping to Previous Versions]()
-  * [HMIS 2020 Glossary]()
+  * [HMIS 2020 Glossary]()General Human Services RequirementsGeneral Human Services RequirementsGeneral Human Services Requirements
   * [Mapping 2017->2020]()
   * [HMIS CSV 7.x? / 2020]()
   * [HMIS XML 7.x? / 2020]()
