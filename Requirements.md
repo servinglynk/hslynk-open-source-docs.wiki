@@ -1,7 +1,8 @@
 [Overall System Requirements](https://github.com/servinglynk/hslynk-open-source-docs/wiki/Requirements#overall-system-requirements)
 
 [HMIS Requirements](#hmis-requirements)
-Reporting Requirements
+
+[Reporting Requirements](#reporting-requirements)
 Coordinated Entry System (CES) Service Requirements
 General Human Services Requirements
 HIPAA Compliance
