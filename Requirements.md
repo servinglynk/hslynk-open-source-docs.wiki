@@ -1,13 +1,9 @@
-[Overall System Requirements](https://github.com/servinglynk/hslynk-open-source-docs/wiki/Requirements#overall-system-requirements)
-
-[HMIS Requirements](#hmis-requirements)
-
-[Reporting Requirements](#reporting-requirements)
-
-[Coordinated Housing Entry System (CES) Requirements](#coordinated-entry-system-ces-service-requirements)
-
-[General Human Services Requirements](#general-human-services-requirements)
-
+Table of Contents
+[Overall System Requirements](https://github.com/servinglynk/hslynk-open-source-docs/wiki/Requirements#overall-system-requirements)  
+[HMIS Requirements](#hmis-requirements)  
+[Reporting Requirements](#reporting-requirements)  
+[Coordinated Housing Entry System (CES) Requirements](#coordinated-entry-system-ces-service-requirements)  
+[General Human Services Requirements](#general-human-services-requirements)  
 [HIPAA Compliance](#hipaa-compliance)
 
 
