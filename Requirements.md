@@ -1,6 +1,6 @@
 [Overall System Requirements](https://github.com/servinglynk/hslynk-open-source-docs/wiki/Requirements#overall-system-requirements)
 
-HMIS Requirements
+[HMIS Requirements](#hmis-requirements)
 Reporting Requirements
 Coordinated Entry System (CES) Service Requirements
 General Human Services Requirements
