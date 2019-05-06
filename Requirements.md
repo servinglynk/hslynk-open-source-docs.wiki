@@ -3,9 +3,12 @@
 [HMIS Requirements](#hmis-requirements)
 
 [Reporting Requirements](#reporting-requirements)
-Coordinated Entry System (CES) Service Requirements
-General Human Services Requirements
-HIPAA Compliance
+
+[Coordinated Housing Entry System (CES) Requirements](#coordinated-entry-system-ces-service-requirements)
+
+[General Human Services Requirements](#general-human-services-requirements)
+
+[HIPAA Compliance](#hipaa-compliance)
 
 
 HSLynk stores and shares out client and project data using the APIs.  The Data Warehouse is a subproject of the overall HSLynk project, whereby the client and project data are published in a deidentified/obfuscated fashion, so client confidentiality is not compromised.
