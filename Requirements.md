@@ -12,17 +12,17 @@ The Data Warehouse stores and shares out client and project data using the APIs.
 
 ## [HSLynk APIs](https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki/HSLynk-API-Documentation)
 
-## HMIS Requirements
+### HMIS Requirements
 * handy table of all formats/versions of HMIS: https://github.com/hmis-interop/logical-model/wiki/HMIS-Data-Standard-Versions
 * a [detailed spreadsheet](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/DS+mapping+document.ods) of all the data element changes throughout all the years.  Check out the "master" tab.
-### 2020 (May 2019 v1.1) HMIS Data Standards
+#### 2020 (May 2019 v1.1) HMIS Data Standards
   * [HMIS Data Dictionary / 2020 (HMIS Data Standard 2020-v1.1)](https://github.com/servinglynk/hslynk-open-source-docs/blob/master/doc/WikiContent/2020-HMIS-Data-Standards/2020_HMIS_Data_Dictionary.docx)
   * [HMIS 2020 Mapping to Previous Versions]()
   * [HMIS 2020 Glossary]()
   * [Mapping 2017->2020]()
   * [HMIS CSV 7.x? / 2020]()
   * [HMIS XML 7.x? / 2020]()
-### 2017(2017-v1.3) HMIS Data Standards
+#### 2017(2017-v1.3) HMIS Data Standards
   * [HMIS Data Dictionary / 2017 (HMIS Data Standard 2017-v1.3)](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/2017-HMIS-Data-Standards/HMIS-Data-Dictionary-v1.3-2018-03.pdf)
   * [HMIS 2017 Mapping to Previous Versions](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/2017-HMIS-Data-Standards/2017_mapping.xlsx)
   * [HMIS June 2017 (v1) Glossary](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/2017-HMIS-Data-Standards/HMIS-Standard-Reporting-Terminology-Glossary_June_2017.pdf)
@@ -30,20 +30,20 @@ The Data Warehouse stores and shares out client and project data using the APIs.
   * [HMIS XML 6.1.2 / 2017](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/2017-HMIS-Data-Standards/HUD_HMIS_XML_v6.1.2.xsd)
   * [HMIS CSV 6.11 / 2017](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/2017-HMIS-Data-Standards/HMISCSVSpecifications6_11.docx)
   * [HMIS CSV 6.12 / 2017](https://github.com/servinglynk/hslynk-open-source-docs/blob/19f5362f214231d32e79295759e4837961343a2c/doc/WikiContent/2017-HMIS-Data-Standards/HMIS_CSV_Specifications.pdf)
-### 2016(v5) HMIS Data Standards
+#### 2016(v5) HMIS Data Standards
   * [HMIS Data Dictionary / 2016 (HMIS Data Standard v5.1, XML v5.1 (there is no 5.0 XML))](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/2016-HMIS-Data-Standards/HMIS-Data-Dictionary-2016.pdf)
   * [HMIS Logical Model / 2016](https://github.com/hmis-interop/logical-model/blob/v5.1.1/doc/logical_model_diagram.png)
   * [HMIS CSV 5.1 / 2016](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/2016-HMIS-Data-Standards/HMIS_CSV_Specifications_5_1.pdf)
   * [HMIS CSV 5.0 / 2016](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/2016-HMIS-Data-Standards/HMISCSVSpecifications5_0.docx)
   * [Mapping 2015->2016](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/2016-HMIS-Data-Standards/DS%20mapping%20document%20Version%205%2020160602.xlsx)
-### 2015(v3) HMIS Data Standards
+#### 2015(v3) HMIS Data Standards
   * [HMIS Logical Model / 2015](https://github.com/hmis-interop/logical-model/blob/v4.1.0/doc/logical_model_diagram.pdf)
   * [HMIS XSD 4.1 / 2015](https://github.com/hmis-interop/xml/blob/v4.1-latest/src/HUD_HMIS.xsd)
   * [HMIS CSV 4.1 / 2015](https://github.com/servinglynk/hslynk-open-source-docs/blob/master/doc/WikiContent/2015-HMIS-Data-Standards/HMISCSVSpecifications4_1.pdf)
   * [HMIS Data Dictionary/ Sept. 1, 2015 HMIS Data Standard 2014 v3.1, XML 4.1](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/HMIS%2BData%2BDictionary%2B9%2B2015.pdf)
   * [Logical Model 2014->2015 changes](https://github.com/hmis-interop/logical-model/blob/master/doc/change_lists/logical_model_changes_2014-2015.txt)
   * [Mapping 2014->2015](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/2015-HMIS-Data-Standards/Mapping%20to%20Version%203%202015%2007%2031.docx)
-### 2014(v2) HMIS Data Standards
+#### 2014(v2) HMIS Data Standards
   * [HMIS Logical Model / 2014](https://github.com/hmis-interop/logical-model/blob/v4.0.0/doc/logical_model_diagram.png)
   * [HMIS Data Dictionary / May 2014 (HMIS Data Standard 2014 v1, XML v 4.0](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/HMIS%2BData%2BDictionary%2BPOSTED%2B5%2B1%2B2014%2B_May%2B1%2B2014_.pdf)
   * [HMIS XSD 4.0 / 2014](https://github.com/hmis-interop/xml/blob/v4.0-latest/src/HUD_HMIS_Instance.xml)
