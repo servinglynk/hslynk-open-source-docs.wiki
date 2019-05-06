@@ -63,11 +63,11 @@ HSLynk stores and shares out client and project data using the APIs.  The Data W
   * [archived 5.1 glossary](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/2016-HMIS-Data-Standards/HMIS-Standard-Reporting-Terminology-Glossary_v5.1.pdf)
   * [archived version v5.1 Dec., 2016](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/140f7648715cb1176cafcd196020067377988f0c/doc/WikiContent/HMIS-Standard-Reporting-Terminology-Glossary.pdf)
 
-### Reporting Requirements
+#### HMIS Reporting Requirements
     
-#### Critical HUD Reports
+##### Critical HUD Reports
 
-##### APR Report
+###### APR Report
   * CoC APR and ESG CAPER Report 
     * [report programming specs](https://github.com/servinglynk/hslynk-open-source-docs/blob/master/doc/WikiContent/2017-HMIS-Data-Standards/CoC_APR_and%20_ESG_CAPER_HMIS-Programming-Specifications.pdf), v1.4 updated August, 2018
       * to be submitted via the new Sage HMIS Reporting Repository in CSV beginning April 1, 2017)
@@ -76,21 +76,21 @@ HSLynk stores and shares out client and project data using the APIs.  The Data W
   * [APR Test Data](https://github.com/servinglynk/hslynk-open-source-docs/blob/master/doc/WikiContent/2017-HMIS-Data-Standards/HMIS_Test_Kit_Data/Hmis_test_kit.zip)
   * [Definition of Chronic Homelessness](https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki/Chronic-Homelessness-Calculation)
   
-##### AHAR LSA Report (expected released April 2018, due September 2018)
+###### AHAR LSA Report (expected released April 2018, due September 2018)
   * [AHAR LSA Report Requirements v1.0 April 2018](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/2017-HMIS-Data-Standards/AHAR_Report/LSA%20Specifications%20v1_0_20180417.pdf)
   * [AHAR LSA CSV Dictionary for Sept. 2018 to HUD](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/2017-HMIS-Data-Standards/AHAR_Report/LSA%20Dictionary_final_20180417_1_.xlsx) 
   * [AHAR LSA CSV Test Data, for LSA v1.0](https://github.com/servinglynk/hslynk-open-source-docs/blob/master/doc/WikiContent/2017-HMIS-Data-Standards/HMIS_Sample_Client_Data-Test_Kit.zip)
 * [AHAR LSA CSV Sample Report, for LSA v1.0](https://github.com/servinglynk/hslynk-open-source-docs/blob/master/doc/WikiContent/2017-HMIS-Data-Standards/AHAR_Report/Sample_AHAR_Report.zip)
 
-##### AHAR HIC and AHAR PIT Reports (new 2018 release in draft version now; expected release March 2018, due September 2018)
+###### AHAR HIC and AHAR PIT Reports (new 2018 release in draft version now; expected release March 2018, due September 2018)
   * [PIT and APR alignment/overlap doc, released in January 2016](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/PIT-Data-Collection.pdf)
   * [HIC and PIT Guidance, March 2015](https://www.hudexchange.info/resource/4453/2015-hic-and-pit-data-submission-guidance/)
   * [Housing Inventory Chart(HIC) and Point In Time (PIT) Survey Requirements](https://www.google.com/url?q=https%3A%2F%2Fwww.hudexchange.info%2Fresources%2Fdocuments%2FNotice-CPD-14-014-2015-HIC-PIT-Data-Collection-Notice.pdf&sa=D&sntz=1&usg=AFQjCNFuReOPS1_kQFTx-MRZiRMjGa5A8w)  Received 3/9/2015 from HUD: "PIT and HIC counts have guidance, but HUD does not anticipate releasing programming specifications on those as there is no requirement to generate them from the HMIS."
   
-##### [SSVF Export VA Data Guide](https://www.va.gov/HOMELESS/ssvf/docs/VA_Data_Guide_FY2015_September_2014.pdf)
+###### [SSVF Export VA Data Guide](https://www.va.gov/HOMELESS/ssvf/docs/VA_Data_Guide_FY2015_September_2014.pdf)
 
 
-#### Other Reports
+##### Other Reports
     
 1. [Runaway and Homeless Youth - Performance Progress Report (RHYMIS PPR)](http://www.acf.hhs.gov/programs/fysb/resource/rhy-ppr)  Received 3/3/2015: "From a conversation this morning with Javier, communities are still waiting on the requirements from HUD/FYSB. RHYMIS reporting won't be done until October 2015. Family and Youth Services Bureau will start testing this summer and have the requirements and hopefully report ready for October."  November 4, 2015 update.  This is a CSV export format that uses hashing.  Details are [here](https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki/RHY-Export-Format).
 1. Bed Inventory Tracking see [Google Requirements Doc](https://docs.google.com/a/ejahn.net/document/d/1uo-Lb753ChwSrwX9RPKC_TZaa5HBMoAiIks2PUZ1UBs/edit#heading=h.ddn5w8x102q1) on this topic
