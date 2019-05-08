@@ -21,7 +21,7 @@ See our HSLynk specific usage docs for LDP: https://github.com/hserv/entity-trac
 
 The support of LD in HSLynk will need the implementation of a control module called the Marmotta Access Layer (MAL) to receive client requests, verify authorization from the HSLynk Access Layer (HAL), and return (if authorized by the HAL) the requested resources of the LDP server to the client. For instance, Apache Marmotta is the LD server used. The interaction of HSLynk and the new LD components are illustrated in the following figure.
 
-![architecture](http://i67.tinypic.com/2nqyycg.png)
+![Marmotta High Level Architecture](https://github.com/servinglynk/hslynk-open-source-docs/blob/master/doc/WikiContent/Marmotta_High_Level_Architecture.png)
 
 In general, the Marmotta Access Layer's function could be described as follows:
 - MAL receives a client LDPR request with an OAuth2 token.  The token was obtained by the client earlier directly from the HAL (using https://app.swaggerhub.com/apis/hslynk/hmis-authorization_service/1.0.0#/default/GET_authorize ).
