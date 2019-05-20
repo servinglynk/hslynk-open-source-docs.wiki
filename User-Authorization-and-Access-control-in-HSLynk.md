@@ -2,9 +2,12 @@
 ![](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/HMIS_Authorization.png)
 
 ### Introduction to Access Control.
-Access control in HSLynk is determined at various layers / levels. As access to data (entities) is controlled via APIs, access to HMIS data is determined based on the access to the APIs.
+Access control in HSLynk is determined at various layers/levels. Access to HMIS data is determined based on the access to the APIs.
+
+To summarize, one have to be calling HSLynk APIs from a "Trusted App" which has an approval process; not just from any app.  A Profile determines all the APIs that a user can access and a Role determines the extent of data that the user can access.  We have standard set of Profiles like "Customer Admin Profile", "Case Manager Profile" etc., and we can add more Profiles as customers need them.  Permission Sets are for temporary, fine-grained user access to certain specific APIs , if the user's Profile access is not sufficient.
 
 ### Access is determined at the following levels.
+
 ### 1. Trusted App (client to HSLynk APIs) 
 Any application (Mobile of app or web application or a stand alone app) that access HMIS APIs is called a Trusted App. Each Trusted app should be registered with HMIS system (go through an approval process) before it can access any of the HMIS APIs.
 
