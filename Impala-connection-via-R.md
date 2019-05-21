@@ -10,7 +10,7 @@ drv <- odbc::odbc()
 impala <- src_impala(
   drv = drv,
   driver = "/opt/cloudera/impalaodbc/lib/universal/libclouderaimpalaodbc.dylib", # driver url.
-  host = "impala-internal.hmislynk.com",
+  host = "HOST",
   port = 21050,
   database = "db",
   uid = "usename",
