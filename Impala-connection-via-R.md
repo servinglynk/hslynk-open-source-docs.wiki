@@ -1,5 +1,10 @@
-To connect to the HSLynk Big Data Warehouse with R or R Studio, etc., the best way is using Impala (as opposed to Hive).
+To connect to the HSLynk Big Data Warehouse with R, R Studio, etc., the best way is using Impala (as opposed to Hive).
 
+First, you need to install the correct driver for Impala, onto your system. 
+ Windows, Mac, and Linux are supported by Cloudera. 
+ See https://www.cloudera.com/documentation/other/connectors/impala-odbc/2-5-13/Cloudera-ODBC-Driver-for-Impala-Install-Guide-2-5-13.pdf
+
+You also need credentials and the correct database ID to connect to (contact HSLynk Support).  Trying to connect to database="default" will not work, and you'll get an authentication error from the driver.
 
 Here's a sample program to connect to Impala from R via Implyr .
 
