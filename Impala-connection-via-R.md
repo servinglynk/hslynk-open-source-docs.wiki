@@ -1,7 +1,10 @@
-Here's a sample program to connect to imapla from R via implyr .
+To connect to the HSLynk Big Data Warehouse with R or R Studio, etc., the best way is using Impala (as opposed to Hive).
 
 
-Sample Code:
+Here's a sample program to connect to Impala from R via Implyr .
+
+
+Sample Code (for Mac):
 ``` r
 library(odbc)
 library(implyr)
