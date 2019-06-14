@@ -33,3 +33,5 @@ client_tbl <- tbl(impala, sql("SELECT dedup_client_id FROM client"))
 client_tbl
 ```
 
+Once you're connected, check out all the dplyr commands you can use:
+https://dplyr.tidyverse.org/
