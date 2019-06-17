@@ -71,7 +71,7 @@ HSLynk stores and shares out client and project data using the APIs.  The Data W
     * [2018 v1.4 report programming specs](https://github.com/servinglynk/hslynk-open-source-docs/blob/master/doc/WikiContent/2017-HMIS-Data-Standards/2018_v1.4_CoC_APR_and%20_ESG_CAPER_HMIS-Programming-Specifications.pdf), v1.4 updated August, 2018
       * to be submitted via the new Sage HMIS Reporting Repository in CSV beginning April 1, 2017)
       * sage demo site: https://demo.sagehmis.info/
-    * [2017 v1.3 updated August, 2017)]()
+    * [2018 v1.3 updated April, 2018)](https://github.com/servinglynk/hslynk-open-source-docs/blob/master/doc/WikiContent/2018-HMIS-Data-Standards/HUD%20APR%20_%20CAPER%20%20Programming%20Specifications%202018%2004%2027v1.3.docx)
   * [APR Test Data](https://github.com/servinglynk/hslynk-open-source-docs/blob/master/doc/WikiContent/2017-HMIS-Data-Standards/HMIS_Test_Kit_Data/Hmis_test_kit.zip)
   * [Definition of Chronic Homelessness](https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki/Chronic-Homelessness-Calculation)
   
