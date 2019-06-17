@@ -6,9 +6,9 @@ First, you need to install the correct driver for Impala, onto your system.
 
 You also need credentials and the correct database ID to connect to (contact HSLynk Support).  Trying to connect to database="default" will not work, and you'll get an authentication error from the driver.
 
-Lastly, for tools like RStudio which don't offer Secure Sockets connections, built into the software, you need to connect over a VPN.  We recommend OpenVPN.  Contact HSLynk Support for assistance setting that up.
+Lastly, for tools like RStudio which don't currently offer Secure Sockets connections, built into the software, you need to connect over a VPN.  We recommend OpenVPN.  Contact HSLynk Support for assistance setting that up.
 
-Here's a sample program to connect to Impala from R via Implyr .
+Here's a sample program to connect to Impala from R via Implyr (make sure you are doing this through your VPN).
 
 
 Sample Code (for Mac):
