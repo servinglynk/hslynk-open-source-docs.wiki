@@ -68,10 +68,10 @@ HSLynk stores and shares out client and project data using the APIs.  The Data W
 ###### APR Report
   * CoC APR and ESG CAPER Report 
     * [2020 v1.5 report programming specs](https://github.com/servinglynk/hslynk-open-source-docs/blob/master/doc/WikiContent/2020-HMIS-Data-Standards/FY%202020%20HMIS%20Data%20Dictionary%202019%2005%2002%20Highlight.docx)
-    * [v1.4 report programming specs](https://github.com/servinglynk/hslynk-open-source-docs/blob/master/doc/WikiContent/2017-HMIS-Data-Standards/CoC_APR_and%20_ESG_CAPER_HMIS-Programming-Specifications.pdf), v1.4 updated August, 2018
+    * [2018 v1.4 report programming specs](https://github.com/servinglynk/hslynk-open-source-docs/blob/master/doc/WikiContent/2017-HMIS-Data-Standards/2018_v1.4_CoC_APR_and%20_ESG_CAPER_HMIS-Programming-Specifications.pdf), v1.4 updated August, 2018
       * to be submitted via the new Sage HMIS Reporting Repository in CSV beginning April 1, 2017)
       * sage demo site: https://demo.sagehmis.info/
-    * (older versions of spec: updated August, 2017)](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/2017-HMIS-Data-Standards/CoC_APR_and%20_ESG_CAPER_HMIS-Programming-Specifications.pdf)
+    * [2017 v1.3 updated August, 2017)]()
   * [APR Test Data](https://github.com/servinglynk/hslynk-open-source-docs/blob/master/doc/WikiContent/2017-HMIS-Data-Standards/HMIS_Test_Kit_Data/Hmis_test_kit.zip)
   * [Definition of Chronic Homelessness](https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki/Chronic-Homelessness-Calculation)
   
