@@ -25,7 +25,6 @@ HSLynk stores and shares out client and project data using the APIs.  The Data W
   * [HMIS Data Dictionary / 2020 (HMIS Data Standard 2020-v1.1)](https://github.com/servinglynk/hslynk-open-source-docs/blob/master/doc/WikiContent/2020-HMIS-Data-Standards/2020_HMIS_Data_Dictionary.docx)
   * [Mapping 2017->2020](https://github.com/servinglynk/hslynk-open-source-docs/blob/master/doc/WikiContent/2020-HMIS-Data-Standards/Mapping_2017_to_2020.xlsm)
   * [HMIS CSV 7.x? / 2020](https://github.com/servinglynk/hslynk-open-source-docs/blob/master/doc/WikiContent/2020-HMIS-Data-Standards/HMIS_CSV_Specifications_FY2020_20190502.docx)
-  * [2020 APR Report](https://github.com/servinglynk/hslynk-open-source-docs/blob/master/doc/WikiContent/2020-HMIS-Data-Standards/FY%202020%20HMIS%20Data%20Dictionary%202019%2005%2002%20Highlight.docx)
   * HMIS XML 7.x? / 2020 - _Coming soon!_
   * HMIS 2020 Glossary
 #### 2017(2017-v1.3) HMIS Data Standards
@@ -68,7 +67,8 @@ HSLynk stores and shares out client and project data using the APIs.  The Data W
 
 ###### APR Report
   * CoC APR and ESG CAPER Report 
-    * [report programming specs](https://github.com/servinglynk/hslynk-open-source-docs/blob/master/doc/WikiContent/2017-HMIS-Data-Standards/CoC_APR_and%20_ESG_CAPER_HMIS-Programming-Specifications.pdf), v1.4 updated August, 2018
+    * [2020 v1.5 report programming specs](https://github.com/servinglynk/hslynk-open-source-docs/blob/master/doc/WikiContent/2020-HMIS-Data-Standards/FY%202020%20HMIS%20Data%20Dictionary%202019%2005%2002%20Highlight.docx)
+    * [v1.4 report programming specs](https://github.com/servinglynk/hslynk-open-source-docs/blob/master/doc/WikiContent/2017-HMIS-Data-Standards/CoC_APR_and%20_ESG_CAPER_HMIS-Programming-Specifications.pdf), v1.4 updated August, 2018
       * to be submitted via the new Sage HMIS Reporting Repository in CSV beginning April 1, 2017)
       * sage demo site: https://demo.sagehmis.info/
     * (older versions of spec: updated August, 2017)](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/2017-HMIS-Data-Standards/CoC_APR_and%20_ESG_CAPER_HMIS-Programming-Specifications.pdf)
