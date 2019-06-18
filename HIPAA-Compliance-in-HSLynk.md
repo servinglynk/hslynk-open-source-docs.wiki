@@ -8,3 +8,4 @@ Architecture of our HIPAA-driven security-related components:
 
 Other steps:
 -send us your BAAs for review/signature
+-review our data policies: https://about.hslynk.com/policies
