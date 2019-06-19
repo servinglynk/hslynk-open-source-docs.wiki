@@ -1,6 +1,6 @@
 Architecture of our HIPAA-driven security-related components:
 
-* VPCs for production and development
+* separate VPCs for production and development with with separate subnets 
 * Bastion host
 * Encryption at rest of S3, Big Data, and relational data stores
 * Encryption of data in motion - SSH, TLS, tokenized APIs, Trusted Apps
