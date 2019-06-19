@@ -4,8 +4,9 @@ Architecture of our HIPAA-driven security-related components:
 * Bastion host
 * Encryption at rest of S3, Big Data, and relational data stores
 * Encryption of data in motion - SSH, TLS, tokenized APIs, Trusted Apps
+* Identity and access control by role
 
 
 Other steps:
--send us your BAAs for review/signature
--review our data policies: https://about.hslynk.com/policies
+* send us your BAAs for review/signature
+* review our data policies: https://about.hslynk.com/policies
