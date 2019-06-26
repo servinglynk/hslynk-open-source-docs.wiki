@@ -23,7 +23,7 @@ impala <- src_impala(
   host = "HOST",
   port = 21050,
   database = "db",
-  uid = "usename",
+  uid = "username",
   pwd = "password",
   UseSasl=1,
   AuthMech=3
@@ -32,6 +32,9 @@ src_tbls(impala)
 client_tbl <- tbl(impala, sql("SELECT dedup_client_id FROM client"))
 client_tbl
 ```
+Note: for Windows instead of src_tbls(), it may be necessary to do:
+```dbGetQuery(impala, 'show tables')``` to show all the tables of a given database.
+
 
 Once you're connected, check out all the dplyr commands you can use:
 https://dplyr.tidyverse.org/
