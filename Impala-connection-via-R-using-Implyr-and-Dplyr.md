@@ -1,40 +1,60 @@
+## Before attempting to connect, please be sure you have the following:
+
+1. [Install R](https://www.r-project.org/). (If it is already installed, be sure it is updated.)
+2. [Install R Studio](https://www.rstudio.com/products/rstudio/download/). (If it is already installed, be sure it is updated.)
+3. Get credentials and database ID for the database you will be using from HSLynk Support.
+4. Get credentials to your VPN connection from HSLynk Support.
+
+## How to Set Up your Connection
+
 To connect to the HSLynk Big Data Warehouse with R, RStudio, etc., the best way is using Impala (as opposed to Hive).
 
-First, you need to install the correct driver for Impala, onto your system. 
- Windows, Mac, and Linux are supported by Cloudera. 
- See https://www.cloudera.com/documentation/other/connectors/impala-odbc/2-5-13/Cloudera-ODBC-Driver-for-Impala-Install-Guide-2-5-13.pdf
+First, you need to install the correct Cloudera driver for Impala. Cloudera supports Windows, Mac, and Linux. See the documentation [here](https://www.cloudera.com/documentation/other/connectors/impala-odbc/2-5-13/Cloudera-ODBC-Driver-for-Impala-Install-Guide-2-5-13.pdf).
 
-You also need credentials and the correct database ID to connect to (contact HSLynk Support).  Trying to connect to database="default" will not work, and you'll get an authentication error from the driver.
+You also need credentials and the correct database ID to connect to (contact HSLynk Support). Trying to connect to database="default" will not work; you'll get an authentication error from the driver.
 
-Lastly, for tools like RStudio which don't currently offer Secure Sockets connections, built into the software, you need to connect over a VPN.  We recommend OpenVPN.  Contact HSLynk Support for assistance setting that up.
+Lastly, RStudio doesn't currently offer Secure Sockets connections in its free build, so you need to connect over a VPN. We recommend [OpenVPN](https://openvpn.net/community-downloads/). You will need credentials from the HSLynk team for this as well.
 
-Here's a sample program to connect to Impala from R via Implyr (make sure you are doing this through your VPN).
+Here's a sample program to connect to Impala from R via Implyr.
 
+Sample Code:
 
-Sample Code (for Mac):
 ``` r
+# if you don't already have these packages installed, please run:
+# install.package(odbc)
+# install.package(implyr)
+# install.package(dplyr)
+
 library(odbc)
 library(implyr)
 library(dplyr)
-drv <- odbc::odbc()
+
 impala <- src_impala(
-  drv = drv,
-  driver = "/opt/cloudera/impalaodbc/lib/universal/libclouderaimpalaodbc.dylib", # driver url.
+  drv = odbc::odbc(),
+  driver = "[directory or reference to driver]", # this will depend on your 
+  # operating system and setup. if you need help, please ask on the Slack channel
   host = "HOST",
   port = 21050,
-  database = "db",
-  uid = "username",
-  pwd = "password",
+  database = "[get this from HSLynk Support]",
+  uid = "[get this from HSLynk Support]",
+  pwd = "[get this from HSLynk Support]",
   UseSasl=1,
   AuthMech=3
 )
-src_tbls(impala)
-client_tbl <- tbl(impala, sql("SELECT dedup_client_id FROM client"))
-client_tbl
+
+tables <- dbGetQuery(impala, "show tables")
+
+client <- data.frame(tbl(impala, "client"))
+enrollment <- data.frame(tbl(impala, "enrollment"))
+exit <- data.frame(tbl(impala, "exit"))
+moveindate <- data.frame(tbl(impala, "moveindate"))
+project <- data.frame(tbl(impala, "project"))
+
+# some sample code, pulling all clients where ethnicity is Latino.
+client %>% 
+  select(id, active, date_created, ethnicity, ethnicity_desc) %>%
+  filter(ethnicity == 1) %>% 
+  View()
 ```
-Note: for Windows instead of src_tbls(), it may be necessary to do:
-```dbGetQuery(impala, 'show tables')``` to show all the tables of a given database.
 
-
-Once you're connected, check out all the dplyr commands you can use:
-https://dplyr.tidyverse.org/
+Once you're connected, check out all the dplyr commands you can use: https://dplyr.tidyverse.org/
