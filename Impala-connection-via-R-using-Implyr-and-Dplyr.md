@@ -2,8 +2,8 @@
 
 1. [Install R](https://www.r-project.org/). (If it is already installed, be sure it is updated.)
 2. [Install R Studio](https://www.rstudio.com/products/rstudio/download/). (If it is already installed, be sure it is updated.)
-3. Get credentials and database ID for the database you will be using from HSLynk Support.
-4. Get credentials to your VPN connection from HSLynk Support.
+3. Get credentials and database ID for the database you will be using from HSLynk Support and install the Cloudera driver for Impala (see below).
+4. Get credentials to your VPN connection from HSLynk Support and install OpenVPN (see below).
 
 ## How to Set Up your Connection
 
