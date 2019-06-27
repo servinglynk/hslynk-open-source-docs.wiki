@@ -98,7 +98,6 @@ HSLynk stores and shares out client and project data using the APIs.  The Data W
 1. Bed Inventory Tracking see [Google Requirements Doc](https://docs.google.com/a/ejahn.net/document/d/1uo-Lb753ChwSrwX9RPKC_TZaa5HBMoAiIks2PUZ1UBs/edit#heading=h.ddn5w8x102q1) on this topic
 1. [System Performance Report](https://www.hudexchange.info/resource/4483/system-performance-measures-tools/)
    * [Report Specs](https://github.com/servinglynk/hslynk-open-source-docs/blob/master/doc/WikiContent/2018-HMIS-Data-Standards/Performance%20Measures%20Programming%20Specifications%202018%2012%2006.docx)
-   * [Table Shells](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/HUD_Report_Specs/System-Performance-Measures-Table-Shells.pdf)
    * [Explanatory Videos of the 7 Measures](https://www.hudexchange.info/trainings/system-performance-measures/)
 1. [Length of Time Homeless Report - Suggested Report for Community Management](https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki/HUD's-Suggested-Length-Of-Time-Homeless-Report-(2017))
 1. [HHS PATH Report](https://www.hudexchange.info/resource/5212/final-hmis-programming-specifications-path-annual-report/HHS_PATH_Report//HMIS-Programming-Specifications-PATH-Annual-Report.pdf)
