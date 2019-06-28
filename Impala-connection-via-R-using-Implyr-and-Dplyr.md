@@ -49,6 +49,8 @@ tables <- dbGetQuery(impala, "show tables")
 View(tables)
 ```
 
+![](https://github.com/servinglynk/hslynk-open-source-docs/blob/master/doc/WikiContent/implyr/tables.png)
+
 ### Creating dataframes from the database
 
 ```
@@ -59,6 +61,8 @@ moveindate <- data.frame(tbl(impala, "moveindate"))
 project <- data.frame(tbl(impala, "project"))
 ```
 
+![](https://github.com/servinglynk/hslynk-open-source-docs/blob/master/doc/WikiContent/implyr/dplyrdataframes.png)
+
 ### Sample code
 
 ```
@@ -68,5 +72,7 @@ client %>%
   filter(ethnicity == 1) %>% 
   View()
 ```
+
+![](https://github.com/servinglynk/hslynk-open-source-docs/blob/master/doc/WikiContent/implyr/dplyrsamplecode.png)
 
 Once you're connected, check out all the dplyr commands you can use: https://dplyr.tidyverse.org/
