@@ -2,7 +2,7 @@
 
 **Welcome to the HSLynk Open Source Data Warehouse wiki!** 
 
-![https://creativecommons.org/licenses/by-sa/3.0/](https://licensebuttons.net/l/by-sa/3.0/88x31.png)
+[<img src="https://licensebuttons.net/l/by-sa/3.0/88x31.png">](https://creativecommons.org/licenses/by-sa/3.0/)
 
 [![Join the chat at https://gitter.im/hslynk/Lobby](https://badges.gitter.im/hslynk/Lobby.svg)](https://gitter.im/hslynk/Lobby?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
 
