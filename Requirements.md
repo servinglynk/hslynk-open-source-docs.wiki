@@ -61,6 +61,7 @@ HSLynk stores and shares out client and project data using the APIs.  The Data W
   * [archived 2017 v1 glossary](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/2017-HMIS-Data-Standards/HMIS-Standard-Reporting-Terminology-Glossary_June_2017.pdf)
   * [archived 5.1 glossary](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/2016-HMIS-Data-Standards/HMIS-Standard-Reporting-Terminology-Glossary_v5.1.pdf)
   * [archived version v5.1 Dec., 2016](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/140f7648715cb1176cafcd196020067377988f0c/doc/WikiContent/HMIS-Standard-Reporting-Terminology-Glossary.pdf)
+  * [On-the-fly Version Mapping Utility](https://github.com/servinglynk/hslynk-open-source-docs/wiki/Feature:-on-the-fly-HMIS-version-mapping)
 
 #### HMIS Reporting Requirements
     
