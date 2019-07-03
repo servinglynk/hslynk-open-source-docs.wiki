@@ -1,4 +1,4 @@
-![HSLynk logo](https://about.hslynk.com/@@site-logo/hslynk.png)
+[<img src="https://about.hslynk.com/@@site-logo/hslynk.png">](https://hslynk.com)
 
 **Welcome to the HSLynk Open Source Data Warehouse wiki!** 
 
