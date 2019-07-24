@@ -1,8 +1,6 @@
 ---
-title: "APR Unit Testing"
 author: "Genelle Denzin"
 date: "7/23/2019"
-output: html_document
 ---
 
 ```{r setup, include=FALSE}
