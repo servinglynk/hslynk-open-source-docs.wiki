@@ -3,11 +3,6 @@ author: "Genelle Denzin"
 date: "7/23/2019"
 ---
 
-```{r setup, include=FALSE}
-knitr::opts_chunk$set(echo = FALSE)
-library(gt)
-```
-
 ## Q5 Report Validations
 
 ```{r q5}
