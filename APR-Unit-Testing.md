@@ -4,9 +4,12 @@ date: "7/23/2019"
 ---
 
 ## Q5 Report Validations
-
+| Question # | Question Text |
+|--- | --- |
 |5.1 | Total number of persons served |
 |5.2 | Number of adults (age 18 or over) |
+
+
 q5.3 <- "Number of children (under age 18)"
 q5.4 <- "Number of persons with unknown age"
 q5.5 <- "Number of leavers"
