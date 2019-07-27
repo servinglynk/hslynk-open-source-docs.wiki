@@ -61,7 +61,7 @@ pander(Q5)
 ```
 
 
-## Q6 
+## Q6 Report Validations
 
 ```{r q6}
 Q6a.2b <- "Name (3.01) Client DKR"
@@ -197,7 +197,7 @@ pander(Q6)
 ```
 
 
-## Q7 
+## Q7 Report Validations
 
 ```{r q7}
 
@@ -206,7 +206,7 @@ pander(Q6)
 ```
 
 
-## Q8 
+## Q8 Report Validations
 
 ```{r q8}
 
@@ -215,7 +215,7 @@ pander(Q6)
 ```
 
 
-## Q9 
+## Q9 Report Validations
 
 ```{r q9}
 
@@ -224,7 +224,7 @@ pander(Q6)
 ```
 
 
-## Q10 
+## Q10 Report Validations
 
 ```{r q10}
 
@@ -233,7 +233,7 @@ pander(Q6)
 ```
 
 
-## Q11 
+## Q11 Report Validations
 
 ```{r q11}
 
@@ -242,7 +242,7 @@ pander(Q6)
 ```
 
 
-## Q12 
+## Q12 Report Validations
 
 ```{r q12}
 
@@ -251,7 +251,7 @@ pander(Q6)
 ```
 
 
-## Q13 
+## Q13 Report Validations
 
 ```{r q13}
 
@@ -260,7 +260,7 @@ pander(Q6)
 ```
 
 
-## Q14 
+## Q14 Report Validations
 
 ```{r q14}
 
@@ -269,7 +269,7 @@ pander(Q6)
 ```
 
 
-## Q15 
+## Q15 Report Validations
 
 ```{r q15}
 
@@ -278,7 +278,7 @@ pander(Q6)
 ```
 
 
-## Q16 
+## Q16 Report Validations
 
 ```{r q16}
 
@@ -287,7 +287,7 @@ pander(Q6)
 ```
 
 
-## Q17 
+## Q17 Report Validations
 
 ```{r q17}
 
@@ -296,7 +296,7 @@ pander(Q6)
 ```
 
 
-## Q18 
+## Q18 Report Validations
 
 ```{r q18}
 
@@ -305,7 +305,7 @@ pander(Q6)
 ```
 
 
-## Q19
+## Q19 Report Validations
 
 ```{r q19}
 
@@ -314,7 +314,7 @@ pander(Q6)
 ```
 
 
-## Q20 
+## Q20 Report Validations
 
 ```{r q20}
 
@@ -323,7 +323,7 @@ pander(Q6)
 ```
 
 
-## Q21 
+## Q21 Report Validations
 
 ```{r q21}
 
