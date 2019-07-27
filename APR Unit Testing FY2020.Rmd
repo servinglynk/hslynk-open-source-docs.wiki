@@ -254,7 +254,7 @@ Q7b.5f <- "October Individuals in HHs of Unknown Type"
 
 Q7 <- as.data.frame(c(
   paste(Q7a.2b, "+", Q7a.3b, "+", Q7a.4b, "+", Q7a.5b, "=", Q7a.6b),
-  paste(Q7a.6b, ">=", q7a.7b),
+  paste(Q7a.6b, ">=", Q7a.7b),
   paste(Q7b.2c, "+", Q7b.2d, "+", Q7b.2e, "+", Q7b.2f, "=", Q7b.2b),
   paste(Q7b.3c, "+", Q7b.3d, "+", Q7b.3e, "+", Q7b.3f, "=", Q7b.3b),
   paste(Q7b.4c, "+", Q7b.4d, "+", Q7b.4e, "+", Q7b.4f, "=", Q7b.4b),
