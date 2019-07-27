@@ -181,9 +181,9 @@ Q6 <- as.data.frame(
     paste(Q6c.3b, "/", q5.1, "=", Q6c.3c),
     paste(Q6c.4b, "/", q5.1, "=", Q6c.4c),
     paste(Q6c.5b, "/", q5.1, "=", Q6c.5c),
-    paste(Q6d.2e, "+", Q6d.2f, "+", Q6d.2g, "/", Q6d.2b, "=", Q6d.2h),
-    paste(Q6d.3c, "+", Q6d.3d, "+", Q6d.3e, "+", Q6d.3f, "+", Q6d.3g, "/", Q6d.3b, "=", Q6d.3h),
-    paste(Q6d.4c, "+", Q6d.4d, "+", Q6d.4e, "+", Q6d.4f, "+", Q6d.4g, "/", Q6d.4b, "=", Q6d.4h),
+    paste0("(", Q6d.2e, " + ", Q6d.2f, " + ", Q6d.2g, ") / ", Q6d.2b, " = ", Q6d.2h),
+    paste0("(", Q6d.3c, " + ", Q6d.3d, " + ", Q6d.3e, " + ", Q6d.3f, " + ", Q6d.3g, ") / ", Q6d.3b, " = ", Q6d.3h),
+    paste0("(", Q6d.4c, " + ", Q6d.4d, " + ", Q6d.4e, " + ", Q6d.4f, " + ", Q6d.4g, ") / ", Q6d.4b, " = ", Q6d.4h),
     paste(Q6d.2b, "+", Q6d.3b, "+", Q6d.4b, "=", Q6d.5b),
     paste(Q6e.2c, "+", Q6e.3c, "+", Q6e.4c, "+", Q6e.5c, "+", Q6e.6c, "=", q5.6),
     paste(Q6f.2c, "/", Q6f.2b, "=", Q6f.2d),
@@ -201,7 +201,52 @@ pander(Q6)
 
 ```{r q7}
 
+Q7a.2b <- "Adults Total"
+Q7a.3b <- "Children Total"
+Q7a.4b <- "Client DKR Total"
+Q7a.5b <- "Data not Collected Total"
+Q7a.6b <- "Total"
+Q7a.7b <- "PSH & RRH: Total Served Who Moved Into Housing"
+Q7a.2c <- "Adults Without Children"
+Q7a.4c <- "Client DKR Without Children"
+Q7a.5c <- "Client Data Not Collected Without Children"
+Q7a.6c <- "Total Without Children"
+Q7a.7c <- "PSH & RRH: Total Served Who Moved Into Housing Without Children"
+Q7a.2d <- "Adults in HHs with Children and Adults"
+Q7a.3d <- "Children in HHs with Children and Adults"
+Q7a.4d <- "Client DKR in HHs with Children and Adults"
+Q7a.5d <- "Data Not Collected in HHs with Children and Adults"
+Q7a.6d <- "Total in HHs with Children and Adults"
+Q7a.7d <- "PSH & RRH: Total Served Who Moved Into Housing in HHs with Children and Adults"
+Q7a.3e <- "Children in HHs with Only Children"
+Q7a.4e <- "Client DKR in HHs with Only Children"
+Q7a.5e <- "Data Not Collected in HHs with Only Children"
+Q7a.6e <- "Total in HHs with Only Children"
+Q7a.7e <- "PSH & RRH: Total Served Who Moved Into Housing in HHs with Only Children"
+Q7a.2f <- "Adults with Unknown HH Type"
+Q7a.3f <- "Children with Unknown HH Type"
+Q7a.4f <- "Client DKR with Unknown HH Type"
+Q7a.5f <- "Data Not Collected with Unknown HH Type"
+Q7a.6f <- "Total with Unknown HH Type"
+Q7a.7f <- "PSH & RRH: Total Served Who Moved Into Housing with Unknown HH Type"
 
+Q7 <- as.data.frame(c(
+  paste(Q7a.2b, "+", Q7a.3b, "+", Q7a.4b, "+", Q7a.5b, "=", Q7a.6b),
+  paste(Q7a.6b, ">=", q7a.7b)
+))
+
+Q7b.2b <- "Total Households"
+Q7b.2c <- "Households Without Children"
+Q7b.2d <- "Households with Children and Adults"
+Q7b.2e <- "Households with Only Children"
+Q7b.2f <- "Households of Unknown Type"
+Q7b.3b <- "PSH & RRH: Households Who Moved Into Housing"
+Q7b.3c <- "PSH & RRH: Households Without Children Who Moved Into Housing"
+Q7b.3d <- "PSH & RRH: Households With Children and Adults Who Moved Into Housing"
+Q7b.3e <- "PSH & RRH: Households With Only Children Who Moved Into Housing"
+Q7b.3f <- "PSH & RRH: Households of Unknown Type Who Moved Into Housing"
+
+pander(Q7)
 
 ```
 
