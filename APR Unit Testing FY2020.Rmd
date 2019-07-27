@@ -15,6 +15,8 @@ library(pander)
 
 ```{r q5}
 
+q4.2e <- "Project Type (2.02.6)"
+
 q5.1 <- "Total number of persons served"
 q5.2 <- "Number of adults (age 18 or over)"
 q5.3 <- "Number of children (under age 18)"
@@ -165,12 +167,12 @@ Q6 <- as.data.frame(
     paste(Q6a.5b, "+", Q6a.5c, "=", Q6a.5e),
     paste(Q6a.6b, "+", Q6a.6c, "=", Q6a.6e),
     paste(Q6a.7b, "+", Q6a.7c, "=", Q6a.7e),
-    paste0("(", Q6a.2b, " + ", Q6a.2c, " + ", Q6a.2d, ") / ", Q6a.2e, " = ", Q6a.2f),
-    paste0("(", Q6a.3b, " + ", Q6a.3c, "+", Q6a.3d, ") / ", Q6a.3e, " = ", Q6a.3f),
-    paste0("(", Q6a.4b, " + ", Q6a.4c, "+", Q6a.4d, ") / ", Q6a.4e, " = ", Q6a.4f),
-    paste0("(", Q6a.5b, " + ", Q6a.5c, ") / ", Q6a.5e, " = ", Q6a.5f),
-    paste0("(", Q6a.6b, " + ", Q6a.6c, ") / ", Q6a.6e, " = ", Q6a.6f),
-    paste0("(", Q6a.7b, " + ", Q6a.7c, ") / ", Q6a.7e, " = ", Q6a.7f),
+    paste0("(", Q6a.2b, " + ", Q6a.2c, " + ", Q6a.2d, ") / ", q5.1, " = ", Q6a.2f),
+    paste0("(", Q6a.3b, " + ", Q6a.3c, "+", Q6a.3d, ") / ", q5.1, " = ", Q6a.3f),
+    paste0("(", Q6a.4b, " + ", Q6a.4c, "+", Q6a.4d, ") / ", q5.1, " = ", Q6a.4f),
+    paste0("(", Q6a.5b, " + ", Q6a.5c, ") / ", q5.1, " = ", Q6a.5f),
+    paste0("(", Q6a.6b, " + ", Q6a.6c, ") / ", q5.1, " = ", Q6a.6f),
+    paste0("(", Q6a.7b, " + ", Q6a.7c, ") / ", q5.1, " = ", Q6a.7f),
     paste(Q6b.2b, "/", q5.1, "=", Q6b.2c),
     paste(Q6b.3b, "/", q5.1, "=", Q6b.3c),
     paste(Q6b.4b, "/", q5.1, "=", Q6b.4c),
@@ -229,21 +231,35 @@ Q7a.5f <- "Data Not Collected with Unknown HH Type"
 Q7a.6f <- "Total with Unknown HH Type"
 Q7a.7f <- "PSH & RRH: Total Served Who Moved Into Housing with Unknown HH Type"
 
+Q7b.2b <- "January Total"
+Q7b.2c <- "January Individuals in HHs Without Children"
+Q7b.2d <- "January Individuals in HHs With Children and Adults"
+Q7b.2e <- "January Individuals in HHs With Only Children"
+Q7b.2f <- "January Individuals in HHs of Unknown Type"
+Q7b.3b <- "April Total"
+Q7b.3c <- "April Individuals in HHs Without Children"
+Q7b.3d <- "April Individuals in HHs With Children and Adults"
+Q7b.3e <- "April Individuals in HHs With Only Children"
+Q7b.3f <- "April Individuals in HHs of Unknown Type"
+Q7b.4b <- "July Total"
+Q7b.4c <- "July Individuals in HHs Without Children"
+Q7b.4d <- "July Individuals in HHs With Children and Adults"
+Q7b.4e <- "July Individuals in HHs With Only Children"
+Q7b.4f <- "July Individuals in HHs of Unknown Type"
+Q7b.5b <- "October Total"
+Q7b.5c <- "October Individuals in HHs Without Children"
+Q7b.5d <- "October Individuals in HHs With Children and Adults"
+Q7b.5e <- "October Individuals in HHs With Only Children"
+Q7b.5f <- "October Individuals in HHs of Unknown Type"
+
 Q7 <- as.data.frame(c(
   paste(Q7a.2b, "+", Q7a.3b, "+", Q7a.4b, "+", Q7a.5b, "=", Q7a.6b),
-  paste(Q7a.6b, ">=", q7a.7b)
+  paste(Q7a.6b, ">=", q7a.7b),
+  paste(Q7b.2c, "+", Q7b.2d, "+", Q7b.2e, "+", Q7b.2f, "=", Q7b.2b),
+  paste(Q7b.3c, "+", Q7b.3d, "+", Q7b.3e, "+", Q7b.3f, "=", Q7b.3b),
+  paste(Q7b.4c, "+", Q7b.4d, "+", Q7b.4e, "+", Q7b.4f, "=", Q7b.4b),
+  paste(Q7b.5c, "+", Q7b.5d, "+", Q7b.5e, "+", Q7b.5f, "=", Q7b.5b)
 ))
-
-Q7b.2b <- "Total Households"
-Q7b.2c <- "Households Without Children"
-Q7b.2d <- "Households with Children and Adults"
-Q7b.2e <- "Households with Only Children"
-Q7b.2f <- "Households of Unknown Type"
-Q7b.3b <- "PSH & RRH: Households Who Moved Into Housing"
-Q7b.3c <- "PSH & RRH: Households Without Children Who Moved Into Housing"
-Q7b.3d <- "PSH & RRH: Households With Children and Adults Who Moved Into Housing"
-Q7b.3e <- "PSH & RRH: Households With Only Children Who Moved Into Housing"
-Q7b.3f <- "PSH & RRH: Households of Unknown Type Who Moved Into Housing"
 
 pander(Q7)
 
@@ -254,7 +270,48 @@ pander(Q7)
 
 ```{r q8}
 
+Q8a.2b <- "Total Households"
+Q8a.2c <- "Households Without Children"
+Q8a.2d <- "Households with Children and Adults"
+Q8a.2e <- "Households with Only Children"
+Q8a.2f <- "Households of Unknown Type"
+Q8a.3b <- "PSH & RRH: Households Who Moved Into Housing"
+Q8a.3c <- "PSH & RRH: Households Without Children Who Moved Into Housing"
+Q8a.3d <- "PSH & RRH: Households With Children and Adults Who Moved Into Housing"
+Q8a.3e <- "PSH & RRH: Households With Only Children Who Moved Into Housing"
+Q8a.3f <- "PSH & RRH: Households of Unknown Type Who Moved Into Housing"
 
+Q8b.2b <- "January Total"
+Q8b.2c <- "January HHs Without Children"
+Q8b.2d <- "January HHs With Children and Adults"
+Q8b.2e <- "January HHs With Only Children"
+Q8b.2f <- "January HHs of Unknown Type"
+Q8b.3b <- "April Total"
+Q8b.3c <- "April HHs Without Children"
+Q8b.3d <- "April HHs With Children and Adults"
+Q8b.3e <- "April HHs With Only Children"
+Q8b.3f <- "April HHs of Unknown Type"
+Q8b.4b <- "July Total"
+Q8b.4c <- "July HHs Without Children"
+Q8b.4d <- "July HHs With Children and Adults"
+Q8b.4e <- "July HHs With Only Children"
+Q8b.4f <- "July HHs of Unknown Type"
+Q8b.5b <- "October Total"
+Q8b.5c <- "October HHs Without Children"
+Q8b.5d <- "October HHs With Children and Adults"
+Q8b.5e <- "October HHs With Only Children"
+Q8b.5f <- "October HHs of Unknown Type"
+
+Q8 <- as.data.frame(c(
+  paste(Q8a.2c, "+", Q8a.2d, "+", Q8a.2e, "+", Q8a.2f, "=", Q8a.2b),
+  paste(Q8a.3c, "+", Q8a.3d, "+", Q8a.3e, "+", Q8a.3f, "=", Q8a.3b),
+  paste(Q8b.2c, "+", Q8b.2d, "+", Q8b.2e, "+", Q8b.2f, "=", Q8b.2b),
+  paste(Q8b.3c, "+", Q8b.3d, "+", Q8b.3e, "+", Q8b.3f, "=", Q8b.3b),
+  paste(Q8b.4c, "+", Q8b.4d, "+", Q8b.4e, "+", Q8b.4f, "=", Q8b.4b),
+  paste(Q8b.5c, "+", Q8b.5d, "+", Q8b.5e, "+", Q8b.5f, "=", Q8b.5b)
+))
+
+pander(Q8)
 
 ```
 
