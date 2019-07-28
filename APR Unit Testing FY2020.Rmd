@@ -56,7 +56,7 @@ Q5 <- as.data.frame(
   )
 )
 
-colnames(Q5) <- "Q5"
+colnames(Q5) <- "Q5: Report Validations Table"
 
 pander(Q5)
 
@@ -191,7 +191,7 @@ Q6 <- as.data.frame(
     paste(Q6f.3c, "/", Q6f.3b, "=", Q6f.3d)
     ))
 
-colnames(Q6) <- "Q6"
+colnames(Q6) <- "Q6: Data Quality"
 
 pander(Q6)
 
@@ -261,7 +261,7 @@ Q7 <- as.data.frame(c(
   paste(Q7b.5c, "+", Q7b.5d, "+", Q7b.5e, "+", Q7b.5f, "=", Q7b.5b)
 ))
 
-colnames(Q7) <- "Q7"
+colnames(Q7) <- "Q7: Persons Served"
 
 pander(Q7)
 
@@ -313,8 +313,7 @@ Q8 <- as.data.frame(c(
   paste(Q8b.5c, "+", Q8b.5d, "+", Q8b.5e, "+", Q8b.5f, "=", Q8b.5b)
 ))
 
-colnames(Q8) <- "Q8"
-
+colnames(Q8) <- "Q8: Households Served"
 
 pander(Q8)
 
@@ -325,6 +324,9 @@ pander(Q8)
 
 ```{r q9}
 
+# colnames(Q9) <- "Q9: Persons Contacted/Engaged"
+# 
+# pander(Q9)
 
 
 ```
@@ -334,7 +336,9 @@ pander(Q8)
 
 ```{r q10}
 
-
+# colnames(Q10) <- "Q10: Gender"
+# 
+# pander(Q10)
 
 ```
 
@@ -343,7 +347,9 @@ pander(Q8)
 
 ```{r q11}
 
-
+# colnames(Q11) <- "Q11: Age"
+# 
+# pander(Q11)
 
 ```
 
@@ -352,7 +358,9 @@ pander(Q8)
 
 ```{r q12}
 
-
+# colnames(Q12) <- "Q12: Race/Ethnicity"
+# 
+# pander(Q12)
 
 ```
 
@@ -361,7 +369,9 @@ pander(Q8)
 
 ```{r q13}
 
-
+# colnames(Q13) <- "Q13: Disabilities"
+# 
+# pander(Q13)
 
 ```
 
@@ -370,7 +380,9 @@ pander(Q8)
 
 ```{r q14}
 
-
+# colnames(Q14) <- "Q14: Domestic Violence"
+# 
+# pander(Q14)
 
 ```
 
@@ -379,7 +391,9 @@ pander(Q8)
 
 ```{r q15}
 
-
+# colnames(Q15) <- "Q15: Living Situation"
+# 
+# pander(Q15)
 
 ```
 
@@ -388,7 +402,9 @@ pander(Q8)
 
 ```{r q16}
 
-
+# colnames(Q16) <- "Q16: Income Ranges"
+# 
+# pander(Q16)
 
 ```
 
@@ -397,7 +413,9 @@ pander(Q8)
 
 ```{r q17}
 
-
+# colnames(Q17) <- "Q17: Income Sources"
+# 
+# pander(Q17)
 
 ```
 
@@ -406,7 +424,9 @@ pander(Q8)
 
 ```{r q18}
 
-
+# colnames(Q18) <- "Q18: Income Categories"
+# 
+# pander(Q18)
 
 ```
 
@@ -415,7 +435,9 @@ pander(Q8)
 
 ```{r q19}
 
-
+# colnames(Q19) <- "Q19: Income Change"
+# 
+# pander(Q19)
 
 ```
 
@@ -424,7 +446,9 @@ pander(Q8)
 
 ```{r q20}
 
-
+# colnames(Q20) <- "Q20: Non-Cash Benefits"
+# 
+# pander(Q20)
 
 ```
 
@@ -433,10 +457,72 @@ pander(Q8)
 
 ```{r q21}
 
-
+# colnames(Q21) <- "Q21: Health Insurance"
+# 
+# pander(Q21)
 
 ```
 
+
+## Q22 Report Validations
+
+```{r q22}
+
+# colnames(Q22) <- "Q22: Length of Stay"
+# 
+# pander(Q22)
+
+```
+
+## Q23 Report Validations
+
+```{r q23}
+
+# colnames(Q23) <- "Q23: Destinations"
+# 
+# pander(Q23)
+
+```
+
+## Q24 Report Validations
+
+```{r q24}
+
+# colnames(Q24) <- "Q24: Prevention Housing Assessment at Exit"
+# 
+# pander(Q24)
+
+```
+
+## Q25 Report Validations
+
+```{r q25}
+
+# colnames(Q25) <- "Q25: Veterans"
+# 
+# pander(Q25)
+
+```
+
+## Q26 Report Validations
+
+```{r q26}
+
+# colnames(Q26) <- "Q26: Chronic"
+# 
+# pander(Q26)
+
+```
+
+## Q27 Report Validations
+
+```{r q27}
+
+# colnames(Q27) <- "Q27: Youth"
+# 
+# pander(Q27)
+
+```
 
 
 

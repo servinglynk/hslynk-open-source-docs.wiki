@@ -7,7 +7,7 @@ Q5 Report Validations
 </colgroup>
 <thead>
 <tr class="header">
-<th style="text-align: center;">Q5</th>
+<th style="text-align: center;">Q5: Report Validations Table</th>
 </tr>
 </thead>
 <tbody>
@@ -74,7 +74,7 @@ Q6 Report Validations
 </colgroup>
 <thead>
 <tr class="header">
-<th style="text-align: center;">Q6</th>
+<th style="text-align: center;">Q6: Data Quality</th>
 </tr>
 </thead>
 <tbody>
@@ -174,7 +174,7 @@ Q7 Report Validations
 </colgroup>
 <thead>
 <tr class="header">
-<th style="text-align: center;">Q7</th>
+<th style="text-align: center;">Q7: Persons Served</th>
 </tr>
 </thead>
 <tbody>
@@ -208,7 +208,7 @@ Q8 Report Validations
 </colgroup>
 <thead>
 <tr class="header">
-<th style="text-align: center;">Q8</th>
+<th style="text-align: center;">Q8: Households Served</th>
 </tr>
 </thead>
 <tbody>
@@ -270,4 +270,22 @@ Q20 Report Validations
 ----------------------
 
 Q21 Report Validations
+----------------------
+
+Q22 Report Validations
+----------------------
+
+Q23 Report Validations
+----------------------
+
+Q24 Report Validations
+----------------------
+
+Q25 Report Validations
+----------------------
+
+Q26 Report Validations
+----------------------
+
+Q27 Report Validations
 ----------------------
