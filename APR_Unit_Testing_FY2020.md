@@ -174,7 +174,7 @@ Q7 Report Validations
 </colgroup>
 <thead>
 <tr class="header">
-<th style="text-align: center;">c(paste(Q7a.2b, “+”, Q7a.3b, “+”, Q7a.4b, “+”, Q7a.5b, “=”, Q7a.6b), paste(Q7a.6b, “&gt;=”, Q7a.7b), paste(Q7b.2c, “+”, Q7b.2d, “+”, Q7b.2e, “+”, Q7b.2f, “=”, Q7b.2b), paste(Q7b.3c, “+”, Q7b.3d, “+”, Q7b.3e, “+”, Q7b.3f, “=”, Q7b.3b), paste(Q7b.4c, “+”, Q7b.4d, “+”, Q7b.4e, “+”, Q7b.4f, “=”, Q7b.4b), paste(Q7b.5c, “+”, Q7b.5d, “+”, Q7b.5e, “+”, Q7b.5f, “=”, Q7b.5b))</th>
+<th style="text-align: center;">Q7</th>
 </tr>
 </thead>
 <tbody>
@@ -208,7 +208,7 @@ Q8 Report Validations
 </colgroup>
 <thead>
 <tr class="header">
-<th style="text-align: center;">c(paste(Q8a.2c, “+”, Q8a.2d, “+”, Q8a.2e, “+”, Q8a.2f, “=”, Q8a.2b), paste(Q8a.3c, “+”, Q8a.3d, “+”, Q8a.3e, “+”, Q8a.3f, “=”, Q8a.3b), paste(Q8b.2c, “+”, Q8b.2d, “+”, Q8b.2e, “+”, Q8b.2f, “=”, Q8b.2b), paste(Q8b.3c, “+”, Q8b.3d, “+”, Q8b.3e, “+”, Q8b.3f, “=”, Q8b.3b), paste(Q8b.4c, “+”, Q8b.4d, “+”, Q8b.4e, “+”, Q8b.4f, “=”, Q8b.4b), paste(Q8b.5c, “+”, Q8b.5d, “+”, Q8b.5e, “+”, Q8b.5f, “=”, Q8b.5b))</th>
+<th style="text-align: center;">Q8</th>
 </tr>
 </thead>
 <tbody>

@@ -261,6 +261,8 @@ Q7 <- as.data.frame(c(
   paste(Q7b.5c, "+", Q7b.5d, "+", Q7b.5e, "+", Q7b.5f, "=", Q7b.5b)
 ))
 
+colnames(Q7) <- "Q7"
+
 pander(Q7)
 
 ```
@@ -310,6 +312,9 @@ Q8 <- as.data.frame(c(
   paste(Q8b.4c, "+", Q8b.4d, "+", Q8b.4e, "+", Q8b.4f, "=", Q8b.4b),
   paste(Q8b.5c, "+", Q8b.5d, "+", Q8b.5e, "+", Q8b.5f, "=", Q8b.5b)
 ))
+
+colnames(Q8) <- "Q8"
+
 
 pander(Q8)
 
