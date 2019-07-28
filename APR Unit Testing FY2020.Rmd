@@ -56,14 +56,14 @@ Q5 <- as.data.frame(
   )
 )
 
-colnames(Q5) <- "Q5: Report Validations Table"
+colnames(Q5) <- "Validations"
 
 pander(Q5)
 
 ```
 
 
-## Q6 Report Validations
+## Q6 Data Quality
 
 ```{r q6}
 Q6a.2b <- "Name (3.01) Client DKR"
@@ -191,14 +191,14 @@ Q6 <- as.data.frame(
     paste(Q6f.3c, "/", Q6f.3b, "=", Q6f.3d)
     ))
 
-colnames(Q6) <- "Q6: Data Quality"
+colnames(Q6) <- "Validations"
 
 pander(Q6)
 
 ```
 
 
-## Q7 Report Validations
+## Q7 Persons Served
 
 ```{r q7}
 
@@ -261,14 +261,14 @@ Q7 <- as.data.frame(c(
   paste(Q7b.5c, "+", Q7b.5d, "+", Q7b.5e, "+", Q7b.5f, "=", Q7b.5b)
 ))
 
-colnames(Q7) <- "Q7: Persons Served"
+colnames(Q7) <- "Validations"
 
 pander(Q7)
 
 ```
 
 
-## Q8 Report Validations
+## Q8 Households Served
 
 ```{r q8}
 
@@ -313,18 +313,18 @@ Q8 <- as.data.frame(c(
   paste(Q8b.5c, "+", Q8b.5d, "+", Q8b.5e, "+", Q8b.5f, "=", Q8b.5b)
 ))
 
-colnames(Q8) <- "Q8: Households Served"
+colnames(Q8) <- "Validations"
 
 pander(Q8)
 
 ```
 
 
-## Q9 Report Validations
+## Q9 Persons Contacted/Engaged
 
 ```{r q9}
 
-# colnames(Q9) <- "Q9: Persons Contacted/Engaged"
+# colnames(Q9) <- "Validations"
 # 
 # pander(Q9)
 
@@ -332,193 +332,193 @@ pander(Q8)
 ```
 
 
-## Q10 Report Validations
+## Q10 Gender
 
 ```{r q10}
 
-# colnames(Q10) <- "Q10: Gender"
+# colnames(Q10) <- "Validations"
 # 
 # pander(Q10)
 
 ```
 
 
-## Q11 Report Validations
+## Q11 Age
 
 ```{r q11}
 
-# colnames(Q11) <- "Q11: Age"
+# colnames(Q11) <- "Validations"
 # 
 # pander(Q11)
 
 ```
 
 
-## Q12 Report Validations
+## Q12 Race/Ethnicity
 
 ```{r q12}
 
-# colnames(Q12) <- "Q12: Race/Ethnicity"
+# colnames(Q12) <- "Validations"
 # 
 # pander(Q12)
 
 ```
 
 
-## Q13 Report Validations
+## Q13 Disabilities
 
 ```{r q13}
 
-# colnames(Q13) <- "Q13: Disabilities"
+# colnames(Q13) <- "Validations"
 # 
 # pander(Q13)
 
 ```
 
 
-## Q14 Report Validations
+## Q14 Domestic Violence
 
 ```{r q14}
 
-# colnames(Q14) <- "Q14: Domestic Violence"
+# colnames(Q14) <- "Validations"
 # 
 # pander(Q14)
 
 ```
 
 
-## Q15 Report Validations
+## Q15 Living Situation
 
 ```{r q15}
 
-# colnames(Q15) <- "Q15: Living Situation"
+# colnames(Q15) <- "Validations"
 # 
 # pander(Q15)
 
 ```
 
 
-## Q16 Report Validations
+## Q16 Income Ranges
 
 ```{r q16}
 
-# colnames(Q16) <- "Q16: Income Ranges"
+# colnames(Q16) <- "Validations"
 # 
 # pander(Q16)
 
 ```
 
 
-## Q17 Report Validations
+## Q17 Income Sources
 
 ```{r q17}
 
-# colnames(Q17) <- "Q17: Income Sources"
+# colnames(Q17) <- "Validations"
 # 
 # pander(Q17)
 
 ```
 
 
-## Q18 Report Validations
+## Q18 Income Categories
 
 ```{r q18}
 
-# colnames(Q18) <- "Q18: Income Categories"
+# colnames(Q18) <- "Validations"
 # 
 # pander(Q18)
 
 ```
 
 
-## Q19 Report Validations
+## Q19 Income Change
 
 ```{r q19}
 
-# colnames(Q19) <- "Q19: Income Change"
+# colnames(Q19) <- "Validations"
 # 
 # pander(Q19)
 
 ```
 
 
-## Q20 Report Validations
+## Q20 Non-Cash Benefits
 
 ```{r q20}
 
-# colnames(Q20) <- "Q20: Non-Cash Benefits"
+# colnames(Q20) <- "Validations"
 # 
 # pander(Q20)
 
 ```
 
 
-## Q21 Report Validations
+## Q21 Health Insurance
 
 ```{r q21}
 
-# colnames(Q21) <- "Q21: Health Insurance"
+# colnames(Q21) <- "Validations"
 # 
 # pander(Q21)
 
 ```
 
 
-## Q22 Report Validations
+## Q22 Length of Stay
 
 ```{r q22}
 
-# colnames(Q22) <- "Q22: Length of Stay"
+# colnames(Q22) <- "Validations"
 # 
 # pander(Q22)
 
 ```
 
-## Q23 Report Validations
+## Q23 Destinations
 
 ```{r q23}
 
-# colnames(Q23) <- "Q23: Destinations"
+# colnames(Q23) <- "Validations"
 # 
 # pander(Q23)
 
 ```
 
-## Q24 Report Validations
+## Q24 Prevention Housing Assessment at Exit
 
 ```{r q24}
 
-# colnames(Q24) <- "Q24: Prevention Housing Assessment at Exit"
+# colnames(Q24) <- "Validations"
 # 
 # pander(Q24)
 
 ```
 
-## Q25 Report Validations
+## Q25 Veterans
 
 ```{r q25}
 
-# colnames(Q25) <- "Q25: Veterans"
+# colnames(Q25) <- "Validations"
 # 
 # pander(Q25)
 
 ```
 
-## Q26 Report Validations
+## Q26 Chronic
 
 ```{r q26}
 
-# colnames(Q26) <- "Q26: Chronic"
+# colnames(Q26) <- "Validations"
 # 
 # pander(Q26)
 
 ```
 
-## Q27 Report Validations
+## Q27 Youth
 
 ```{r q27}
 
-# colnames(Q27) <- "Q27: Youth"
+# colnames(Q27) <- "Validations"
 # 
 # pander(Q27)
 

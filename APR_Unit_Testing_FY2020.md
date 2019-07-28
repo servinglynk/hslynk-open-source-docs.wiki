@@ -7,7 +7,7 @@ Q5 Report Validations
 </colgroup>
 <thead>
 <tr class="header">
-<th style="text-align: center;">Q5: Report Validations Table</th>
+<th style="text-align: center;">Validations</th>
 </tr>
 </thead>
 <tbody>
@@ -65,8 +65,8 @@ Q5 Report Validations
 </tbody>
 </table>
 
-Q6 Report Validations
----------------------
+Q6 Data Quality
+---------------
 
 <table style="width:46%;">
 <colgroup>
@@ -74,7 +74,7 @@ Q6 Report Validations
 </colgroup>
 <thead>
 <tr class="header">
-<th style="text-align: center;">Q6: Data Quality</th>
+<th style="text-align: center;">Validations</th>
 </tr>
 </thead>
 <tbody>
@@ -165,8 +165,8 @@ Q6 Report Validations
 </tbody>
 </table>
 
-Q7 Report Validations
----------------------
+Q7 Persons Served
+-----------------
 
 <table style="width:46%;">
 <colgroup>
@@ -174,7 +174,7 @@ Q7 Report Validations
 </colgroup>
 <thead>
 <tr class="header">
-<th style="text-align: center;">Q7: Persons Served</th>
+<th style="text-align: center;">Validations</th>
 </tr>
 </thead>
 <tbody>
@@ -199,8 +199,8 @@ Q7 Report Validations
 </tbody>
 </table>
 
-Q8 Report Validations
----------------------
+Q8 Households Served
+--------------------
 
 <table style="width:46%;">
 <colgroup>
@@ -208,7 +208,7 @@ Q8 Report Validations
 </colgroup>
 <thead>
 <tr class="header">
-<th style="text-align: center;">Q8: Households Served</th>
+<th style="text-align: center;">Validations</th>
 </tr>
 </thead>
 <tbody>
@@ -233,59 +233,59 @@ Q8 Report Validations
 </tbody>
 </table>
 
-Q9 Report Validations
+Q9 Persons Contacted/Engaged
+----------------------------
+
+Q10 Gender
+----------
+
+Q11 Age
+-------
+
+Q12 Race/Ethnicity
+------------------
+
+Q13 Disabilities
+----------------
+
+Q14 Domestic Violence
 ---------------------
 
-Q10 Report Validations
-----------------------
+Q15 Living Situation
+--------------------
 
-Q11 Report Validations
-----------------------
+Q16 Income Ranges
+-----------------
 
-Q12 Report Validations
-----------------------
+Q17 Income Sources
+------------------
 
-Q13 Report Validations
-----------------------
+Q18 Income Categories
+---------------------
 
-Q14 Report Validations
-----------------------
+Q19 Income Change
+-----------------
 
-Q15 Report Validations
-----------------------
+Q20 Non-Cash Benefits
+---------------------
 
-Q16 Report Validations
-----------------------
+Q21 Health Insurance
+--------------------
 
-Q17 Report Validations
-----------------------
+Q22 Length of Stay
+------------------
 
-Q18 Report Validations
-----------------------
+Q23 Destinations
+----------------
 
-Q19 Report Validations
-----------------------
+Q24 Prevention Housing Assessment at Exit
+-----------------------------------------
 
-Q20 Report Validations
-----------------------
+Q25 Veterans
+------------
 
-Q21 Report Validations
-----------------------
+Q26 Chronic
+-----------
 
-Q22 Report Validations
-----------------------
-
-Q23 Report Validations
-----------------------
-
-Q24 Report Validations
-----------------------
-
-Q25 Report Validations
-----------------------
-
-Q26 Report Validations
-----------------------
-
-Q27 Report Validations
-----------------------
+Q27 Youth
+---------
