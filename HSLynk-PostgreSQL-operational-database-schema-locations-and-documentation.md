@@ -15,7 +15,7 @@ Entity Relational Diagram (ERD) files and docs can be found here:
 * to be added soon (issue [#590](https://github.com/servinglynk/hslynk-open-source-docs/issues/590))
 
 ## Base Schema
-* contains dedupe IDs
+* [preliminary diagram](https://github.com/servinglynk/hslynk-open-source-docs/doc/WikiContent/base_schema_ERD.png) contains dedupe IDs, global, and generic tables (generics will be split out soon)
 
 ## Survey and Housing Match CES Schemas
 
