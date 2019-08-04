@@ -253,6 +253,7 @@ Q7b.5e <- "October Individuals in HHs With Only Children"
 Q7b.5f <- "October Individuals in HHs of Unknown Type"
 
 Q7 <- as.data.frame(c(
+  paste(q5.1, "=", Q7a.6b), # from SAGE guidebook
   paste(Q7a.2b, "+", Q7a.3b, "+", Q7a.4b, "+", Q7a.5b, "=", Q7a.6b),
   paste(Q7a.6b, ">=", Q7a.7b),
   paste(Q7b.2c, "+", Q7b.2d, "+", Q7b.2e, "+", Q7b.2f, "=", Q7b.2b),
@@ -305,6 +306,7 @@ Q8b.5e <- "October HHs With Only Children"
 Q8b.5f <- "October HHs of Unknown Type"
 
 Q8 <- as.data.frame(c(
+  paste(Q8a.2b, "=", q5.14, "+", q5.15),
   paste(Q8a.2c, "+", Q8a.2d, "+", Q8a.2e, "+", Q8a.2f, "=", Q8a.2b),
   paste(Q8a.3c, "+", Q8a.3d, "+", Q8a.3e, "+", Q8a.3f, "=", Q8a.3b),
   paste(Q8b.2c, "+", Q8b.2d, "+", Q8b.2e, "+", Q8b.2f, "=", Q8b.2b),
@@ -324,9 +326,62 @@ pander(Q8)
 
 ```{r q9}
 
-# colnames(Q9) <- "Validations"
-# 
-# pander(Q9)
+Q9a.2b <- "All Persons Contacted Once"
+Q9a.3b <- "All Persons Contacted 2-5 Times"
+Q9a.4b <- "All Persons Contacted 6-9 Times"
+Q9a.5b <- "All Persons Contacted 10+ Times"
+Q9a.6b <- "All Persons Contacted"
+Q9a.2c <- "First Contact NOT Literally Homeless, Contacted Once"
+Q9a.3c <- "First Contact NOT Literally Homeless, Contacted 2-5 Times"
+Q9a.4c <- "First Contact NOT Literally Homeless, Contacted 6-9 Times"
+Q9a.5c <- "First Contact NOT Literally Homeless, Contacted 10+ Times"
+Q9a.6c <- "First Contact NOT Literally Homeless"
+Q9a.2d <- "First Contact Literally Homeless, Contacted Once"
+Q9a.3d <- "First Contact Literally Homeless, Contacted 2-5 Times"
+Q9a.4d <- "First Contact Literally Homeless, Contacted 6-9 Times"
+Q9a.5d <- "First Contact Literally Homeless, Contacted 10+ Times"
+Q9a.6d <- "First Contact Literally Homeless"
+Q9a.2e <- "First Contact Unknown, Contacted Once"
+Q9a.3e <- "First Contact Unknown, Contacted 2-5 Times"
+Q9a.4e <- "First Contact Unknown, Contacted 6-9 Times"
+Q9a.5e <- "First Contact Unknown, Contacted 10+ Times"
+Q9a.6e <- "First Contact Unknown"
+
+Q9b.2b <- "All Persons Contacted Once & Engaged"
+Q9b.3b <- "All Persons Contacted 2-5 Times & Engaged"
+Q9b.4b <- "All Persons Contacted 6-9 Times & Engaged"
+Q9b.5b <- "All Persons Contacted 10+ Times & Engaged"
+Q9b.6b <- "All Persons Contacted & Engaged"
+Q9b.7b <- "All Persons Contacted Rate of Engagement"
+Q9b.2c <- "First Contact NOT Literally Homeless, Contacted Once & Engaged"
+Q9b.3c <- "First Contact NOT Literally Homeless, Contacted 2-5 Times & Engaged"
+Q9b.4c <- "First Contact NOT Literally Homeless, Contacted 6-9 Times & Engaged"
+Q9b.5c <- "First Contact NOT Literally Homeless, Contacted 10+ Times & Engaged"
+Q9b.6c <- "First Contact NOT Literally Homeless & Engaged"
+Q9b.7c <- "First Contact NOT Literally Homeless Rate of Engagement"
+Q9b.2d <- "First Contact Literally Homeless, Contacted Once & Engaged"
+Q9b.3d <- "First Contact Literally Homeless, Contacted 2-5 Times & Engaged"
+Q9b.4d <- "First Contact Literally Homeless, Contacted 6-9 Times & Engaged"
+Q9b.5d <- "First Contact Literally Homeless, Contacted 10+ Times & Engaged"
+Q9b.6d <- "First Contact Literally Homeless & Engaged"
+Q9b.7d <- "First Contact Literally Homeless Rate of Engagement"
+Q9b.2e <- "First Contact Unknown, Contacted Once & Engaged"
+Q9b.3e <- "First Contact Unknown, Contacted 2-5 Times & Engaged"
+Q9b.4e <- "First Contact Unknown, Contacted 6-9 Times & Engaged"
+Q9b.5e <- "First Contact Unknown, Contacted 10+ Times & Engaged"
+Q9b.6e <- "First Contact Unknown & Engaged"
+Q9b.7e <- "First Contact Unknown Rate of Engagement"
+
+Q9 <- as.data.frame(c(
+  paste(Q9b.6b, "/", Q9a.6b, "=", Q9b.7b),
+  paste(Q9b.6c, "/", Q9a.6c, "=", Q9b.7c),
+  paste(Q9b.6d, "/", Q9a.6d, "=", Q9b.7d),
+  paste(Q9b.6e, "/", Q9a.6e, "=", Q9b.7e)
+))
+
+colnames(Q9) <- "Validations"
+
+pander(Q9)
 
 
 ```
