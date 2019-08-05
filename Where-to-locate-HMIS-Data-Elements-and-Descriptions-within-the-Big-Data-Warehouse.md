@@ -8,6 +8,6 @@ A table of all the picklist values is located in each hmis_type_v* table, with a
 
 ![hmis type table example](https://github.com/servinglynk/hslynk-open-source-docs/blob/master/doc/WikiContent/images_for_wiki_pages/hmis_type_v2017.png)
 
-
+Outside of the HMIS Version Specific Schema data, there is also also Survey Service data that can reference HMIS data elements (double-posted to the HMIS Version Specific Schema).  Here is an example survey question detail table in the Big Data Warehouse, showing the various available HUD questions, HMIS data standard numerals, and question display text.
 
 related: issue #549 https://github.com/servinglynk/hslynk-open-source-docs/issues/549
