@@ -4,6 +4,13 @@ When inside an HMIS data entity (tables in the relational schema), such as enrol
 
 ![enrollment table excerpt](https://github.com/servinglynk/hslynk-open-source-docs/blob/master/doc/WikiContent/images_for_wiki_pages/disabling_condition.png)
 
+To see all the values for a given HMIS data element, 
+
+> select * from hmis_type_v207 where lower(name) ='disablingcondition'
+
+This will yield:
+![disabling condition picklist](https://github.com/servinglynk/hslynk-open-source-docs/blob/master/doc/WikiContent/images_for_wiki_pages/picklist.png)
+
 A table of all the picklist values is located in each hmis_type_v* table, with an example hmis_type_v2017 table shown below.
 
 ![hmis type table example](https://github.com/servinglynk/hslynk-open-source-docs/blob/master/doc/WikiContent/images_for_wiki_pages/hmis_type_v2017.png)
