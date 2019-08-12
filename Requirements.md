@@ -27,7 +27,7 @@ HSLynk stores and shares out client and project data using the APIs.  The Data W
   * [HMIS Data Standards](https://github.com/servinglynk/hslynk-open-source-docs/blob/master/doc/WikiContent/2020-HMIS-Data-Standards/2019%2006%2024%20FY%202020%20HMIS%20Data%20Standards_FINAL.pdf)
   * [HMIS Data Dictionary](https://github.com/servinglynk/hslynk-open-source-docs/blob/master/doc/WikiContent/2020-HMIS-Data-Standards/2020_HMIS_Data_Dictionary.docx)
   * [Mapping 2017->2020](https://github.com/servinglynk/hslynk-open-source-docs/blob/master/doc/WikiContent/2020-HMIS-Data-Standards/Mapping_2017_to_2020.xlsm)
-  * [HMIS CSV 7.x? / 2020](https://github.com/servinglynk/hslynk-open-source-docs/blob/master/doc/WikiContent/2020-HMIS-Data-Standards/HMIS_CSV_Specifications_FY2020_20190502.docx)
+  * [HMIS CSV 7.x? / 2020](https://github.com/servinglynk/hslynk-open-source-docs/blob/master/doc/WikiContent/2020-HMIS-Data-Standards/HMIS_CSV_Specifications_FY2020.docx)
   * HMIS XML 7.x? / 2020 - _Coming soon!_
   * [HMIS 2020 Glossary](https://github.com/servinglynk/hslynk-open-source-docs/blob/master/doc/WikiContent/2020-HMIS-Data-Standards/FY_2020_HMIS_Reporting_Glossary.docx)
 #### 2017(2017-v1.3) HMIS Data Standards
