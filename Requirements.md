@@ -70,7 +70,7 @@ HSLynk stores and shares out client and project data using the APIs.  The Data W
 
 ###### APR Report
   * CoC APR and ESG CAPER Report 
-    * [2020 v1.5 report programming specs](https://github.com/servinglynk/hslynk-open-source-docs/blob/master/doc/WikiContent/2020-HMIS-Data-Standards/FY%202020%20HMIS%20Data%20Dictionary%202019%2005%2002%20Highlight.docx)
+    * [2020 report programming specs](https://github.com/servinglynk/hslynk-open-source-docs/blob/master/doc/WikiContent/2020-HMIS-Data-Standards/HUD_HMIS_APR_CAPER_Report_Programming_Specifications.docx)
     * [2018 v1.4 report programming specs](https://github.com/servinglynk/hslynk-open-source-docs/blob/master/doc/WikiContent/2018-HMIS-Data-Standards/2018_v1.4_CoC_APR_and%20_ESG_CAPER_HMIS-Programming-Specifications.pdf), v1.4 updated August, 2018
       * to be submitted via the new Sage HMIS Reporting Repository in CSV beginning April 1, 2017)
       * sage demo site: https://demo.sagehmis.info/
