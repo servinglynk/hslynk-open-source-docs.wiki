@@ -1,4 +1,4 @@
-**Data Warehouse Schema Documentation coming soon! 
+* Note: The HSLynk Big Data Warehouse also contains all these elements, but this additionally shows the relationships between the elements.  The HSLynk Big Data Warehouse also has element descriptions within the views.
 
 Entity Relational Diagram (ERD) files and docs can be found here:
 
