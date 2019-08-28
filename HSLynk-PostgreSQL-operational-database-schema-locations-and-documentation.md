@@ -3,6 +3,9 @@
 Entity Relational Diagram (ERD) files and docs can be found here:
 
 ## HMIS Version Specific Schemas
+
+* 2020 Data Standard coming soon!
+
 * https://api.hslynk.com/db/2017/dbdocs/index.html source DDL file: https://github.com/servinglynk/hslynk-open-source/blob/master/hmis-model-v2017/HMISModel_v2017.sql
 
 * https://api.hslynk.com/db/2016/dbdocs/index.html source DDL file: https://github.com/servinglynk/hslynk-open-source/blob/master/hmis-model-v2016/HMISModel_v2016.sql
