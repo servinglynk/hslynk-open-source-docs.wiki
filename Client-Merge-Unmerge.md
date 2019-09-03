@@ -1,16 +1,18 @@
 ### Client merge/unmerge in HsLynk
 
-HSLynk uses Open EMPIs master patent index algorithm to determine a global client id to uniquely identify a client. The algorithm is robust and works according the required specification. However, there may be anamolies in the source data which could cause the dedup client id (global client id) to be incorrect and hence there's a need to merge/unmerge a client.
+HSLynk uses Open EMPIs master patent index algorithm to determine a global client id to uniquely identify a client. This algorithm is robust and works according the required specification. However, there may be anamolies in the source data which could cause the dedup client id (global client id) to be incorrect and hence there's a need to merge/unmerge those clients. 
 
-To summarize, one have to be calling HSLynk APIs from a "Trusted App" which has an approval process; not just from any app.  A Profile determines all the APIs that a user can access and a Role determines the extent of data that the user can access.  We have standard set of Profiles like "Customer Admin Profile", "Case Manager Profile" etc., and we can add more Profiles as customers need them.  Permission Sets are for temporary, fine-grained user access to certain specific APIs , if the user's Profile access is not sufficient.
+### Client Merge
+### 1. Use cases:
+We use the following attributes to determine a client's dedup Id and It is highly possible that when creating a client some essential client information may have been missed or written incorrectly and this may then result in a different dedup client id for a client.
+1) First Name
+2) Last Name
+3) DOB
+4) SSN
 
-### User Authorization Workflow
-![](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/HMIS_Authorization.png)
+**For example:**
+   If we already have a client with a dedup client id 123abc 
 
-### Access is determined at the following levels.
-
-### 1. Trusted App (client to HSLynk APIs) 
-Any application (Mobile of app or web application or a stand alone app) that access HMIS APIs is called a Trusted App. Each Trusted app should be registered with HMIS system (go through an approval process) before it can access any of the HMIS APIs.
 
 When a call is made to an HSLynk API from a trusted app, HSLynk Authorization interceptor validates Trusted app's access to that specific API and rejects the request if either the Trusted app is not authorized or if access to specific API is not granted to the Trusted App.
 
