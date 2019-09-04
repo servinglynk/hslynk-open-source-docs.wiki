@@ -26,7 +26,10 @@ Client merge/unmerge is a 2 step process.
 2) Make a call to the POST /events API to actually make the merge/unmerge.
 
 The documentation for step 1 is below.
-https://api.hslynk.com/?urls.primaryName=Global%20Api#/default/POST_clients-clientId-dedup-merge
-https://api.hslynk.com/?urls.primaryName=Global%20Api#/default/POST_clients-clientId-dedup-unmerge
+* https://api.hslynk.com/?urls.primaryName=Global%20Api#/default/POST_clients-clientId-dedup-merge
+* https://api.hslynk.com/?urls.primaryName=Global%20Api#/default/POST_clients-clientId-dedup-unmerge
+
 The documentation for step 2 is below.
-https://api.hslynk.com/?urls.primaryName=Global%20Api#/default/POST_events
+* https://api.hslynk.com/?urls.primaryName=Global%20Api#/default/POST_events
+
+
