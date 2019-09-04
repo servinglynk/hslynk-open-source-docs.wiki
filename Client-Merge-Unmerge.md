@@ -4,7 +4,7 @@ HSLynk uses Open EMPIs master patent index algorithm to determine a global clien
 
 ### Client Merge
 
-We use the following attributes to determine a client's dedup Id and It is highly possible that when creating a client some essential client information may have been missed or written incorrectly and this may then result in a different dedup client id for a client.
+We use the following attributes to determine a client's dedup Id and It is highly possible that when creating a client some essential client information may have been missed or written incorrectly and this may then result in a incorrect dedup client id for a client.
 1) First Name
 2) Last Name
 3) DOB
