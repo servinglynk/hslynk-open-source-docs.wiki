@@ -13,6 +13,7 @@
   * [Communication between layers (Factory Approach) explanation and dialog ](https://github.com/servinglynk/hslynk-open-source-docs/wiki/Communication-between-layers---Factory-Approach)
   * [Detailed microservice design notes](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/HMIS-Detailed-Design-Notes)
   * [Notification Service Design Diagram](https://raw.githubusercontent.com/servinglynk/hmis-lynk-open-source-docs/master/doc/WikiContent/Notification_Service.png)
+  * [Pub/Sub framework for notifications](https://github.com/servinglynk/hslynk-open-source-docs/wiki/Pub-Sub-in-HSLynk)
   * [Message Queue for Notifications Discussion](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/Design-consideration-to-use-MQ-for-Notifications-and-Reporting-Request.)
 * [Component Dependencies](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/Component-Dependencies)
   * [Common components across all layers](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/Common-components-across-all-layers)
