@@ -1,4 +1,5 @@
-* [Where to locate HMIS Data Elements and Descriptions within the Big Data Warehouse](https://github.com/servinglynk/hslynk-open-source-docs/wiki/Where-to-locate-HMIS-Data-Elements-and-Descriptions-within-the-Big-Data-Warehouse)
+* [Where to locate HMIS Data Elements and Descriptions within the Big Data Warehouse](https://github.com/servinglynk/hslynk-open-source-docs/wiki/Client-Merge-Unmerge)(https://github.com/servinglynk/hslynk-open-source-docs/wiki/Where-to-locate-HMIS-Data-Elements-and-Descriptions-within-the-Big-Data-Warehouse)
+* [How to merge and unmerge clients in HSLynk, with either APIs or the Admin App interface. 
 * [Connect to the Big Data Warehouse with R](https://github.com/servinglynk/hslynk-open-source-docs/wiki/Impala-connection-via-R-using-Implyr-and-Dplyr)
 * [Populate HMIS Data Elements with the Survey Tool](https://github.com/hserv/coordinated-entry/wiki/Gathering-HUD-HMIS-Responses-with-the-Survey-Tool)
 * [VPN Client Setup](https://github.com/servinglynk/hslynk-open-source-docs/wiki/HSLynk-VPN-Client-set-up-instructions)
