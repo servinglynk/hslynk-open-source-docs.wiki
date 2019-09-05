@@ -15,17 +15,17 @@ We currently use the following attributes to determine a client's dedupe ID, and
   ![](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/merge.png)
    Let's pretend it's really the case that the two clients above were really the same person.  So, they were incorrectly assigned two different dedupe client IDs.  After calling the merge API, we receive the correct dedup client id.
 
-### Client UnMerge
+### Client Unmerge
 Clients are often unmerged when we identify that 2 different clients have the same dedupClientId when they should have their own unique dedupClientId.
 
 **For example:**
   ![](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/unmerge.png)
-As you can see that the 2 clients above were really different and hence after calling the unmerge API we receive the correct dedup client id.
+As you can see that the two clients above were really different and hence after calling the unmerge API we receive the correct dedupe client ID.
 
 ### Technical perspective
 
 Client merge/unmerge is a 2 step process.
-1) Call the merge/unmerge endpoint and you'll get an expected dedupClientId.
+1) Call the merge/unmerge web endpoint (with the Admin App or directly with the API, details on those below) and you'll get an expected dedupClientId.
 2) Make a call to the POST /events API to actually make the merge/unmerge happen.
     The events endpoint uses the publish/subscribe model to update the dedup client id for a client across all the required subsystems and HUD schema years.
 
