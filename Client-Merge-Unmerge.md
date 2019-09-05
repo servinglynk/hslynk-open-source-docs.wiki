@@ -1,6 +1,6 @@
 ### Client merge/unmerge in HsLynk
 
-HSLynk uses Open EMPIs master patent index algorithm to determine a global client id to uniquely identify a client. This algorithm is robust and works according the required specification. However, there may be anamolies in the source data which could cause the dedup client id (global client id) to be incorrect and hence there's a need to merge/unmerge those clients. 
+HSLynk uses Open EMPI's (v2.2.9 free version) master patent index algorithm to determine a global client id to uniquely identify a client. This matching algorithm is robust and works according to its specification. However, there may be anamolies in the source data which could cause the dedup client id (global client id) to be incorrect and hence there's a need to merge/unmerge those clients. 
 
 ### Client Merge
 
