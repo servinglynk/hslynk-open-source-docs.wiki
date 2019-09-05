@@ -33,4 +33,5 @@
 <p>The second use case shows the alerting system listening for certain error messages happening within HSLynk, and sending those out, via Slack or email, to support staff and users, inside or outside HSLynk.</p>
 </li>
 </ul>
+
 ![](https://github.com/servinglynk/hslynk-open-source-docs/blob/master/doc/WikiContent/images_for_wiki_pages/Publish-Subscribe-Use-Case-2.png)
