@@ -4,7 +4,8 @@ HSLynk uses OpenEMPI's (v2.2.9 free version) master patent index algorithm to de
 
 ### Client Merge
 
-We use the following attributes to determine a client's dedupe ID, and it is highly possible that when creating a client, some essential client information may have been missed or inputed incorrectly.  This may then result in an incorrect dedupe client id.
+We currently use the following attributes to determine a client's dedupe ID, and it is highly possible that when creating a client, some essential client information may have been missed or inputted incorrectly.  This may then result in an incorrect dedupe client id.  We plan to offer tunability per project group, soon.
+
 1) First Name
 2) Last Name
 3) DOB
