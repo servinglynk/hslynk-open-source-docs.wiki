@@ -25,10 +25,10 @@
 <p>The first use case shows one users updates getting pushed out to other users listening for changes across the customer account or sharing partners.</p>
 </li>
 </ul>
-![](https://github.com/servinglynk/hslynk-open-source-docs/blob/master/doc/WikiContent/images_for_wiki_pages/Publish-Subscribe-Use-Case-1?raw=true)
+![](https://github.com/servinglynk/hslynk-open-source-docs/blob/master/doc/WikiContent/images_for_wiki_pages/Publish-Subscribe-Use-Case-1.png?raw=true)
 <ul>
 <li>
 <p>The second use case shows the alerting system listening for certain error messages happening within HSLynk, and sending those out, via Slack or email, to support staff and users, inside or outside HSLynk.</p>
 </li>
 </ul>
-![](https://github.com/servinglynk/hslynk-open-source-docs/blob/master/doc/WikiContent/images_for_wiki_pages/Publish-Subscribe-Use-Case-2?raw=true)
+![](https://github.com/servinglynk/hslynk-open-source-docs/blob/master/doc/WikiContent/images_for_wiki_pages/Publish-Subscribe-Use-Case-2.png?raw=true)
