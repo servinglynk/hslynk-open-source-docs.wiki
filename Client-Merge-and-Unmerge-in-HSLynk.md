@@ -1,6 +1,9 @@
 ### Client master person ID merge/unmerge in HSLynk
 
-HSLynk uses OpenEMPI's (v2.2.9 free version) master patent index algorithm to determine a global client id to uniquely identify client matches. This matching algorithm is robust and works according to its design specification. However, there may be anomalies in contributing source system personal identifier data, which could cause the dedupe client id (_aka_ "global client ID" or "master person ID") to be incorrect, and hence, there's often a need for case managers and system administrators to unmerge and then possibly remerge those automatically merged clients. We offer two ways to merge and unmerge (but both ways work the same under the hood): using the HSLynk Admin App's web interface, or using the APIs directly from your own app.  But first, let's talk about how merge and unmerge works, conceptually.
+HSLynk uses OpenEMPI's (v2.2.9 free version) master patent index algorithm to determine a global client id to uniquely identify client matches. This matching algorithm is robust and works according to its design specification. However, there may be anomalies in contributing source system personal identifier data, which could cause the dedupe client id (_aka_ "global client ID" or "master person ID") to be incorrect, and hence, there's often a need for case managers and system administrators to unmerge and then possibly remerge those automatically merged clients. We offer two ways to merge and unmerge in Sections 1 and 2 below.  Both ways work the same under the hood: 
+* using the HSLynk Admin App's web interface, or 
+* using the APIs directly from your own app.  
+But first, let's talk about how merge and unmerge works, conceptually.
 
 ### Client Merge
 
@@ -25,10 +28,10 @@ Let's assume that the two clients above were really different.  So, after callin
 ### Technical perspective
 
 Client merge/unmerge is a two step process for either action:
-1) Call the merge/unmerge web endpoint (with the Admin App user interface, or directly with the API, details on those below) and you'll get an expected dedupe client ID (dedupClientId).  Based on this information, you or your algorithm must decide what to do (keep it or change it from the expected dedupe client ID).
-2) Make a call to the POST /events API to actually make the merge/unmerge happen.
+1) Call the merge/unmerge web endpoint (with the Admin App user interface, or directly with the API, details on those below) and you'll get an expected dedupe client ID (dedupClientId).  Based on this information, you or your algorithm must decide what to do (keep the dedupe client ID, or change it from the expected dedupe client ID).
+2) Make a call to the POST /events API to actually make the merge/unmerge happen, if you decide to change it.
 
-The events endpoint uses the publish/subscribe (aka __"Pub/Sub"__) HSLynk microservice to actually update the dedupe client id for a client across all the required subsystems and HUD HMIS schema years.  That way, all those exterior places can "listen/subscribe" to/for client ID changes, and receive "notifications/publications" of the change events.
+The events endpoint uses the publish/subscribe (aka _"Pub/Sub"_) HSLynk microservice to actually update the dedupe client ID for a client across all the required subsystems and HUD HMIS schema years.  That way, all those exterior places can "listen/subscribe" to/for client ID changes, and receive "notifications/publications" of the change events.
 
 ###  Section 1: via APIs 
 
