@@ -4,7 +4,7 @@
 <p>We're going to use this for a lot of things:</p>
 <ul>
 <li>
-<p><strong>coordinated entry matches </strong>(right now, notifications are pushed with email only)</p>
+<p><strong>coordinated entry matches </strong>(right now, coordinated entry match notifications are pushed with email only)</p>
 </li>
 <li>
 <p><strong>client Golden View updates </strong></p>
