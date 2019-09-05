@@ -1,4 +1,4 @@
-Publish and Subscribe in HSLynk
+# Publish and Subscribe in HSLynk
 
 <p>How it works, is that each data source in HSLynk securely publishes its data.  Trusted 3rd party apps can subscribe to that data feed.  When new data comes in, authorized users in trusted apps get notified.   The app users no longer have to keep checking for new information. </p>
 <p>We're going to use this for a lot of things:</p>
