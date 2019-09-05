@@ -33,7 +33,7 @@ Client merge/unmerge is a two step process for either action:
 
 The events endpoint uses the publish/subscribe (aka _"Pub/Sub"_) HSLynk microservice to actually update the dedupe client ID for a client across all the required subsystems and HUD HMIS schema years.  That way, all those exterior places can "listen/subscribe" to/for client ID changes, and receive "notifications/publications" of the change events.
 
-###  Section 1: via APIs 
+###  Section 1: Merge/Unmerge via the HSLynk APIs 
 
 The documentation for step 1 is below.
 * https://api.hslynk.com/?urls.primaryName=Global%20Api#/default/POST_clients-clientId-dedup-merge
@@ -43,7 +43,7 @@ The documentation for step 2 is below.
 * https://api.hslynk.com/?urls.primaryName=Global%20Api#/default/POST_events
 
 
-###  Section 2: via Admin App
+###  Section 2: Merge/Unmerge via the HSLynk Admin App
 You can also perform merge/unmerge via our admin application.
 Here are the steps for that.
 1) Login to the HSLynk admin application.
