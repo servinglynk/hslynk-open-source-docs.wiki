@@ -1,10 +1,10 @@
 ### Client master person ID merge/unmerge in HSLynk
 
-HSLynk uses OpenEMPI's (v2.2.9 free version) master patent index algorithm to determine a global client id to uniquely identify client matches. This matching algorithm is robust and works according to its design specification. However, there may be anomalies in contributing source system personal identifier data, which could cause the dedupe client id (_aka_ global client id) to be incorrect, and hence, there's often a need for case managers and system administrators to unmerge and then possibly remerge those automatically merged clients. We offer two ways to merge and unmerge (but both ways work the same under the hood): using the HSLynk Admin App's web interface, or using the APIs directly from your own app.  But first, let's talk about how merge and unmerge works, conceptually.
+HSLynk uses OpenEMPI's (v2.2.9 free version) master patent index algorithm to determine a global client id to uniquely identify client matches. This matching algorithm is robust and works according to its design specification. However, there may be anomalies in contributing source system personal identifier data, which could cause the dedupe client id (_aka_ "global client ID" or "master person ID") to be incorrect, and hence, there's often a need for case managers and system administrators to unmerge and then possibly remerge those automatically merged clients. We offer two ways to merge and unmerge (but both ways work the same under the hood): using the HSLynk Admin App's web interface, or using the APIs directly from your own app.  But first, let's talk about how merge and unmerge works, conceptually.
 
 ### Client Merge
 
-We use the following attributes to determine a client's dedupe ID and it is highly possible that when creating a client some essential client information may have been missed or written incorrectly and this may then result in a incorrect dedup client id for a client.
+We use the following attributes to determine a client's dedupe ID, and it is highly possible that when creating a client, some essential client information may have been missed or inputed incorrectly.  This may then result in an incorrect dedupe client id.
 1) First Name
 2) Last Name
 3) DOB
