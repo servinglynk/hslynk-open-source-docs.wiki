@@ -13,7 +13,7 @@ We currently use the following attributes to determine a client's dedupe ID, and
 
 **For example:**
   ![](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/merge.png)
-   As you can see that the 2 clients above were really the same but they were assigned 2 different dedup client id and hence after calling the merge API we receive the correct dedup client id.
+   Let's pretend it's really the case that the two clients above were really the same person.  So, they were incorrectly assigned two different dedupe client IDs.  After calling the merge API, we receive the correct dedup client id.
 
 ### Client UnMerge
 Clients are often unmerged when we identify that 2 different clients have the same dedupClientId when they should have their own unique dedupClientId.
