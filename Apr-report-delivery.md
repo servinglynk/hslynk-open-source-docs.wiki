@@ -7,7 +7,7 @@ https://api.hslynk.com/?urls.primaryName=Report%20Service%20Api#/default/GET_dow
 
 ### How to request an APR report via HSLynk admin application?
 
-We can also request an APR report via the HsLynk admin application by selecting the "Request Report" option in the left menu.
+You can also request an APR report via the HsLynk admin application by selecting the "Request Report" option in the left menu.
 
 ![](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/request-report.png)
 
