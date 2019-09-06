@@ -28,6 +28,7 @@ Let's assume that the two clients above were really different.  So, after callin
 ### Technical perspective
 
 Client merge/unmerge is a two step process for either action:
+
 Step 1) Call the merge/unmerge web endpoint (with the Admin App user interface, or directly with the API, details on those below) and you'll get an expected dedupe client ID (dedupClientId).  Based on this information, you or your algorithm must decide what to do (keep the dedupe client ID, or change it from the expected dedupe client ID).
 
 Step 2) Make a call to the POST /events API to actually make the merge/unmerge happen, if you decide to change it.
