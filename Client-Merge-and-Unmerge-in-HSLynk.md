@@ -63,4 +63,4 @@ Log in to the HSLynk Admin App. [https://admin.hslynk.com/hmis-admin/#/login](ht
 1) Upon successful login, you will see a Merge Client and Merge Client option in the left menu for performing merge. Below is the screenshot to merge a client.
  ![](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/merge-admin.png)
 2) The actual merging happens only after the below screenshot.
- ![](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/unmerge-admin-1.png)
+ ![](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/merge-admin-1.png)
