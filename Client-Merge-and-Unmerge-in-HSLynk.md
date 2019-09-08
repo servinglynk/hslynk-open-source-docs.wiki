@@ -4,7 +4,10 @@ HSLynk uses OpenEMPI's (v2.2.9 free version) master patent index algorithm to de
 * using the HSLynk Admin App's web interface, or 
 * using the APIs directly from your own app.  
 
-But first, let's talk about how merge and unmerge works, conceptually.
+### Client IDs versus Client Dedupe IDs  
+In HSLynk, every identified client in the Global Human Services, HMIS, Coordinated Entry, Custom Surveys, Assessments, Linked Data, etc. has a corresponding record in the HSLynk Base Schema.  These Base Schema ClientIDs are what are grouped under a single Client Dedupe ID and later possibly ungrouped from that Client Dedupe ID, when you perform Merge/Unmerge operations.  
+
+Let's talk about how merge and unmerge works, conceptually.
 
 ### Client Merge
 
