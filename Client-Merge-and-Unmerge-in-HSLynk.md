@@ -59,6 +59,7 @@ Log in to the HSLynk Admin App. [https://admin.hslynk.com/hmis-admin/#/login](ht
 **UnMerge Client:**
 
 1) Upon successful login, you will see a Merge Client and Unmerge Client option in the left menu for performing unmerge. Below is the screenshot to unmerge a client.
+
  ![](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/unmerge-admin.png)
 2) The actual unmerging happens only after the below screenshot.
  ![](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/unmerge-admin-1.png)
