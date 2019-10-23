@@ -9,8 +9,6 @@
     * Custom survey questions can be stored in the [survey APIs](https://api.hslynk.com/?urls.primaryName=Survey%20Service%20Api), which store question and response and can optionally map to HUD HMIS data elements.
   * Graph/Data Lake: single, full refresh upload support
 
-__Question: Do all PIT data collection implementations use anonymous clientele, or are obfuscated or identified client records ever used?__
-
 * Potential app support features
 
   * incremental record uploads by PIT app
@@ -18,3 +16,5 @@ __Question: Do all PIT data collection implementations use anonymous clientele, 
   * editing previously uploaded records, from the PIT app
 
   * canned PIT real-time dashboards from the warehouse
+
+_Question: Do all PIT data collection implementations use anonymous clientele, or are obfuscated or identified client records ever used?_
