@@ -8,8 +8,9 @@
   * Relational: population of all required data elements into existing or additional relational schemas (implemented in HSLynk as PostgreSQL schema)
     * Custom survey questions can be stored in the [survey APIs](https://api.hslynk.com/?urls.primaryName=Survey%20Service%20Api), which store question and response and can optionally map to HUD HMIS data elements.
   * Graph/Data Lake: single, full refresh upload support
+* 
 
-* Potential app support features
+**Potential app support features**
 
   * incremental record uploads by PIT app
 
