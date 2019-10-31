@@ -12,7 +12,7 @@ The HSLynk Open Source Data Warehouse is a different way to approach a Homeless 
 
 This project started originally with HUD's HMIS and Coordinated Entry programs, but since our servers are interoperable and use a Master Patient Index, you can make it work with your other health and human services systems.  We see this as the future: interconnected, specialized systems each serving different discrete purposes, so they can be mixed and matched as communities and funding sources require.
 
-To learn more about the Open HMIS Data Warehouse development, click on the sections below.  For installation instructions, see the [README](https://github.com/servinglynk/hslynk-open-source/blob/master/README.md) file.  All the code is [here](https://github.com/servinglynk/hmis-lynk-open-source) and it's all open source. The coordinated entry service code is [here](
+To learn more about the Open HMIS Data Warehouse development, click on the sections below.  For installation instructions, see the [README](https://github.com/servinglynk/hslynk-open-source/blob/master/README.md) file.  The code is [here](https://github.com/servinglynk/hmis-lynk-open-source) and it's open source. The coordinated entry service code is [here](
 https://github.com/hserv/coordinated-entry/wiki).
 
 [Requirements](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/Requirements)
