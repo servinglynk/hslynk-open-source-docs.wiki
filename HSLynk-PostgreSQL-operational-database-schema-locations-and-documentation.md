@@ -4,7 +4,7 @@ Entity Relational Diagram (ERD) files and docs can be found here:
 
 ## HMIS Version Specific Schemas
 
-* 2020 Data Standard coming soon!
+* 2020 Data Standard coming soon! source DDL file: https://github.com/servinglynk/hslynk-open-source/blob/master/hmis-model-v2020/HMISModel_v2020.sql
 
 * https://api.hslynk.com/db/2017/dbdocs/index.html source DDL file: https://github.com/servinglynk/hslynk-open-source/blob/master/hmis-model-v2017/HMISModel_v2017.sql
 
@@ -25,6 +25,8 @@ Entity Relational Diagram (ERD) files and docs can be found here:
 * https://api.hslynk.com/db/survey/dbdocs/index.html source DDL file: https://github.com/hserv/coordinated-entry/blob/master/hmis-survey-api/survey_model.sql
 
 * https://api.hslynk.com/db/housinginventory/dbdocs/index.html source DDL file: https://github.com/hserv/coordinated-entry/blob/master/housing_inventory/housing_inventory_model.sql
+
+## Big Data Warehouse default data element list coming soon!
 
 Also, you can directly view each schema using the following technique:
 
