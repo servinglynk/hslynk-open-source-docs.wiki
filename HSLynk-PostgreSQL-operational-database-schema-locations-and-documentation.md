@@ -6,13 +6,13 @@ Entity Relational Diagram (ERD) files and docs can be found here:
 
 * 2020 Data Standard coming soon! source DDL file: https://github.com/servinglynk/hslynk-open-source/blob/master/hmis-model-v2020/HMISModel_v2020.sql
 
-* https://api.hslynk.com/db/2017/dbdocs/index.html source DDL file: https://github.com/servinglynk/hslynk-open-source/blob/master/hmis-model-v2017/HMISModel_v2017.sql
+* 2017 https://api.hslynk.com/db/2017/dbdocs/index.html source DDL file: https://github.com/servinglynk/hslynk-open-source/blob/master/hmis-model-v2017/HMISModel_v2017.sql
 
-* https://api.hslynk.com/db/2016/dbdocs/index.html source DDL file: https://github.com/servinglynk/hslynk-open-source/blob/master/hmis-model-v2016/HMISModel_v2016.sql
+* 2016 https://api.hslynk.com/db/2016/dbdocs/index.html source DDL file: https://github.com/servinglynk/hslynk-open-source/blob/master/hmis-model-v2016/HMISModel_v2016.sql
 
-* https://api.hslynk.com/db/2015/dbdocs/index.html source DDL file: https://github.com/servinglynk/hslynk-open-source/blob/master/hmis-model-v2015/HMISModel_v2015.sql
+* 2015 https://api.hslynk.com/db/2015/dbdocs/index.html source DDL file: https://github.com/servinglynk/hslynk-open-source/blob/master/hmis-model-v2015/HMISModel_v2015.sql
 
-* https://api.hslynk.com/db/2014/dbdocs/index.html source DDL file: https://github.com/servinglynk/hslynk-open-source/blob/master/hmis-model-v2014/HMISModel_v2014.sql
+* 2014 https://api.hslynk.com/db/2014/dbdocs/index.html source DDL file: https://github.com/servinglynk/hslynk-open-source/blob/master/hmis-model-v2014/HMISModel_v2014.sql
 
 ## Global Client/Enrollment Schemas
 * to be added soon (issue [#590](https://github.com/servinglynk/hslynk-open-source-docs/issues/590))
