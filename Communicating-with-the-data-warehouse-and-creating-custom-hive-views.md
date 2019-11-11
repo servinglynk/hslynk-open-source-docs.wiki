@@ -1,5 +1,5 @@
 ## Introduction
-  Below is a brief overview of how hslynk creates custom Hive/Impala views based on the HMIS, CES, and general human services data for each customer.
+  Below is a brief overview of how HSLynk creates custom Hive/Impala views based on the HMIS, CES, and general human services data for each customer.
 
 ## Technical Overview
    The primary technology behind the data warehouse is Hadoop. We currently use Cloudera Hadoop cluster with Ldap sentry authentication. Essentially the data is stored in HBASE (HDFS) and we perform real-time analytics on the data loaded via creating external tables on Hive/Impala.
