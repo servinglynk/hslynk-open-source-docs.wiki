@@ -1,4 +1,6 @@
-The Big Data Warehouse contains all the fields in all of the operational PostgreSQL schemas, documented here: https://github.com/servinglynk/hslynk-open-source-docs/wiki/HSLynk-PostgreSQL-operational-database-schema-locations-and-documentation .  Each schema has an Entity-Relational Diagram and field list.  There is one schema per HMIS Data Standard version (2014, 2015, 2017/18, 2020).
+The Big Data Warehouse contains all the fields in all of the operational PostgreSQL schemas, searchable here: [https://docs.hslynk.com/db/metadata/metadata.html](https://docs.hslynk.com/db/metadata/metadata.html) .  
+
+Additionally, the source entity relational models, providing more detail, are here: https://github.com/servinglynk/hslynk-open-source-docs/wiki/HSLynk-PostgreSQL-operational-database-schema-locations-and-documentation .  Each schema has an Entity-Relational Diagram and field list.  There is one schema per HMIS Data Standard version (2014, 2015, 2017/18, 2020).
 
 When inside an HMIS data entity (tables in the relational schema), such as enrollment, the data will appear as shown in the image below in a Big Data Warehouse view, with a *_desc field showing the plain English data value, alongside the code value.
 
