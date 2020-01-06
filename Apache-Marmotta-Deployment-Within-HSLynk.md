@@ -1,6 +1,6 @@
 See also: https://github.com/servinglynk/hslynk-open-source-docs/wiki/Entity-Support-in-HSLynk
 
-[Apache Marmotta](http://marmotta.apache.org/) is being evaluated as the mechanism by which we implement ["Entity Support" aka W3C Linked Data](https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki/Entity-Support-in-HSLynk) within HSLynk. HSLynk, to support Linked Data (LD), will implement new components to talk with the data model used in LD, called RDF. In order to accomplish this, HSLynk will make use of [Linked Data Platform](https://www.w3.org/TR/ldp/) (LDP). LDP is built on top of the [principles of LD](https://www.w3.org/DesignIssues/LinkedData.html) and describes the use of HTTP for reading/writing resources from servers that expose their resources as LD.
+[Apache Marmotta](http://marmotta.apache.org/) is our chosen implemention of ["Entity Support" aka W3C Linked Data](https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki/Entity-Support-in-HSLynk) within HSLynk. HSLynk, to support Linked Data (LD), will implement new components to talk with the data model used in LD, called RDF. In order to accomplish this, HSLynk will make use of [Linked Data Platform](https://www.w3.org/TR/ldp/) (LDP). LDP is built on top of the [principles of LD](https://www.w3.org/DesignIssues/LinkedData.html) and describes the use of HTTP for reading/writing resources from servers that expose their resources as LD.
 
 Some of the advantages that LDP bring are:
 - The use of a well-known data model: RDF.
@@ -12,6 +12,8 @@ Some of the advantages that LDP bring are:
 # LDP Support
 
 LDP uses containers (LDPC) to represent a collection of links to other resources. For example. the following figure illustrates the use of containers and resources (LDPR). First, we have a projects collection, which has the park and encampment entities. Next, an encampment might have temporary shelters, so a resource is also a container. 
+
+![](https://github.com/servinglynk/hslynk-open-source-docs/raw/master/doc/WikiContent/images_for_wiki_pages/ldp-marmotta-encampment-illustration.png)
 
 See our HSLynk specific usage docs for LDP: https://github.com/hserv/entity-tracking/wiki/Linked-Data-Platform-APIs-(LDP)-in-Apache-Marmotta
 
@@ -40,6 +42,7 @@ The actual pipeline can be split into two steps, 1) user requests access to HSLy
 # An example of LDP support
 The following example shows the interaction for a user that has generated an OAuth2 token and is trying to get information about a park.
 
+![](https://github.com/servinglynk/hslynk-open-source-docs/raw/master/doc/WikiContent/images_for_wiki_pages/ldp-marmotta-user-illustration.png)
 
 # Full steps:
 1. LDP Authentication request from an external 3rd-party web client to HSLynk Gateway/OAuth 2 Server
