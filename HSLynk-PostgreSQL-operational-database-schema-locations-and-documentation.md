@@ -1,6 +1,6 @@
 * Note: The HSLynk Big Data Warehouse also contains all these elements, but this additionally shows the relationships between the elements.  The HSLynk Big Data Warehouse also has element descriptions within the views.
 
-Entity Relational Diagram (ERD) files and docs can be found here:
+Entity Relational Diagram (ERD) files and docs are listed below. Apache Marmotta is also implemented as a Data Lake, with Marmotta project IDs linked to the HSLynk global projects.
 
 ## HMIS Version Specific Schemas
 
