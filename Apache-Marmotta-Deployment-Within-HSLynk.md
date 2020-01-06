@@ -1,6 +1,8 @@
 See also: https://github.com/servinglynk/hslynk-open-source-docs/wiki/Entity-Support-in-HSLynk
 
-[Apache Marmotta](http://marmotta.apache.org/) is our chosen implemention of ["Entity Support" aka W3C Linked Data](https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki/Entity-Support-in-HSLynk) within HSLynk. HSLynk, to support Linked Data (LD), will implement new components to talk with the data model used in LD, called RDF. In order to accomplish this, HSLynk will make use of [Linked Data Platform](https://www.w3.org/TR/ldp/) (LDP). LDP is built on top of the [principles of LD](https://www.w3.org/DesignIssues/LinkedData.html) and describes the use of HTTP for reading/writing resources from servers that expose their resources as LD.
+[Apache Marmotta](http://marmotta.apache.org/) is our chosen implemention of ["Entity Support" aka W3C Linked Data](https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki/Entity-Support-in-HSLynk) within HSLynk. 
+
+HSLynk, to support W3C Linked Data (LD), will implement a new microservice to communicate with the data used in LD, known as Resource Description Framework (RDF). In order to accomplish this, HSLynk will make use of [Linked Data Platform](https://www.w3.org/TR/ldp/) (LDP). LDP is built on top of the [principles of LD](https://www.w3.org/DesignIssues/LinkedData.html) and describes the use of HTTP for reading/writing resources from servers that expose their resources as LD.
 
 Some of the advantages that LDP bring are:
 - The use of a well-known data model: RDF.
