@@ -70,12 +70,6 @@ In order to accomplish this, the actual _LDP action component_ will need to chan
 
 - An authorization request is in charge to make a request to the LDP server and filter resources in order to generate a response with only resources a user has access to, and This _authorization request_ component makes the LDP request to the LDP server and returns only the triples that the user has access to. These triples are filtered based on the policy obtained.
 
-![architecture](http://i64.tinypic.com/28unwar.jpg)
-
-## An example of the complete pipeline when filtering triples
-
-![future_example](http://i68.tinypic.com/2lk5z6x.jpg)
-
 # Considerations
 * Access Control: Making sure a user can only see data from the project they are a member of (or also from projects sharing with their project).  HSLynk already has a service allowing/disallowing this.
 * We will provide example Service Transaction [http://www.visualdataweb.de/webvowl/#iri=https://raw.githubusercontent.com/hserv/entity-tracking/master/service_transaction_ontology/service_transaction.ttl](http://www.visualdataweb.de/webvowl/#iri=https://raw.githubusercontent.com/hserv/entity-tracking/master/service_transaction_ontology/service_transaction.ttl) and Case Management [http://www.visualdataweb.de/webvowl/#iri=https://raw.githubusercontent.com/hserv/entity-tracking/master/case-management-ontology/case-management.ttl](http://www.visualdataweb.de/webvowl/#iri=https://raw.githubusercontent.com/hserv/entity-tracking/master/case-management-ontology/case-management.ttl) preliminary vocabularies with examples.  They can relate to this initial Services vocabulary: http://www.visualdataweb.de/webvowl/#iri=https://raw.githubusercontent.com/airs-linked-data/lov/latest/src/airs_vocabulary.ttl
