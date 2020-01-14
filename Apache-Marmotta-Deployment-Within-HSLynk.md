@@ -17,7 +17,7 @@ LDP uses containers (LDPC) to represent a collection of links to other resources
 
 ![](https://github.com/servinglynk/hslynk-open-source-docs/raw/master/doc/WikiContent/images_for_wiki_pages/ldp-marmotta-encampment-illustration.png)
 
-See our HSLynk specific usage docs for LDP: https://github.com/hserv/entity-tracking/wiki/Linked-Data-Platform-APIs-(LDP)-in-Apache-Marmotta
+See our HSLynk specific usage docs for LDP: https://github.com/hserv/entity-tracking/wiki/How-to-Use-Linked-Data-Platform-APIs-(LDP)-in-Apache-Marmotta
 
 # Architecture
 
