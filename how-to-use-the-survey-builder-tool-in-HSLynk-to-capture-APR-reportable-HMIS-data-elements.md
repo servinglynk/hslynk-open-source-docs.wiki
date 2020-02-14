@@ -17,3 +17,5 @@ Step 3: Now that the survey is built, have someone take the survey, and add resp
 Step 4: Copy the responses to the HMIS 2020 schema 
 
 [curl commands here]
+
+related to issue #787 https://github.com/servinglynk/hslynk-open-source-docs/issues/787
