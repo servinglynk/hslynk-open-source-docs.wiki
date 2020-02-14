@@ -16,7 +16,7 @@ HSLynk stores and shares out client and project data using the APIs.  The Data W
 * SOA matching code we can use: http://www.openempi.org/ "OpenEMPI provides multiple alternative implementations of some key services, such as offering both a deterministic and a probabilistic implementation of the matching services. This allows each site that chooses to implement an instance of OpenEMPI to choose the most appropriate implementation based on the preferences and data characteristics of the site."  [http://www.openempi.org/?page_id=44](http://www.openempi.org/?page_id=44)
   * [code site](https://kenai.com/projects/openempi/sources/source-repository/content/trunk/openempi/core/src/main/java/org/openhie/openempi/matching/fellegisunter/ProbabilisticMatchingService.java?rev=150) 
 * [Use of Big Data](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/Big-Data-within-the-Open-HMIS-Data-Warehouse-Project)
-* [HSLynk APIs](https://api.hslynk.com)
+* [HSLynk APIs](https://docs.hslynk.com)
 
 ### HMIS Requirements
 * handy table of all formats/versions of HMIS: https://github.com/hmis-interop/logical-model/wiki/HMIS-Data-Standard-Versions
