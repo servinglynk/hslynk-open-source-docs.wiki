@@ -1,0 +1,1 @@
+let's give an example of how to store the new 2020 HUD HMIS Data elements in HSLynk, specifically the new coordinated entry ones.  These instructions could be easily generalized to apply to any HMIS data element from any HMIS Data Standard year 2014-2020, which HSLynk supports.
