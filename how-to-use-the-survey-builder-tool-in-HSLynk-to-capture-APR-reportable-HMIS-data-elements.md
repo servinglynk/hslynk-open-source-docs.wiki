@@ -8,7 +8,12 @@ Step 1: Create a new survey
 
 Step 2: Add pre-made 2020 HMIS Questions to the new survey you just made
 
+[curl commands here]
+
 Step 3: Now that the survey is built, have someone take the survey, and add responses to the Coordinated Entry questions
+
+[curl commands here]
 
 Step 4: Copy the responses to the HMIS 2020 schema 
 
+[curl commands here]
