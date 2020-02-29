@@ -6,18 +6,23 @@ Step 1: Create a new survey
 
 [curl command here]
 POST: "/v2/surveys"
-
+POST: "v2020/clients/{clientid}/enrollments/{enrollmentid}/assessments"
 
 Step 2: Add pre-made 2020 HMIS Questions to the new survey you just made
 
 [curl commands here]
 
+POST: /clients/{clientid}/enrollments/{enrollmentid}/assessmentquestions
+
 Step 3: Now that the survey is built, have someone take the survey, and add responses to the Coordinated Entry questions
 
 [curl commands here]
 
+/clients/{clientid}/enrollments/{enrollmentid}/assessmentresults
+
 Step 4: Copy the responses to the HMIS 2020 schema 
 
 [curl commands here]
+
 
 related to issue #787 https://github.com/servinglynk/hslynk-open-source-docs/issues/787
