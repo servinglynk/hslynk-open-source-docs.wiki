@@ -18,12 +18,16 @@ Step 3: Now that the survey is built, have someone take the survey, and add resp
 
 [curl commands here]
 
-/clients/{clientid}/enrollments/{enrollmentid}/assessmentresults
+POST: /clients/{clientid}/enrollments/{enrollmentid}/assessmentresults
 
 Step 4: Copy the responses to the HMIS 2020 schema 
 
 [curl commands here]
+Assessments are always tied to enrollment. So you need to have the clientid and enrollmentid before posting your response to the HMIS 2020 Schema.
+For example, if you want to update EventDate for an Event.
+4.20.1	EventDate
 
-PUT: /clients/{clientid}/enrollments/{enrollmentid}/assessmentresults/{assessmentresultid}
+PUT: /v2020/clients/{clientid}/enrollments/{enrollmentid}/events/{eventid}
+
 
 related to issue #787 https://github.com/servinglynk/hslynk-open-source-docs/issues/787
