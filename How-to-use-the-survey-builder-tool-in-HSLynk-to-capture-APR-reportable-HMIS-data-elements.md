@@ -24,5 +24,6 @@ Step 4: Copy the responses to the HMIS 2020 schema
 
 [curl commands here]
 
+PUT: /clients/{clientid}/enrollments/{enrollmentid}/assessmentresults/{assessmentresultid}
 
 related to issue #787 https://github.com/servinglynk/hslynk-open-source-docs/issues/787
