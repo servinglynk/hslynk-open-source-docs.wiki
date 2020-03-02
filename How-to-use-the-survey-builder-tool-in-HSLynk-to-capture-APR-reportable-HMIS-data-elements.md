@@ -22,9 +22,7 @@ Lets take an example where one needs to update EventDate (4.20.1) for an Event.
 
 You need to do the following.
 
-1) Make an API call to the /questions API. The questions API returns all the HUD questions with their questionId.
-If you filter your result by the hudQuestionId = 4.20.1 you would see that we have uriObjectField and updateUriTemplate which you can use to call to update an event date for an event.
-
+1) Make an API call to the /questions API.
 ` GET: https://api.hslynk.com/hmis-clientapi-v2020/rest/questions/ `
 
 `questions": [
@@ -47,9 +45,9 @@ If you filter your result by the hudQuestionId = 4.20.1 you would see that we ha
 "options": {}
 }`
 
-Once you know the uriObjectField and updateUriTemplate. You need to make a PUT call to update the required hud data element.
+If you filter your result by the hudQuestionId = 4.20.1 you would see that we have uriObjectField and updateUriTemplate which you can use to call to update an event date for an event.
 
-Call the below API by populating the event.eventDate
+2) Call the below API by populating the event.eventDate
 `PUT: /v2020/clients/{clientid}/enrollments/{enrollmentid}/events/{eventid}`
 
 Please refer to our API documentation for more details.
