@@ -16,13 +16,44 @@ Step 3: Now that the survey is built, have someone take the survey, and add resp
 
 Step 4: Copy the responses to the HMIS 2020 schema 
 
-[curl commands here]
 Assessments are always tied to enrollment. So you need to have the clientid and enrollmentid before posting your response to the HMIS 2020 Schema.
-For example, if you want to update EventDate for an Event, you would have to know the event 
+Example: 
+Lets take an example where one needs to update EventDate (4.20.1) for an Event. 
 
-4.20.1	EventDate
+You need to do the following.
 
+1) Make an API call to the /questions API. The questions API returns all the HUD questions with their questionId.
+If you filter your result by the hudQuestionId = 4.20.1 you would see that we have uriObjectField and updateUriTemplate which you can use to call to update an event date for an event.
+
+` GET: https://api.hslynk.com/hmis-clientapi-v2020/rest/questions/ `
+
+`questions": [
+  {
+"links": [
+  {
+"rel": "pickList",
+"href": "/hmis-clientapi/rest/v2020/hmistypes/event_date/values"
+}
+],
+"questionId": "353ada26-44d1-4d9d-8b1a-f52133fb8b31",
+"questionDescription": "Event Date",
+"displayText": "Event Date",
+"questionDataType": "STRING",
+"questionType": "DATE",
+"picklistGroupName": "event_date",
+"hudQuestionId": "4.20.1",
+"uriObjectField": "event.eventDate",
+"updateUriTemplate": "/v2020/clients/{clientid}/enrollments/{enrollmentid}/events/{eventid}",
+"options": {}
+}`
+
+Once you know the uriObjectField and updateUriTemplate. You need to make a PUT call to update the required hud data element.
+
+Call the below API by populating the event.eventDate
 `PUT: /v2020/clients/{clientid}/enrollments/{enrollmentid}/events/{eventid}`
+
+Please refer to our API documentation for more details.
+https://docs.hslynk.com/?urls.primaryName=2020%20Apis#/default/PUT_clients-clientId-enrollments-enrollmentId-events-eventId
 
 
 related to issue #787 https://github.com/servinglynk/hslynk-open-source-docs/issues/787
