@@ -65,7 +65,7 @@ questions": [
 ... and so on, listing all the questions from the 2020 HMIS Data Standard
 ```
 
-If you filter your result by the hudQuestionId = 4.20.1 you would see that we have uriObjectField and updateUriTemplate which you can use to call to update an event date for an event.
+If you filter your result by the hudQuestionId = 4.20.1 you would see that we have uriObjectField and updateUriTemplate which you can use to call to update event date for an event.
 
 2) Call the below API by populating the event.eventDate
 `PUT: /v2020/clients/{clientid}/enrollments/{enrollmentid}/events/{eventid}`
