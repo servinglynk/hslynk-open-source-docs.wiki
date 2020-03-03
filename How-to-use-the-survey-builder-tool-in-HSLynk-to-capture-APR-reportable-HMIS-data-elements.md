@@ -11,6 +11,8 @@ These instructions would be shorter, if one were just making custom surveys with
 ## Populate (double-POST) the same response to the 2020 HUD HMIS schema, so you can run reports off the data 
 
 # Example 2: Coordinated Entry 2020 HUD HMIS responses
+
+## Populate the responses to the survey tool, responding to surveys questions that are built-in HUD HMIS 2020 questions
  
 Step 1: Create a new survey (you will insert actual IDs where the ellipses placeholders are). 
 
