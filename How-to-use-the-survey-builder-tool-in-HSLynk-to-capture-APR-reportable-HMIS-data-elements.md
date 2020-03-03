@@ -24,7 +24,7 @@ These instructions would be shorter, if one were just making custom surveys with
 
 `POST: /clients/{clientid}/enrollments/{enrollmentid}/assessmentquestions`
 
-## Add survey tool responses in the first step, to the 2020 HUD HMIS Schema's Coordinated Entry questions
+## Add survey tool responses in the first step, to the 2020 HUD HMIS Schema's Coordinated Entry responses (aka results)
 
 `POST: /clients/{clientid}/enrollments/{enrollmentid}/assessmentresults`
 
