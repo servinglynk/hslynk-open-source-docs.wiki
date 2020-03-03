@@ -59,4 +59,4 @@ Please refer to our API documentation for more details.
 https://docs.hslynk.com/?urls.primaryName=2020%20Apis#/default/PUT_clients-clientId-enrollments-enrollmentId-events-eventId
 
 
-related to issue #787 https://github.com/servinglynk/hslynk-open-source-docs/issues/787
+Note: This wiki document is related to issue #787 https://github.com/servinglynk/hslynk-open-source-docs/issues/787
