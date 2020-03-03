@@ -4,7 +4,7 @@ These instructions would be shorter, if one were just making custom surveys with
 
 Step 1: Create a new survey
 
-` POST: "v2020/clients/{clientid}/enrollments/{enrollmentid}/assessments"`
+`POST: "v2020/clients/{clientid}/enrollments/{enrollmentid}/assessments"`
 
 Step 2: Add pre-made 2020 HMIS Questions to the new survey you just made
 
@@ -27,13 +27,14 @@ You need to do the following.
 
 Here is an example response excerpt:
 
-```questions": [
+```
+questions": [
   {
 "links": [
   {
-"rel": "pickList",
-"href": "/hmis-clientapi/rest/v2020/hmistypes/event_date/values"
-}
+   "rel": "pickList",
+   "href": "/hmis-clientapi/rest/v2020/hmistypes/event_date/values"
+  }
 ],
 "questionId": "353ada26-44d1-4d9d-8b1a-f52133fb8b31",
 "questionDescription": "Event Date",
@@ -45,7 +46,8 @@ Here is an example response excerpt:
 "uriObjectField": "event.eventDate",
 "updateUriTemplate": "/v2020/clients/{clientid}/enrollments/{enrollmentid}/events/{eventid}",
 "options": {}
-}```
+}
+```
 
 If you filter your result by the hudQuestionId = 4.20.1 you would see that we have uriObjectField and updateUriTemplate which you can use to call to update an event date for an event.
 
