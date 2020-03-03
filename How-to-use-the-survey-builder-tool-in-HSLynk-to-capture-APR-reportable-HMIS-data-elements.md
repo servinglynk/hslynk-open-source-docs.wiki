@@ -18,7 +18,7 @@ These instructions would be shorter, if one were just making custom surveys with
  
 ## Create an assessment in the 2020 HUD HMIS schema
 
-!(https://github.com/servinglynk/hslynk-open-source-docs/blob/71aadb3e91dcfc19d1f49236fe1b724478e7d3cb/doc/WikiContent/CES-assessment-logical-model.png)
+![](https://github.com/servinglynk/hslynk-open-source-docs/blob/71aadb3e91dcfc19d1f49236fe1b724478e7d3cb/doc/WikiContent/CES-assessment-logical-model.png)
 
 (you will insert actual IDs where the ellipses placeholders are...)
 
