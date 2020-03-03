@@ -4,6 +4,13 @@ These instructions would be shorter, if one were just making custom surveys with
 
 # Example 1: non-Coordinated Entry 2020 HUD HMIS responses
 
+## Populate the responses to the survey tool's built-in HUD HMIS 2020 questions
+
+```
+POST 
+```
+## 
+
 # Example 2: Coordinated Entry 2020 HUD HMIS responses
  
 Step 1: Create a new survey (you will insert actual IDs where the ellipses placeholders are). 
