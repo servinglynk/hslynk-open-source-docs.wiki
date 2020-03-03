@@ -12,7 +12,7 @@ These instructions would be shorter, if one were just making custom surveys with
 
 # Example 2: Coordinated Entry 2020 HUD HMIS responses
 
-## Populate the responses to the survey tool, responding to surveys questions that are built-in HUD HMIS 2020 questions
+## Populate the responses to the survey tool, responding to custom surveys questions that your community set up in the survey tool
 
 `POST /v3/clients/{dedupclientid}/surveys/{surveyid}/responses`
  
@@ -22,11 +22,11 @@ These instructions would be shorter, if one were just making custom surveys with
 
 `POST: v2020/clients/{clientid}/enrollments/{enrollmentid}/assessments`
 
-## Add the CES questions the client responded to in the survey tool, to the 2020 HUD HMIS Schema's Coordinated Entry questions
+## Add the CES questions the client responded to in the survey tool, to the 2020 HUD HMIS Schema's Coordinated Entry questions table
 
 `POST: /clients/{clientid}/enrollments/{enrollmentid}/assessmentquestions`
 
-## Add survey tool responses in the first step, to the 2020 HUD HMIS Schema's Coordinated Entry responses (aka results)
+## Add survey tool responses in the first step, to the 2020 HUD HMIS Schema's Coordinated Entry responses table (aka results)
 
 `POST: /clients/{clientid}/enrollments/{enrollmentid}/assessmentresults`
 
