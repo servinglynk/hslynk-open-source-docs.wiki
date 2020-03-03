@@ -25,7 +25,9 @@ You need to do the following.
 1) Make an API call to the /questions API.
 ` GET: https://api.hslynk.com/hmis-clientapi-v2020/rest/questions/ `
 
-`questions": [
+Here is an example response excerpt:
+
+```questions": [
   {
 "links": [
   {
@@ -43,7 +45,7 @@ You need to do the following.
 "uriObjectField": "event.eventDate",
 "updateUriTemplate": "/v2020/clients/{clientid}/enrollments/{enrollmentid}/events/{eventid}",
 "options": {}
-}`
+}```
 
 If you filter your result by the hudQuestionId = 4.20.1 you would see that we have uriObjectField and updateUriTemplate which you can use to call to update an event date for an event.
 
