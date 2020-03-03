@@ -7,8 +7,9 @@ These instructions would be shorter, if one were just making custom surveys with
 ## Populate the responses to the survey tool, responding to surveys questions that are built-in HUD HMIS 2020 questions
 
 `POST /v3/clients/{dedupclientid}/surveys/{surveyid}/responses`
-
+[we don't show the preliminary steps of creating the survey]
 ## Populate (double-POST) the same response to the 2020 HUD HMIS schema, so you can run reports off the data 
+`need endpoint pasted here`
 
 # Example 2: Coordinated Entry 2020 HUD HMIS responses
 
