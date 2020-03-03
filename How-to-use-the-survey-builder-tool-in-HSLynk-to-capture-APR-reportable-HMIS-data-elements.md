@@ -20,9 +20,8 @@ These instructions would be shorter, if one were just making custom surveys with
 
 ![](https://github.com/servinglynk/hslynk-open-source-docs/blob/71aadb3e91dcfc19d1f49236fe1b724478e7d3cb/doc/WikiContent/CES-assessment-logical-model.png)
 
-(you will insert actual IDs where the ellipses placeholders are...)
-
 `POST: v2020/clients/{clientid}/enrollments/{enrollmentid}/assessments`
+(you will insert actual IDs where the ellipses placeholders are...)
 
 ## Add the CES questions the client responded to in the survey tool, to the 2020 HUD HMIS Schema's Coordinated Entry questions table
 
