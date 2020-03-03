@@ -2,7 +2,7 @@ Let's give an example of how to store the new 2020 HUD HMIS Data elements in HSL
 
 These instructions would be shorter, if one were just making custom surveys with custom questions, but these instructions require an extra step, to show how to get the question and response data also into the HMIS schema as well. When the data is in the very strictly controlled HMIS Schema, then you can run the required HMIS reports HUD requires, such as the 2020 HMIS Annual Performance Report.  If you don't take this extra step, your questions and response data will be stored and retrievable, but you won't be able to get HMIS reports.
 
-Step 1: Create a new survey
+Step 1: Create a new survey (you will insert actual IDs where the ellipses placeholders are). 
 
 `POST: "v2020/clients/{clientid}/enrollments/{enrollmentid}/assessments"`
 
