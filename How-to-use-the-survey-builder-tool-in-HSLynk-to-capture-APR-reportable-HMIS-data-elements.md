@@ -28,8 +28,6 @@ These instructions would be shorter, if one were just making custom surveys with
 
 `POST: /clients/{clientid}/enrollments/{enrollmentid}/assessmentresults`
 
-## Populate (double-POST) the same response to the 2020 HUD HMIS schema, so you can run reports off the data
-
 Assessments are always tied to enrollment. So you need to have the clientid and enrollmentid before posting your response to the HMIS 2020 Schema.
 Example: 
 Lets take an example where one needs to update EventDate (4.20.1) for an Event. 
