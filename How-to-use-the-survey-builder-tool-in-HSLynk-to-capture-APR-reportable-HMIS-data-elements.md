@@ -14,21 +14,21 @@ These instructions would be shorter, if one were just making custom surveys with
 
 ## Populate the responses to the survey tool, responding to surveys questions that are built-in HUD HMIS 2020 questions
  
-## Step 1: Create a new survey 
+## Create a new survey 
 
 (you will insert actual IDs where the ellipses placeholders are...)
 
 `POST: v2020/clients/{clientid}/enrollments/{enrollmentid}/assessments`
 
-## Step 2: Add pre-made 2020 HMIS Questions to the new survey you just made
+## Add pre-made 2020 HMIS Questions to the new survey you just made
 
 `POST: /clients/{clientid}/enrollments/{enrollmentid}/assessmentquestions`
 
-## Step 3: Now that the survey is built, have someone take the survey, and add responses to the Coordinated Entry questions
+## Now that the survey is built, have someone take the survey, and add responses to the Coordinated Entry questions
 
 `POST: /clients/{clientid}/enrollments/{enrollmentid}/assessmentresults`
 
-## Step 4: Populate (double-POST) the same response to the 2020 HUD HMIS schema, so you can run reports off the data
+## Populate (double-POST) the same response to the 2020 HUD HMIS schema, so you can run reports off the data
 
 Assessments are always tied to enrollment. So you need to have the clientid and enrollmentid before posting your response to the HMIS 2020 Schema.
 Example: 
