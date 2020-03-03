@@ -14,8 +14,9 @@ These instructions would be shorter, if one were just making custom surveys with
 
 ## Populate the responses to the survey tool, responding to surveys questions that are built-in HUD HMIS 2020 questions
  
-## Step 1: Create a new survey (you will insert actual IDs where the ellipses placeholders are). 
+## Step 1: Create a new survey 
 
+(you will insert actual IDs where the ellipses placeholders are...) 
 `POST: "v2020/clients/{clientid}/enrollments/{enrollmentid}/assessments"`
 
 ## Step 2: Add pre-made 2020 HMIS Questions to the new survey you just made
