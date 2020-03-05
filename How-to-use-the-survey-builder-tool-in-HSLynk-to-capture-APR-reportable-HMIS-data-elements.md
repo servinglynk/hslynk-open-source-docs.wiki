@@ -9,7 +9,20 @@ These instructions would be shorter, if one were just making custom surveys with
 `POST /v3/clients/{dedupclientid}/surveys/{surveyid}/responses`
 [we don't show the preliminary steps of creating the survey]
 ## Populate (double-POST) the same response to the 2020 HUD HMIS schema, so you can run reports off the data 
-`need endpoint pasted here`
+ 
+In order to double-post a survey question needs to be created with the following options:
+The following fields distinctly identify a survey question as HUD question:
+
+`POST /v2/questiongroups/{questiongroupid}/questions`
+
+`hudQuestion:true
+updateUriTemplate": "/v2020/rest/clients/{clientid}/enrollments",
+"uriObjectField": "enrollment.timeshomelesspastthreeyears"`
+Once a survey question is created correctly, a double posting to the respective HUD schema can be performed by making a PUT call to the updateUriTemplate field passing uriObjectField.
+
+`PUT /v2017/rest/clients/{clientid}/enrollments`
+
+
 
 # Example 2: Coordinated Entry 2020 HUD HMIS responses
 
