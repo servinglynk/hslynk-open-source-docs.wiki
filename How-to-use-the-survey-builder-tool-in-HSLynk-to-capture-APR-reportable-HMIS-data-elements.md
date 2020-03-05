@@ -40,6 +40,8 @@ In the POST request body, the following fields distinctly identify a survey ques
 
 [to keep this brief and to the point, we don't show the preliminary steps of creating the survey by adding the questions to the survey]
 
+Then add your client survey responses. 
+
 `POST /v3/clients/{dedupclientid}/surveys/{surveyid}/responses`
  
 ## Create an assessment in the 2020 HUD HMIS schema
