@@ -24,7 +24,7 @@ updateUriTemplate": "/v2020/rest/clients/{clientid}/enrollments",
 
 Once a survey question is created correctly, a double posting to the respective HUD schema can be performed by making a PUT call to the updateUriTemplate field passing uriObjectField.
 
-`PUT /v2017/rest/clients/{clientid}/enrollments`
+`PUT /v2020/rest/clients/{clientid}/enrollments`
 
 
 
