@@ -11,10 +11,8 @@ These instructions would be shorter, if one were just making custom surveys with
 ## Populate (double-POST) the same response to the 2020 HUD HMIS schema, so you can run reports off the data 
  
 In order to double-post a survey question needs to be created with the following options:
-The following fields distinctly identify a survey question as HUD question:
-
 `POST /v2/questiongroups/{questiongroupid}/questions`
-
+The following fields distinctly identify a survey question as HUD question:
 `hudQuestion:true
 updateUriTemplate": "/v2020/rest/clients/{clientid}/enrollments",
 "uriObjectField": "enrollment.timeshomelesspastthreeyears"`
