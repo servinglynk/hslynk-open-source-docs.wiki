@@ -15,9 +15,13 @@ In order to double-post a survey question needs to be created with the following
 `POST /v2/questiongroups/{questiongroupid}/questions`
 
 The following fields distinctly identify a survey question as HUD question:
+
+
 `hudQuestion:true
 updateUriTemplate": "/v2020/rest/clients/{clientid}/enrollments",
 "uriObjectField": "enrollment.timeshomelesspastthreeyears"`
+
+
 Once a survey question is created correctly, a double posting to the respective HUD schema can be performed by making a PUT call to the updateUriTemplate field passing uriObjectField.
 
 `PUT /v2017/rest/clients/{clientid}/enrollments`
