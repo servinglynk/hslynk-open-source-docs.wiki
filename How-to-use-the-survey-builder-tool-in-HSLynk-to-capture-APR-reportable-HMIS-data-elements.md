@@ -11,8 +11,7 @@ In order to double-post a survey question needs to be originally created with th
 `POST /v2/questiongroups/{questiongroupid}/questions`
 
 In the POST request body, the following fields distinctly identify a survey question as HUD question:
-`hudQuestion:true
-updateUriTemplate": "/v2020/rest/clients/{clientid}/enrollments",
+`hudQuestion:true, "updateUriTemplate": "/v2020/rest/clients/{clientid}/enrollments",
 "uriObjectField": "enrollment.timeshomelesspastthreeyears"`
 
 [to keep this brief and to the point, we don't show the preliminary steps of creating the survey by adding the questions to the survey]
@@ -30,6 +29,16 @@ Once a survey question is created correctly and responses are collected for it i
 # Example 2: Coordinated Entry 2020 HUD HMIS responses
 
 ## Populate the responses to the survey tool, responding to custom surveys questions that your community set up in the survey tool
+
+In order to double-post, a survey question needs to be originally created with the following options:
+
+`POST /v2/questiongroups/{questiongroupid}/questions`
+
+In the POST request body, the following fields distinctly identify a survey question as HUD question:
+`hudQuestion:true, "updateUriTemplate": "/v2020/rest/clients/{clientid}/enrollments",
+"uriObjectField": "enrollment.timeshomelesspastthreeyears"`
+
+[to keep this brief and to the point, we don't show the preliminary steps of creating the survey by adding the questions to the survey]
 
 `POST /v3/clients/{dedupclientid}/surveys/{surveyid}/responses`
  
