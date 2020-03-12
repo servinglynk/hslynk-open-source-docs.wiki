@@ -80,11 +80,14 @@ HSLynk stores and shares out client and project data using the APIs.  The Data W
   * [APR Test Data](https://github.com/servinglynk/hslynk-open-source-docs/tree/master/doc/WikiContent/2017-HMIS-Data-Standards/HMIS_Test_Kit_Data)
   * [Definition of Chronic Homelessness](https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki/Chronic-Homelessness-Calculation)
   
-###### AHAR LSA Report (expected released April 2018, due September 2018)
-  * [AHAR LSA Report Requirements v1.0 April 2018](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/2017-HMIS-Data-Standards/AHAR_Report/LSA%20Specifications%20v1_0_20180417.pdf)
-  * [AHAR LSA CSV Dictionary for Sept. 2018 to HUD](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/2017-HMIS-Data-Standards/AHAR_Report/LSA%20Dictionary_final_20180417_1_.xlsx) 
-  * [AHAR LSA CSV Test Data, for LSA v1.0](https://github.com/servinglynk/hslynk-open-source-docs/blob/master/doc/WikiContent/2017-HMIS-Data-Standards/HMIS_Sample_Client_Data-Test_Kit.zip)
-* [AHAR LSA CSV Sample Report, for LSA v1.0](https://github.com/servinglynk/hslynk-open-source-docs/blob/master/doc/WikiContent/2017-HMIS-Data-Standards/AHAR_Report/Sample_AHAR_Report.zip)
+###### AHAR LSA Report
+  * 2020 LSA
+    * [LSA v2 March 2020](https://github.com/servinglynk/hslynk-open-source-docs/blob/master/doc/WikiContent/2020-HMIS-Data-Standards/2020_HMIS_LSA_Report.docx)
+  * 2018 LSA
+    * [AHAR LSA Report Requirements v1.0 April 2018](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/2017-HMIS-Data-Standards/AHAR_Report/LSA%20Specifications%20v1_0_20180417.pdf)
+    * [AHAR LSA CSV Dictionary for Sept. 2018 to HUD](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/2017-HMIS-Data-Standards/AHAR_Report/LSA%20Dictionary_final_20180417_1_.xlsx) 
+    * [AHAR LSA CSV Test Data, for LSA v1.0](https://github.com/servinglynk/hslynk-open-source-docs/blob/master/doc/WikiContent/2017-HMIS-Data-Standards/HMIS_Sample_Client_Data-Test_Kit.zip)
+    * [AHAR LSA CSV Sample Report, for LSA v1.0](https://github.com/servinglynk/hslynk-open-source-docs/blob/master/doc/WikiContent/2017-HMIS-Data-Standards/AHAR_Report/Sample_AHAR_Report.zip)
 
 ###### AHAR HIC and AHAR PIT Reports (new 2018 release in draft version now; expected release March 2018, due September 2018)
   * [PIT and APR alignment/overlap doc, released in January 2016](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/PIT-Data-Collection.pdf)
