@@ -8,4 +8,18 @@
 
     > GET /globalprojects/{globalprojectid}
 
+* Request and response bodies should be in lower camel case.
+  
+    example:
+    ```
+     {
+      "client": {
+        "firstName": "string",
+        "middleName": "string",
+        "lastName": "string",
+        ...
+      }
+     }
+    ```
+
 * all changes will only cause the prior API signature to be marked as "deprecated", so no existing system will be impacted by these changes, until they attempt to upgrade their APIs.
