@@ -5,6 +5,6 @@
 * url segments to lower case (and optionally kebab-case where the words are long)
 example:
 
-GET /globalprojects/{globalprojectid}
+> GET /globalprojects/{globalprojectid}
 
 * all changes will only cause the prior API signature to be marked as "deprecated", so no existing system will be impacted by these changes, until they attempt to upgrade their APIs.
