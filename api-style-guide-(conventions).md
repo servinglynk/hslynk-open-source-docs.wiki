@@ -1,1 +1,1 @@
-Conventions: https://github.com/servinglynk/hslynk-open-source-docs/wiki/HSLynk-API-conventions
+see new conventions page: https://github.com/servinglynk/hslynk-open-source-docs/wiki/HSLynk-API-conventions
