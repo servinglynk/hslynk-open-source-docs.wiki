@@ -6,7 +6,7 @@
 
 ### How to copy an existing survey to modify it.
   * API not available for copy survey, but it could be scripted on the client side, which we have seen performed successfully, easily enough  
-  * API to modify survey is PUT /v2/surveys/{surveyid} 
+  * API to modify survey: PUT /v2/surveys/{surveyid} 
    
 ### How to create custom questions
  1. First we need to create a question group. API POST /questiongroups
