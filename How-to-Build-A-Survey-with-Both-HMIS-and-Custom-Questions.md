@@ -17,6 +17,7 @@
     * Doc: https://docs.hslynk.com/?urls.primaryName=Survey%20Service%20Api#/default/POST_v2-questiongroups-questiongroupid-questions
 
 ### How to use a hard-coded 2020 HMIS question in a survey section
+  * see this in-depth how-to on the subject: https://github.com/servinglynk/hslynk-open-source-docs/wiki/How-to-use-the-survey-builder-tool-in-HSLynk-to-capture-APR-reportable-HMIS-data-elements
   * there are two ways:
   1. Create same HMIS question in Survey
       * API: POST /v2/questiongroups/{questiongroupid}/questions
