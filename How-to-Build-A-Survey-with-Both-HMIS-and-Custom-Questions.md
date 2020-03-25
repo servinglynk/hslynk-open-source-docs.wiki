@@ -1,11 +1,31 @@
-## How to create a survey and a section within it
+* How to create a survey and a section within it
+  1) Create Survey : POST /v2/surveys
+        Doc:  https://docs.hslynk.com/?urls.primaryName=Survey%20Service%20Api#/default/POST_v2-surveys
+  2) create Sections : POST /surveys/{surveyid}/surveysections 
+        Doc: https://docs.hslynk.com/?urls.primaryName=Survey%20Service%20Api#/default/POST_surveys-surveyid-surveysections
+How to copy an existing survey to modify it.
+   API not avaialble for copy survey.  API to modify survey is PUT /v2/surveys/{surveyid} 
+   
+   
+* How to create custom questions
+    First we need to create a question group. API POST /questiongroups
+       Doc:  https://docs.hslynk.com/?urls.primaryName=Survey%20Service%20Api#/default/POST_questiongroups
+   Create questions in a group POST : /v2/questiongroups/{questiongroupid}/questions
+       Doc: https://docs.hslynk.com/?urls.primaryName=Survey%20Service%20Api#/default/POST_v2-questiongroups-questiongroupid-questions
 
-## How to copy an existing survey to modify it.
+* How to use a hard-coded 2020 HMIS question in a survey section
+   there are two ways,
+      1) Create same HMIS question in Survey
+           API : POST : /v2/questiongroups/{questiongroupid}/questions
+           Doc : https://docs.hslynk.com/?urls.primaryName=Survey%20Service%20Api#/default/POST_v2-questiongroups-questiongroupid-questions
+      2) Maintain question information in surveyDefination attribute as Stringfied JSON.
+            API :  POST /v2/surveys
+            Doc :  https://docs.hslynk.com/?urls.primaryName=Survey%20Service%20Api#/default/POST_v2-surveys
+      
+* How to copy custom questions from one survey to another
+  API not avaialble 
 
-## How to create custom questions
-
-## How to use a hard-coded 2020 HMIS question in a survey section
-
-## How to copy custom questions from one survey to another
-
-## How to make the survey live
+* How to make the survey live
+  
+    API :  GET /v2/surveys/{surveyid}
+    Doc : https://docs.hslynk.com/?urls.primaryName=Survey%20Service%20Api#/default/GET_v2-surveys-surveyid'''
