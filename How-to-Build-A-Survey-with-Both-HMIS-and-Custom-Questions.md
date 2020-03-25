@@ -28,4 +28,4 @@
 
 ### How to make the survey live
   * API: GET /v2/surveys/{surveyid}
-  * Doc: https://docs.hslynk.com/?urls.primaryName=Survey%20Service%20Api#/default/GET_v2-surveys-surveyid'''
+  * Doc: https://docs.hslynk.com/?urls.primaryName=Survey%20Service%20Api#/default/GET_v2-surveys-surveyid
