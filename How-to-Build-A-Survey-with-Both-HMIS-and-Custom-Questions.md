@@ -5,7 +5,8 @@
     * Doc: https://docs.hslynk.com/?urls.primaryName=Survey%20Service%20Api#/default/POST_surveys-surveyid-surveysections
 
 ### How to copy an existing survey to modify it.
-  * API not available for copy survey.  API to modify survey is PUT /v2/surveys/{surveyid} 
+  * API not available for copy survey, but it could be scripted on the client side, which we have seen performed successfully, easily enough  
+  * API to modify survey is PUT /v2/surveys/{surveyid} 
    
 ### How to create custom questions
  1. First we need to create a question group. API POST /questiongroups
@@ -14,7 +15,7 @@
     * Doc: https://docs.hslynk.com/?urls.primaryName=Survey%20Service%20Api#/default/POST_v2-questiongroups-questiongroupid-questions
 
 ### How to use a hard-coded 2020 HMIS question in a survey section
-  * there are two ways,
+  * there are two ways:
     1. Create same HMIS question in Survey
       *  API: POST : /v2/questiongroups/{questiongroupid}/questions
       *  Doc: https://docs.hslynk.com/?urls.primaryName=Survey%20Service%20Api#/default/POST_v2-questiongroups-questiongroupid-questions
@@ -23,9 +24,8 @@
       * Doc:  https://docs.hslynk.com/?urls.primaryName=Survey%20Service%20Api#/default/POST_v2-surveys
       
 ### How to copy custom questions from one survey to another
-  API not avaialble 
+  * API not avaialble 
 
 ### How to make the survey live
-  
-    API :  GET /v2/surveys/{surveyid}
-    Doc : https://docs.hslynk.com/?urls.primaryName=Survey%20Service%20Api#/default/GET_v2-surveys-surveyid'''
+  * API:  GET /v2/surveys/{surveyid}
+  * Doc: https://docs.hslynk.com/?urls.primaryName=Survey%20Service%20Api#/default/GET_v2-surveys-surveyid'''
