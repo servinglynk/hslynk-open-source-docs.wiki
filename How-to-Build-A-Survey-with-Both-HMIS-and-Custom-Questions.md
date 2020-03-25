@@ -1,7 +1,7 @@
 ### How to create a survey and a section within it
- 1. Create Survey : POST /v2/surveys
-    * Doc:  https://docs.hslynk.com/?urls.primaryName=Survey%20Service%20Api#/default/POST_v2-surveys
- 1. Create Sections : POST /surveys/{surveyid}/surveysections 
+ 1. Create Survey: POST /v2/surveys
+    * Doc: https://docs.hslynk.com/?urls.primaryName=Survey%20Service%20Api#/default/POST_v2-surveys
+ 1. Create Sections: POST /surveys/{surveyid}/surveysections 
     * Doc: https://docs.hslynk.com/?urls.primaryName=Survey%20Service%20Api#/default/POST_surveys-surveyid-surveysections
 
 ### How to copy an existing survey to modify it.
@@ -10,14 +10,15 @@
    
 ### How to create custom questions
  1. First we need to create a question group. API POST /questiongroups
-    * Doc:  https://docs.hslynk.com/?urls.primaryName=Survey%20Service%20Api#/default/POST_questiongroups
- 1. Create questions in a group POST : /v2/questiongroups/{questiongroupid}/questions
+    * Doc: https://docs.hslynk.com/?urls.primaryName=Survey%20Service%20Api#/default/POST_questiongroups
+ 1. Create questions in a group: 
+    * API: POST /v2/questiongroups/{questiongroupid}/questions
     * Doc: https://docs.hslynk.com/?urls.primaryName=Survey%20Service%20Api#/default/POST_v2-questiongroups-questiongroupid-questions
 
 ### How to use a hard-coded 2020 HMIS question in a survey section
   * there are two ways:
   1. Create same HMIS question in Survey
-      * API: POST : /v2/questiongroups/{questiongroupid}/questions
+      * API: POST /v2/questiongroups/{questiongroupid}/questions
       * Doc: https://docs.hslynk.com/?urls.primaryName=Survey%20Service%20Api#/default/POST_v2-questiongroups-questiongroupid-questions
   1. Maintain question information in surveyDefination attribute as Stringfied JSON.
       * API: POST /v2/surveys
