@@ -9,7 +9,8 @@
   * API to modify survey: PUT /v2/surveys/{surveyid} 
    
 ### How to create custom questions
- 1. First we need to create a question group. API POST /questiongroups
+ 1. First we need to create a question group. 
+    * API POST /questiongroups
     * Doc: https://docs.hslynk.com/?urls.primaryName=Survey%20Service%20Api#/default/POST_questiongroups
  1. Create questions in a group: 
     * API: POST /v2/questiongroups/{questiongroupid}/questions
@@ -20,7 +21,7 @@
   1. Create same HMIS question in Survey
       * API: POST /v2/questiongroups/{questiongroupid}/questions
       * Doc: https://docs.hslynk.com/?urls.primaryName=Survey%20Service%20Api#/default/POST_v2-questiongroups-questiongroupid-questions
-  1. Maintain question information in surveyDefination attribute as Stringfied JSON.
+  1. Maintain question information in surveyDefinition attribute as Stringfied JSON.
       * API: POST /v2/surveys
       * Doc: https://docs.hslynk.com/?urls.primaryName=Survey%20Service%20Api#/default/POST_v2-surveys
       
