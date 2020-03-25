@@ -21,7 +21,7 @@
   1. Create same HMIS question in Survey
       * API: POST /v2/questiongroups/{questiongroupid}/questions
       * Doc: https://docs.hslynk.com/?urls.primaryName=Survey%20Service%20Api#/default/POST_v2-questiongroups-questiongroupid-questions
-  1. Maintain question information in surveyDefinition attribute as Stringfied JSON.
+  1. Maintain question information in surveyDefinition attribute as Stringified JSON.
       * API: POST /v2/surveys
       * Doc: https://docs.hslynk.com/?urls.primaryName=Survey%20Service%20Api#/default/POST_v2-surveys
       
