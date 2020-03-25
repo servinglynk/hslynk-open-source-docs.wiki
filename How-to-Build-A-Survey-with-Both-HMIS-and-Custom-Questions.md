@@ -16,16 +16,16 @@
 
 ### How to use a hard-coded 2020 HMIS question in a survey section
   * there are two ways:
-    1. Create same HMIS question in Survey
-      *  API: POST : /v2/questiongroups/{questiongroupid}/questions
-      *  Doc: https://docs.hslynk.com/?urls.primaryName=Survey%20Service%20Api#/default/POST_v2-questiongroups-questiongroupid-questions
-    1. Maintain question information in surveyDefination attribute as Stringfied JSON.
-      * API:  POST /v2/surveys
-      * Doc:  https://docs.hslynk.com/?urls.primaryName=Survey%20Service%20Api#/default/POST_v2-surveys
+  1. Create same HMIS question in Survey
+      * API: POST : /v2/questiongroups/{questiongroupid}/questions
+      * Doc: https://docs.hslynk.com/?urls.primaryName=Survey%20Service%20Api#/default/POST_v2-questiongroups-questiongroupid-questions
+  1. Maintain question information in surveyDefination attribute as Stringfied JSON.
+      * API: POST /v2/surveys
+      * Doc: https://docs.hslynk.com/?urls.primaryName=Survey%20Service%20Api#/default/POST_v2-surveys
       
 ### How to copy custom questions from one survey to another
-  * API not avaialble 
+  * API not available yet, though this could be scripted on the client side, which we have seen performed successfully, easily enough  
 
 ### How to make the survey live
-  * API:  GET /v2/surveys/{surveyid}
+  * API: GET /v2/surveys/{surveyid}
   * Doc: https://docs.hslynk.com/?urls.primaryName=Survey%20Service%20Api#/default/GET_v2-surveys-surveyid'''
