@@ -32,6 +32,6 @@
 ### How to copy custom questions from one survey to another
   * API not available yet, though this could be scripted on the client side, which we have seen performed successfully, easily enough  
 
-### How to retrieve a survey.
+### How to retrieve a survey
   * API: GET /v2/surveys/{surveyid}
   * Doc: https://docs.hslynk.com/?urls.primaryName=Survey%20Service%20Api#/default/GET_v2-surveys-surveyid
