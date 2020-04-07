@@ -5,8 +5,8 @@
     * Doc: https://docs.hslynk.com/?urls.primaryName=Survey%20Service%20Api#/default/POST_surveys-surveyid-surveysections
 
 ### How to modify / update a survey
-  * API not available for copy survey, but it could be scripted on the client side, which we have seen performed successfully, easily enough  
-  * API to modify survey: PUT /v2/surveys/{surveyid} 
+  * API is not available for copying an existing survey to a new one in one API call, but it could be scripted on the client side, which we have seen performed successfully, easily enough  
+  * API to modify an existing survey: PUT /v2/surveys/{surveyid} 
    
 ### How to create custom questions
  1. First we need to create a question group. A question group is only a logical grouping of questions, so it's easier to FETCH questions for a question group and then associate them with the survey. For instance, all the household income related questions can be part of a question group. 
