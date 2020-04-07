@@ -16,6 +16,10 @@
     * API: POST /v2/questiongroups/{questiongroupid}/questions
     * Doc: https://docs.hslynk.com/?urls.primaryName=Survey%20Service%20Api#/default/POST_v2-questiongroups-questiongroupid-questions
 
+### How to add custom questions to a survey
+ 1. With a question group
+ 1. Without a question group?
+
 ### How to use a hard-coded 2020 HMIS question in a survey section
   * There are two ways to set up HMIS questions in a survey section
   1.1. GET the HUD questions (API is available to get the HUD questions specific to each schema) and then create Survey questions.
