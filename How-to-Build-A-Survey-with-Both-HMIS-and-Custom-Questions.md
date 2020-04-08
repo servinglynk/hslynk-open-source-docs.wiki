@@ -18,7 +18,7 @@
 
 ### How to add custom questions to a survey
  1. Within a question group, but within a section
- 1. Within a question group, but within a section
+ 1. Within a question group, but not using a section (is this possible?)
 
 ### How to use a hard-coded 2020 HMIS question in a survey section
   * There are two ways to set up HMIS questions in a survey section
