@@ -1,4 +1,4 @@
-* [How to build a survey with both HMIS and custom questions](https://github.com/servinglynk/hslynk-open-source-docs/wiki/How-to-Build-A-Survey-with-Both-HMIS-and-Custom-Questions)
+* [How to build a survey with both HMIS and custom questions](https://github.com/servinglynk/hslynk-open-source-docs/WikiContent/HSLynk_Survey_Creation_How-To.pdf)
 * [How to use the survey tool in HSLynk to capture reportable HMIS data elements](https://github.com/servinglynk/hslynk-open-source-docs/wiki/How-to-use-the-survey-builder-tool-in-HSLynk-to-capture-APR-reportable-HMIS-data-elements)
 * [Where to locate HMIS Data Elements and Descriptions within the Big Data Warehouse](https://github.com/servinglynk/hslynk-open-source-docs/wiki/Where-to-locate-HMIS-Data-Elements-and-Descriptions-within-the-Big-Data-Warehouse)
 * [How to merge and unmerge clients in HSLynk, with either APIs or the Admin App interface](https://github.com/servinglynk/hslynk-open-source-docs/wiki/Client-Merge-and-Unmerge-in-HSLynk)
