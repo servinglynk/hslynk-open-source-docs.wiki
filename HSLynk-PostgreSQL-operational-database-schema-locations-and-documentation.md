@@ -21,7 +21,7 @@ Entity Relational Diagram (ERD) files and docs are listed below. [Apache Marmott
 * [preliminary diagram](https://github.com/servinglynk/hslynk-open-source-docs/blob/master/doc/WikiContent/base_schema_ERD.png) contains Golden View (needs to be updated), dedupe IDs, global, and generic tables (generics will be split out soon)
 
 ## Notification Schemas
-link to DDL file
+link to DDL file, check if changed with addition of Active MQ.
 
 ## Survey and Housing Match CES Schemas
 
