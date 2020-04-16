@@ -29,10 +29,6 @@ Entity Relational Diagram (ERD) files and docs are listed below. [Apache Marmott
 
 * https://api.hslynk.com/db/housinginventory/dbdocs/index.html source DDL file: https://github.com/hserv/coordinated-entry/blob/master/housing_inventory/housing_inventory_model.sql
 
-## Big Data Warehouse default data element list 
-* [https://docs.hslynk.com/db/metadata/metadata.html](https://docs.hslynk.com/db/metadata/metadata.html) 
-
-
 Also, you can directly view each schema using the following technique:
 
 `~/git/hslynk-open-source$ find ./ -type f -name *.sql`
@@ -40,3 +36,6 @@ Also, you can directly view each schema using the following technique:
 
 `~/git/coordinated-entry$ find ./ -type f -name *.sql`
 ./housing_inventory/housing_inventory_model.sql ./hmis-survey-api/survey_model.sql ./housing-matching/src/main/resources/models/housing-matching.sql
+
+## Big Data Warehouse default data element list 
+* [https://docs.hslynk.com/db/metadata/metadata.html](https://docs.hslynk.com/db/metadata/metadata.html) 
