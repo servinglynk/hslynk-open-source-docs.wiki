@@ -4,7 +4,7 @@ Entity Relational Diagram (ERD) files and docs are listed below. [Apache Marmott
 
 ## HMIS Version Specific Schemas
 
-* 2020 Data Standard coming soon! source DDL file: https://github.com/servinglynk/hslynk-open-source/blob/master/hmis-model-v2020/HMISModel_v2020.sql
+* 2020 https://github.com/servinglynk/hslynk-open-source/blob/master/hmis-model-v2020/HMISModel_v2020.sql
 
 * 2017 https://api.hslynk.com/db/2017/dbdocs/index.html source DDL file: https://github.com/servinglynk/hslynk-open-source/blob/master/hmis-model-v2017/HMISModel_v2017.sql
 
