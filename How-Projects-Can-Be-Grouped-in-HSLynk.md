@@ -4,9 +4,9 @@ Here's how projects can be grouped in HSLynk.  The basic unit is a project.  The
 * Generic projects
 * HUD Homeless Management Info System projects, based on the Data Standard year
 
-Global projects link the same project together across version years and type. https://docs.hslynk.com/?urls.primaryName=Global%20Api#/default/POST_global-projects
+Global projects link the same project together across version years and type. API: https://docs.hslynk.com/?urls.primaryName=Global%20Api#/default/POST_global-projects
 
-Subprojects group projects or global projects. https://docs.hslynk.com/?urls.primaryName=Global%20Api#/default/POST_projectsubgroups
+Subprojects group projects or global projects.  For more detail on the flexibility of project subgroups, see: https://about.hslynk.com/news/subgroups-and-archives API: https://docs.hslynk.com/?urls.primaryName=Global%20Api#/default/POST_projectsubgroups
 
-Any of these types can share with each other.  See https://docs.hslynk.com/#/default/get_projectsharingrules . Project groups usually map to customer accounts.
+Any of these types can share with each other.  Project groups usually map to customer accounts. API: https://docs.hslynk.com/#/default/get_projectsharingrules . 
 
