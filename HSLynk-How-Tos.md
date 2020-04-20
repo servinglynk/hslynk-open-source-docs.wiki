@@ -7,3 +7,4 @@
 * [VPN Client Setup](https://github.com/servinglynk/hslynk-open-source-docs/wiki/HSLynk-VPN-Client-set-up-instructions)
 * [APR Report Delivery by web, email, or APIs](https://github.com/servinglynk/hslynk-open-source-docs/wiki/Apr-report-delivery)
 * [Your options for grouping and sharing projects in HSLynk](https://github.com/servinglynk/hslynk-open-source-docs/wiki/How-Projects-Can-Be-Grouped-in-HSLynk)
+* [3 types of households in HSLynk, and linking them across HMIS years](https://github.com/servinglynk/hslynk-open-source-docs/wiki/Three-Types-of-Households-in-HSLynk-and-Multi-Year-Household-Enrollments)
