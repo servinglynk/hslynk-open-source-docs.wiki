@@ -6,3 +6,4 @@
 * [Populate HMIS Data Elements with the Survey Tool](https://github.com/hserv/coordinated-entry/wiki/Gathering-HUD-HMIS-Responses-with-the-Survey-Tool)
 * [VPN Client Setup](https://github.com/servinglynk/hslynk-open-source-docs/wiki/HSLynk-VPN-Client-set-up-instructions)
 * [APR Report Delivery by web, email, or APIs](https://github.com/servinglynk/hslynk-open-source-docs/wiki/Apr-report-delivery)
+* [Your options for grouping and sharing projects in HSLynk](https://github.com/servinglynk/hslynk-open-source-docs/wiki/How-Projects-Can-Be-Grouped-in-HSLynk)
