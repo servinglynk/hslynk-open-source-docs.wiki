@@ -8,5 +8,7 @@ Global projects link the same project together across version years and type. AP
 
 Subprojects group projects or global projects.  For more detail on the flexibility of project subgroups, see: https://about.hslynk.com/news/subgroups-and-archives API: https://docs.hslynk.com/?urls.primaryName=Global%20Api#/default/POST_projectsubgroups
 
-Any of these types can share with each other.  Project groups usually map to customer accounts. API: https://docs.hslynk.com/#/default/get_projectsharingrules . 
+Any of these types can share with each other.  Project groups usually map to customer accounts. API: https://docs.hslynk.com/#/default/get_projectsharingrules .
+
+source file: https://docs.google.com/drawings/d/15VDF7F-eobEYjLn3FMPmM39P3fk7nEr-2gZGYHTktak/edit?usp=sharing 
 
