@@ -1,5 +1,6 @@
 * System Architecture
   * [High Level System Architecture Diagram](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/High-Level-System-Architecture-Diagram)
+  * [High Level Data Model]()
   * [Versioning](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/Versioning)
   * [Detailed System Architecture Diagram](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/HMIS-Detailed-Design)
     * [previous version](https://www.google.com/url?q=https%3A%2F%2Fgithub.com%2Fservinglynk%2FOpenHMISDataWarehouse%2Fblob%2Fmaster%2Fdoc%2Fhigh_level_architecture.jpg&sa=D&sntz=1&usg=AFQjCNF-a_MQFECOKjbhyATXpjPtTv5D9A)
@@ -20,6 +21,6 @@
   * [Common components across all layers](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/Common-components-across-all-layers)
 * [Big Data](https://github.com/servinglynk/hslynk-open-source-docs/wiki/Original-Design-Notes:-Big-Data-within-the-Open-HMIS-Data-Warehouse-Project)
 * [Impala connection to R](https://github.com/servinglynk/hslynk-open-source-docs/wiki/Impala-connection-via-R)
-* [Data Model Documentation](https://github.com/servinglynk/hslynk-open-source-docs/wiki/HSLynk-PostgreSQL-operational-database-schema-locations-and-documentation)
+* [Data Model Schema Documentation](https://github.com/servinglynk/hslynk-open-source-docs/wiki/HSLynk-PostgreSQL-operational-database-schema-locations-and-documentation)
 * [Tracking and Updates from Legacy Systems (via bulk upload XML/CSV and transactional APIs)](https://docs.google.com/presentation/d/16mozcRhOhfPFGtRca_V_z3EflTPs8686ZF0TI6q3scI/edit?usp=sharing)
 * [Entity Support to track anything as Linked Open Data (RDF/JSON-LD)](https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki/Apache-Marmotta-Deployment-Within-HSLynk)
