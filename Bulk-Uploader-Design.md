@@ -25,11 +25,11 @@ The bulk uploader worker process takes care of validating the file and persistin
 ### **Open EMPI**
 The worker process also makes REST calls to the "Client Dedup Microservice" which uses locally hosted "OPEN EMPI" application to determine a unique client(homeless person)
 ### **Hmis Transactional Database**
-     The bulk uploaded data is stored in the Hmis transactional database once the upload is completed and is accessible via the APIS.
+The bulk uploaded data is stored in the Hmis transactional database once the upload is completed and is accessible via the APIS.
 ### **Sync Worker**
-     Worker process that syncs the data from the Hmis transactional database to the Big Data warehouse (HBASE).
+Worker process that syncs the data from the Hmis transactional database to the Big Data warehouse (HBASE).
 ### **Big Data Warehouse**
-     The data will be available for reporting once the data reaches the Big Data warehouse. Typically, we can expect the data to be available in the Big data warehouse within 2 hours after the upload was successfully processed.
+The data will be available for reporting once the data reaches the Big Data warehouse. Typically, we can expect the data to be available in the Big data warehouse within 2 hours after the upload was successfully processed.
 
 ## HUD versions supported
  * 4.10
@@ -37,12 +37,17 @@ The worker process also makes REST calls to the "Client Dedup Microservice" whic
  * 5.1
  * 6.12
  * FY2020
+## Admin application screens
+   Bulk upload screen
 ![Bulk Upload Design](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/BulkUpload_1.png)
+  Manage bulk upload screen
 ![Bulk Upload Design](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/BulkUpload_2.png)
+  Statistics on a bulk upload
 ![Bulk Upload Design](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/BulkUpload_3.png)
+   Errors and Validation screen for a bulk upload
 ![Bulk Upload Design](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/BulkUpload_4.png)
 
-## Bulk Upload validations/Tracking
-The HMIS bulk uploader process is designed to be fault tolerant. Typically when systems get data from an external source, it is highly possible that there may be various abnormalities with the data.Hence the data needs to staged and validated before processing.
-* Duplicate file validation, the process is terminated immediately when a duplicate file is received.
+## Bulk Upload Validations/Tracking
+The HMIS bulk uploader process is designed to be fault-tolerant. Typically when systems get data from an external source, it is highly possible that there may be various abnormalities with the data. Hence the data needs to staged and validated before processing.
+* The file will not be processed and the bulk uploader will be in an ERROR state when the file is not in the HUD specific format.
 * Each HMIS table has an Export_ID associated with it which makes rolling back very easy for a bulk upload if errors were encountered.
