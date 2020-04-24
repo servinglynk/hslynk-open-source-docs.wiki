@@ -1,11 +1,11 @@
 ![Bulk Upload Design](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/Bulk%20Uploader%20Design.png)
 ## Introduction
 As part of the bulk uploader process (XML,CSV zip)files are uploaded using the HMIS Admin application with the help of bulk upload microservice. 
-### **Bulk Upload Service:**
+### **Bulk Upload Service**
    The bulk upload service is a microservice which has APIs to allow a user to upload a HUD file for processing.
     API documentation for bulk upload API
     https://docs.hslynk.com/?urls.primaryName=Bulk%20Upload%20API
-### **S3 Bucket:**
+### **S3 Bucket**
     The uploaded files are saved in a private secure S3 bucket and can be used by the bulk upload worker process.
 ### **Bulk uploader worker process**
      The bulk uploader worker process takes care of validating the file and persisting the data into the HMIS Postgres database. It also has checks for deduping the data and also tracks validation errors which can be viewed via the Hmis Admin application. Below are the different workflow stages to efficiently track the status of a bulk upload. Once the data is completely loaded the data will be ready to access via the HMIS Apis.
