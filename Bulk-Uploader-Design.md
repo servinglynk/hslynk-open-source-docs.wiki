@@ -1,13 +1,13 @@
 ![Bulk Upload Design](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/Bulk%20Uploader%20Design.png)
 ## Introduction
 As part of the bulk uploader process (XML,CSV zip)files are uploaded using the HMIS Admin application with the help of bulk upload microservice. 
-**Bulk Upload Service:**
+### **Bulk Upload Service:**
    The bulk upload service is a microservice which has APIs to allow a user to upload a HUD file for processing.
     API documentation for bulk upload API
     https://docs.hslynk.com/?urls.primaryName=Bulk%20Upload%20API
-**S3 Bucket:**
+### **S3 Bucket:**
     The uploaded files are saved in a private secure S3 bucket and can be used by the bulk upload worker process.
-**Bulk uploader worker process**
+### **Bulk uploader worker process**
      The bulk uploader worker process takes care of validating the file and persisting the data into the HMIS Postgres database. It also has checks for deduping the data and also tracks validation errors which can be viewed via the Hmis Admin application. Below are the different workflow stages to efficiently track the status of a bulk upload. Once the data is completely loaded the data will be ready to access via the HMIS Apis.
   Bulk Workflow Upload Stages
  * S3          = When a file is about to be pushed to S3.
@@ -21,13 +21,13 @@ As part of the bulk uploader process (XML,CSV zip)files are uploaded using the H
  * DISAB       = Worker process has is processing records for all the disabilities records.
  * LIVE        = Worker process has  completed process of the entire file.
  * ERROR       = Worker process failed due to invalid fail format.
-**Open EMPI**
+### **Open EMPI**
 The worker process also makes REST calls to the "Client Dedup Microservice" which uses locally hosted "OPEN EMPI" application to determine a unique client(homeless person)
-**Hmis Transaction Database**
+### **Hmis Transaction Database**
      Database will which is accessible via the APIS.
-**Sync Worker**
+### **Sync Worker**
      Worker process which syncs the data from the Hmis transactional database to the Big Data warehouse (HBASE).
-**Big Data Warehouse**
+### **Big Data Warehouse**
      The data will be available for reporting once the data is in the Big Data warehouse. Typically, we can expect the data to be available in the Big data warehouse within 2 hours after the upload was successfully processed.
 
 ## HUD versions supported
