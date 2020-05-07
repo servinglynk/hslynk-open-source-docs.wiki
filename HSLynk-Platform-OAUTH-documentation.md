@@ -12,7 +12,7 @@ Trusted Apps (aka Clients) follow the same basic steps when accessing a HSLynk A
 
 ## 1 Register a Trusted App (aka Client) 
 
-All Trusted Apps (aka clients) that access a HSLynk API must be registered. The result of this registration process is a set of values (e.g. client_id, client_secret, redirect_uri, list of APIs to be accessed, etc.) that are known to both HSLynk and the Trusted App. The set of values needed varies based on the type of application being built. For example a JavaScript application does not require a secret, but a server-side web application or a native application does. To register as a Trusted App developer, please create an account at HMIS Developer Network and follow the steps as guided.  
+All Trusted Apps (aka clients) that access a HSLynk API must be registered. The result of this registration process is a set of values (e.g. client_id, client_secret, redirect_uri, list of APIs to be accessed, etc.) that are known to both HSLynk and the Trusted App. The set of values needed varies based on the type of application being built. For example a JavaScript application does not require a secret, but a server-side web application or a native application does. To register as a Trusted App developer, please create an account at HSLynk Developer Network and follow the steps as guided.  
 
 ## 2 Obtain an Access Token from the HSLynk authorization service  
 
@@ -66,8 +66,10 @@ The set of query string parameters supported by the HSLynk authorization service
 An example URL is shown below.
 >     https://www.hslynk.com/hmis-authorization-service/rest/authorize?
 >     response_type=code
->     &client_id=YOUR_TRUSTED_APP_ID
+>     &trustedApp_id=YOUR_TRUSTED_APP_ID
 >     &redirect_uri=YOUR_REDIRECT_URI
+>	  &access_type=VALUE_FOR_ACCESS_TYPE
+>	  &approval_prompt=VALUE_FOR_APPROVAL_PROMPT
 >     &state=SOME_ARBITRARY_BUT_UNIQUE_STRING  
 
 For security, the value of redirect_uri parameter must exactly match one of the values registered during the Trusted App (aka client) registration process (including the http or https schemes, case, and trailing '/').
@@ -87,7 +89,7 @@ If the user grants the access request, the HSLynk authorization service issues a
 For example, the HSLynk authorization service redirects the browser by sending the following HTTP response:  
 
 >     HTTP/1.1 302 Found
->     Location: YOUR_REDIRECT_URI?code=AUTHORIZATION_CODE_GENERATED_BY_HMIS_LYNK&state=YOUR_STATE_VALUE
+>     Location: YOUR_REDIRECT_URI?code=AUTHORIZATION_CODE_GENERATED_BY_HSLynk_LYNK&state=YOUR_STATE_VALUE
 
 In future, additional parameters/fields may be included in the response. The client must be coded to ignore the parameters/fields it does not recognize.  
 
@@ -99,7 +101,7 @@ If the user denies the access request or if the request fails for reasons other 
 For example, the HSLynk authorization service redirects the browser by sending the following HTTP response:  
 
 >     HTTP/1.1 302 Found
->     Location: YOUR_REDIRECT_URI?error=ERROR_CODE_RETURNED_BY_HMIS_LYNK&state=YOUR_STATE_VALUE  
+>     Location: YOUR_REDIRECT_URI?error=ERROR_CODE_RETURNED_BY_HSLynk_LYNK&state=YOUR_STATE_VALUE  
 
 1.4 Exchange the authorization code for an access token  
 
@@ -114,12 +116,10 @@ An example request
 >     POST hmis-authorization-service/rest/token HTTP/1.1
 >     Host: www.hslynk.com
 >     Authorization: Basic czZCaGRSa3F0MzpnWDFmQmF0M2JW
->     X-HMIS-TrustedApp-Id : YOUR_TRUSTED_APP_ID
 >     Content-Type: application/x-www-form-urlencoded;charset=UTF-8
 >     Accept: application/json
->     Accept-Charset: utf-8
 >     grant_type=authorization_code&
->     code=AUTHORIZATION_CODE_GENERATED_BY_HMIS_LYNK&
+>     code=AUTHORIZATION_CODE_GENERATED_BY_HSLynk_LYNK&
 >     redirect_uri=YOUR_REDIRECT_URI  
 
 If the access token request is valid and authorized, the HSLynk authorization service issues an access token and optional refresh token, and constructs the response by adding the following parameters to the entity body of the HTTP response with a 200 (OK) status code:  
@@ -135,10 +135,10 @@ An example successful response:
 >     Cache-Control: no-store
 >     Pragma: no-cache 
 >     {
->     "access_token":"ACESS_TOKEN_GENERATED_BY_HMIS_LYNK",
+>     "access_token":"ACESS_TOKEN_GENERATED_BY_HSLynk_LYNK",
 >     "token_type":"Bearer",
 >     "expires_in":NUMBER_OF_SECONDS_UNTIL_ACCESS_TOKEN_EXPIRES,
->     "refresh_token":"REFRESH_TOKEN_GENERATED_BY_HMIS_LYNK"
+>     "refresh_token":"REFRESH_TOKEN_GENERATED_BY_HSLynk_LYNK"
 >     }  
 
 In future, additional parameters/fields may be included in the response. The client must be coded to ignore the parameters/fields it does not recognize.  
@@ -152,7 +152,7 @@ An example error response:
 >     Cache-Control: no-store
 >     Pragma: no-cache
 >     {
->     "error":"ERROR_CODE_RETURNED_BY_HMIS_LYNK"
+>     "error":"ERROR_CODE_RETURNED_BY_HSLynk_LYNK"
 >     }
 
 ### 1.5 Calling a HSLynk API  
@@ -173,12 +173,12 @@ An example request:
 >     POST hmis-authorization-service/rest/token HTTP/1.1
 >     Host: www.hslynk.com
 >     Authorization: Basic czZCaGRSa3F0MzpnWDFmQmF0M2JW
->     X-HMIS-TrustedApp-Id : YOUR_TRUSTED_APP_ID
+>     X-HSLynk-TrustedApp-Id : YOUR_TRUSTED_APP_ID
 >     Content-Type: application/x-www-form-urlencoded;charset=UTF-8
 >     Accept: application/json
 >     Accept-Charset: utf-8
 >     grant_type=refresh_token&
->     refresh_token=REFRESH_TOKEN_GENERATED_BY_HMIS_LYNK  
+>     refresh_token=REFRESH_TOKEN_GENERATED_BY_HSLynk_LYNK  
 
 If the request is valid and authorized, the HSLynk authorization service issues an access token, and constructs the response by adding the following parameters to the entity body of the HTTP response with a 200 (OK) status code:
 (TABLE)  
@@ -194,7 +194,7 @@ An example successful response:
 >     Cache-Control: no-store
 >     Pragma: no-cache
 >     {
->     "access_token":"ACESS_TOKEN_GENERATED_BY_HMIS_LYNK",
+>     "access_token":"ACESS_TOKEN_GENERATED_BY_HSLynk_LYNK",
 >     "token_type":"Bearer",
 >     "expires_in":NUMBER_OF_SECONDS_UNTIL_ACCESS_TOKEN_EXPIRES
 >     }  
@@ -210,7 +210,7 @@ An example error response:
 >     Cache-Control: no-store
 >     Pragma: no-cache
 >     {
->     "error":"ERROR_CODE_RETURNED_BY_HMIS_LYNK"
+>     "error":"ERROR_CODE_RETURNED_BY_HSLynk_LYNK"
 >     }  
 
 ### 1.7 Revoking an Access Token or a Refresh Token  
@@ -228,7 +228,7 @@ An example request for revoking an access token
 >     Content-Type: application/x-www-form-urlencoded;charset=UTF-8
 >     Accept: application/json
 >     Accept-Charset: utf-8
->     access_token=ACCESS_TOKEN_GENERATED_BY_HMIS_LYNK
+>     access_token=ACCESS_TOKEN_GENERATED_BY_HSLynk_LYNK
 
 An example request for revoking a refresh token:
 >     POST hmis-authorization-service/rest/revoke HTTP/1.1
@@ -236,7 +236,7 @@ An example request for revoking a refresh token:
 >     Content-Type: application/x-www-form-urlencoded;charset=UTF-8
 >     Accept: application/json
 >     Accept-Charset: utf-8
->     refresh_token=REFRESH_TOKEN_GENERATED_BY_HMIS_LYNK  
+>     refresh_token=REFRESH_TOKEN_GENERATED_BY_HSLynk_LYNK  
 
 The HSLynk authorization service indicates successful processing of the request by returning an HTTP status code 200 with the access/refresh token that has been revoked successfully.
 
@@ -246,7 +246,7 @@ An example response if the specified access token has been revoked successfully:
 >    Cache-Control: no-store
 >    Pragma: no-cache
 >    {
->    "access_token":"ACCESS_TOKEN_GENERATED_BY_HMIS_LYNK"
+>    "access_token":"ACCESS_TOKEN_GENERATED_BY_HSLynk_LYNK"
 >    }
 An example response if the specified refresh token has been revoked successfully:
 
@@ -255,7 +255,7 @@ An example response if the specified refresh token has been revoked successfully
 >    Cache-Control: no-store
 >    Pragma: no-cache
 >    {
->    "refresh_token":"REFRESH_TOKEN_GENERATED_BY_HMIS_LYNK"
+>    "refresh_token":"REFRESH_TOKEN_GENERATED_BY_HSLynk_LYNK"
 >    }
 
 In future, additional parameters/fields may be included in the response. The client must be coded to ignore the parameters/fields it does not recognize.
@@ -268,5 +268,5 @@ An example error response:
 >     Cache-Control: no-store
 >     Pragma: no-cache
 >     {
->     "error":"ERROR_CODE_RETURNED_BY_HMIS_LYNK"
+>     "error":"ERROR_CODE_RETURNED_BY_HSLynk_LYNK"
 >     }  
