@@ -35,11 +35,10 @@ Access tokens have a limited lifetime and, in some cases, an application (aka cl
 
 HSLynk Platform supports the following OAuth 2.0 authorization flows:  
 
-_**1 Authorization Code Grant Flow Server-Side Web Applications and Native Applications (i.e. iPhone / iPad apps, Android apps) should use this flow.**_  
+_** Authorization Code Grant Flow Server-Side Web Applications and Native Applications (i.e. iPhone / iPad apps, Android apps) should use this flow.**_  
 
-_**2 Implicit Grant Flow Browser-based Client-Side Web Applications (using JavaScript, Flash, etc.) should use this flow.**_  
 
-## 1 Authorization Code Grant Flow  
+## Authorization Code Grant Flow  
 
 ### 1.0 Overview
 Server-Side Web Applications and Native Applications (i.e. iPhone / iPad apps, Android apps) should use this flow.
@@ -65,7 +64,7 @@ The set of query string parameters supported by the HSLynk authorization service
 
 
 An example URL is shown below.
->     https://www.hslynk.com/authorization-service/oauth/authorize?
+>     https://www.hslynk.com/hmis-authorization-service/rest/authorize?
 >     response_type=code
 >     &client_id=YOUR_TRUSTED_APP_ID
 >     &redirect_uri=YOUR_REDIRECT_URI
@@ -112,7 +111,7 @@ The Trusted App (aka client) makes a request to HSLynk's token endpoint by addin
 The Trusted App (aka client) must specify its credentials (i.e. client id/client secret issued during Trusted App/client registration) using HTTP Basic authentication scheme as defined in RFC2617. The client identifier is used as the username, and the client secret is used as the password.  
 
 An example request
->     POST authorization-service/oauth/token HTTP/1.1
+>     POST hmis-authorization-service/rest/token HTTP/1.1
 >     Host: www.hslynk.com
 >     Authorization: Basic czZCaGRSa3F0MzpnWDFmQmF0M2JW
 >     X-HMIS-TrustedApp-Id : YOUR_TRUSTED_APP_ID
@@ -171,7 +170,7 @@ The Trusted App (aka client) makes an HTTPs POST request to HSLynk's token endpo
 The application (aka client) must specify its credentials (i.e. client id/client secret issued during client registration) using HTTP Basic authentication scheme as defined in RFC2617. The client identifier is used as the username, and the client secret is used as the password.  
 
 An example request:
->     POST authorization-service/oauth/token HTTP/1.1
+>     POST hmis-authorization-service/rest/token HTTP/1.1
 >     Host: www.hslynk.com
 >     Authorization: Basic czZCaGRSa3F0MzpnWDFmQmF0M2JW
 >     X-HMIS-TrustedApp-Id : YOUR_TRUSTED_APP_ID
@@ -224,7 +223,7 @@ The application (aka client) makes a request to the HSLynk's revocation endpoint
 
 An example request for revoking an access token  
 
->     POST authorization-service/oauth/revoke HTTP/1.1
+>     POST hmis-authorization-service/rest/revoke HTTP/1.1
 >     Host: www.hslynk.com
 >     Content-Type: application/x-www-form-urlencoded;charset=UTF-8
 >     Accept: application/json
@@ -232,7 +231,7 @@ An example request for revoking an access token
 >     access_token=ACCESS_TOKEN_GENERATED_BY_HMIS_LYNK
 
 An example request for revoking a refresh token:
->     POST authorization-service/oauth/revoke HTTP/1.1
+>     POST hmis-authorization-service/rest/revoke HTTP/1.1
 >     Host: www.hslynk.com
 >     Content-Type: application/x-www-form-urlencoded;charset=UTF-8
 >     Accept: application/json
@@ -271,106 +270,3 @@ An example error response:
 >     {
 >     "error":"ERROR_CODE_RETURNED_BY_HMIS_LYNK"
 >     }  
-
-## 2 Implicit Grant Flow
-### 2.0 Overview
-Browser-based Client-Side Web Applications (using JavaScript, Flash, etc.) should use this flow.
-The Implicit Grant Flow is used to obtain access tokens (it does not support the issuance of refresh tokens) and is optimized for applications (aka clients) which are typically implemented in a browser using a scripting language such as JavaScript.  
-
-Unlike the Authorization Code Grant Flow in which the application (aka client) makes separate requests for authorization code and access token, the client receives the access token as the result of the authorization request.
-
-The Implicit Grant Flow does not include application (aka client) authentication, and relies on the presence of the HSLynk user and the registration of the redirection URI.  
-
-**Step (A):** The application (aka client) initiates this flow by directing user's browser to HSLynk's authorization endpoint URL. The application (aka client) includes its client identifier, local state, and a redirection URI to which the HSLynk authorization service will send the browser back once access is granted (or denied).  
-
-In order for an application (aka client) to be approved, it must implement the OAuth workflow by launching the device's default browser, external to the application. (The use of an embedded browser is not acceptable.)
-
-**Step (B):** The HSLynk authorization service authenticates the user (via the browser). After authentication (logging in), the user will see the permissions (list of APIs to be accessed) requested by the application and is asked if he/she is willing to grant the application those permissions.  
-
-**Step (C):** Assuming the user grants access, the HSLynk authorization service redirects the browser back to the application (aka client) using the redirection URI provided earlier. The redirection URI includes an access token and any local state provided by the application (aka client) earlier in the URI fragment.  
-
-Step (D): The browser follows the redirection instructions by making a request to the web-hosted client resource (which does not include the fragment per RFC2616). The browser retains the fragment information locally.
-Step (E): The web-hosted client resource returns a web page (typically an HTML document with an embedded script) capable of accessing the full redirection URI including the fragment retained by the browser, and extracting the access token (and other parameters) contained in the fragment.
-
-Step (F): The browser executes the script provided by the web-hosted client resource locally, which extracts the access token and passes it to the application (aka client).
-The application (aka client) can invoke/access a HSLynk API after it receives the access token.
-2.1 Direct the user's browser to HSLynk's authorization endpoint URL
-The application (aka client) initiates this flow by directing user's browser to HSLynk's authorization endpoint URL with a set of query string parameters.
-
-In order for an application (aka client) to be approved, it must implement the OAuth workflow by launching the device's default browser, external to the application. (The use of an embedded browser is not acceptable.)
-The set of query string parameters supported by the HSLynk authorization service for Implicit Grant Flow are: (TABLE)
-
-An example URL is shown below.
->     https://www.hslynk.com/authorization-service/oauth/authorize?
->     response_type=token
->     &client_id=YOUR_CLIENT_ID
->     &redirect_uri=YOUR_REDIRECT_URI
->     &state=SOME_ARBITRARY_BUT_UNIQUE_STRING  
-
-For security, the value of redirect_uri parameter must exactly match one of the values registered during the application (aka client) registration process (including the http or https schemes, case, and trailing '/').  
-
-The state parameter should be set to some arbitrary string you generate uniquely for each auth request. This value will be passed back as a parameter to the redirect_uri once the user has authorized the application (aka client) and the application should check that the returned value matched the value it passed in at the start of the flow. This guards against Cross-site Request Forgery by ensuring the incoming redirect is part of the auth flow initiated by the application (aka client).  
-
-### 2.2 The user is prompted to authorize the application (aka client)
-If the user is not logged-in into HSLynk, He/She will be prompted (via the browser) to log-in.
-If the user has not already authorized the application, He/She will be prompted (via the browser) to authorize the application. This process is called "user consent".  
-
-### 2.3 The user's browser is redirected back to the application (aka client)
-If the user grants the access request, the HSLynk authorization service issues an access token and delivers it to the application (aka client) by adding the following parameters to the fragment component of the redirection URI using the "application/x-www-form-urlencoded" format:   
-
-Since a fragment is not returned by the browser to the application (aka client), client-side script must parse the fragment and extract the value of the access_token parameter.  
-
-For example, the HSLynk authorization service redirects the browser by sending the following HTTP response:
->     HTTP/1.1 302 Found
->     Location: YOUR_REDIRECT_URI#access_token=ACESS_TOKEN_GENERATED_BY_HMIS_LYNK&token_type=Bearer
->     &expires_in=NUMBER_OF_SECONDS_UNTIL_ACCESS_TOKEN_EXPIRES&state=YOUR_STATE_VALUE
-
-
-In future, additional parameters/fields may be included in the response. The client must be coded to ignore the parameters/fields it does not recognize.  
-
-If the request fails due to a missing, invalid, or mismatching redirection URI, or if the client identifier is missing or invalid, the HSLynk authorization service will inform the user of the error, and will not automatically redirect the browser to the invalid redirection URI.  
-
-If the user denies the access request or if the request fails for reasons other than a missing or invalid redirection URI, the HSLynk authorization service informs the application (aka client) by adding the following parameters to the fragment component of the redirection URI using the "application/x-www-form-urlencoded" format: (TABLE)
-
-For example, the HSLynk authorization service redirects the browser by sending the following HTTP response:
->     HTTP/1.1 302 Found
->     Location: YOUR_REDIRECT_URI#error=ERROR_CODE_RETURNED_BY_HMIS_LYNK&state=YOUR_STATE_VALUE
-
-### 2.4 Calling a HSLynk API
-After the application (aka client) has obtained an access token, the application can access a HSLynk API by including it in an Authorization: Bearer HTTP header as shown below:
-
->     Authorization: Bearer ACCESS_TOKEN_GOES_HERE  
- 
-### 2.5 Revoking an Access Token  
-An application (aka client) uses the HSLynk's revocation endpoint to revoke an access token.
-Developers may use this feature when configuring a "Log Out" button in their application.
-The application (aka client) makes a request to the HSLynk's revocation endpoint by adding the following parameter using the "application/x-www-form-urlencoded" format in the HTTP request entity-body:
-
-An example request for revoking an access token
->     POST authorization-service/oauth/revoke HTTP/1.1
->     Host: www.hslynk.com
->     Content-Type: application/x-www-form-urlencoded;charset=UTF-8
->     Accept: application/json
->     Accept-Charset: utf-8
->     access_token=ACCESS_TOKEN_GENERATED_BY_HMIS_LYNK
-The HSLynk authorization service indicates successful processing of the request by returning an HTTP status code 200 with the access token that has been revoked successfully.
-An example response if the specified access token has been revoked successfully:
-> HTTP/1.1 200 OK
-> Content-Type: application/json;charset=UTF-8
-> Cache-Control: no-store
-> Pragma: no-cache
-> {
-> "access_token":"ACCESS_TOKEN_GENERATED_BY_HMIS_LYNK"
-> }
-
-In future, additional parameters/fields may be included in the response. The client must be coded to ignore the parameters/fields it does not recognize.
-For all error conditions, a status code 400 is used along with one of the following error responses (TABLE)
-
-An example error response:
-HTTP/1.1 400 Bad Request
-Content-Type: application/json;charset=UTF-8
-Cache-Control: no-store
-Pragma: no-cache
-> {
-> "error":"ERROR_CODE_RETURNED_BY_HMIS_LYNK"
-> }
