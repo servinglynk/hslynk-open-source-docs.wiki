@@ -5,6 +5,7 @@ Architecture of our HIPAA-driven security-related components:
 * Encryption at rest of S3, Big Data, and relational data stores
 * Encryption of data in motion - SSH, TLS, tokenized APIs, Trusted Apps
 * Identity and access control by role
+* We have a BAA with Amazon Web Services
 
 
 Other steps:
