@@ -21,7 +21,7 @@ https://docs.hslynk.com/#/default/GET_clients-clientId-consents
 
 Also, the resposne to this API contains the reference to the consent document, if its already uploaded. 
 
-## How can I make add or delete a project to an existing consent?
+## How can I add or delete a project to an existing consent?
 * Adding a new project to an existing consent can be done via the following API
 https://docs.hslynk.com/#/default/PUT_clients-clientId-consents-consentId-projects
 
