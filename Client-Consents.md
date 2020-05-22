@@ -28,6 +28,14 @@ https://docs.hslynk.com/#/default/PUT_clients-clientId-consents-consentId-projec
 * Deleting a project from an existing consent can be done via the following API
 https://docs.hslynk.com/#/default/DELETE_clients-clientId-consents-consentId-projects-globalProjectId
 
+## How do we upload a client's consent document ?
+A consent document can be uploaded using the API. If a new consent document is uploaded, the existing consent document will be overridden.
+https://docs.hslynk.com/#/default/POST_clients-clientid-consents-consentid-documents
+
+## How do we download a client's consent document ?
+A consent document can be deleted using the API
+https://docs.hslynk.com/#/default/GET_clients-clientid-consents-consentid-documents
+
 # Additional information 
 
 ## What is a global project ? 
@@ -40,15 +48,8 @@ https://docs.hslynk.com/#/default/POST_global-projects
 A customer admin can add users of a specific project group to a global project. 
 * API to associate users to a global project
 https://docs.hslynk.com/#/default/PUT_global-projects-%24globalProjectId-users
-## 
 
-## How do we upload a client's consent document ?
-A consent document can be uploaded using the API. If a new consent document is uploaded, the existing consent document will be overridden.
-https://docs.hslynk.com/#/default/POST_clients-clientid-consents-consentid-documents
 
-## How do we download a client's consent document ?
-A consent document can be deleted using the API
-https://docs.hslynk.com/#/default/GET_clients-clientid-consents-consentid-documents
 
 
 
