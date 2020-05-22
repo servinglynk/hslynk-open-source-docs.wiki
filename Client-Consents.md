@@ -1,5 +1,5 @@
 ## API reference
-https://docs.hslynk.com/?urls.primaryName=Global%20API#/
+https://docs.hslynk.com/?urls.primaryName=Global%20API#/consents
 
 ## What is a consent ?
 A consent will be given by the client for a specific global project or a group of global projects. Users associated with 
