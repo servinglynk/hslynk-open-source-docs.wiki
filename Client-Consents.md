@@ -8,10 +8,10 @@ those global projects can access all the client's information like enrollments, 
 ## What information is included in a client consent ?
 A consent specifies the list of global projects and the time frame (start and end times) during which its effective.
 
-* A customer admin can create a consent using the API.
+* A customer admin (or other user roles as the customer configures) can create a consent using the API.
 https://docs.hslynk.com/#/default/POST_clients-clientId-consents
 
-* Also, customer admin can upload the consent document provided by the client using the API below. 
+* Also, customer admin (or other user roles as the customer configures) can upload the consent document provided by the client using the API below. 
 https://docs.hslynk.com/#/default/POST_clients-clientid-consents-consentid-documents## 
 
 
