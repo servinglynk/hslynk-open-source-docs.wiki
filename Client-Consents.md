@@ -22,23 +22,23 @@ Also, the response to this API contains the reference to the consent document, i
 
 ## How can I add or delete a project to an existing consent?
 * Adding a new project to an existing consent can be done via the following API
-https://docs.hslynk.com/#/default/PUT_clients-clientId-consents-consentId-projects
+https://docs.hslynk.com/#/consents/PUT_clients-clientId-consents-consentId-projects
 
 * Deleting a project from an existing consent can be done via the following API
-https://docs.hslynk.com/#/default/DELETE_clients-clientId-consents-consentId-projects-globalProjectId
+https://docs.hslynk.com/#/consents/DELETE_clients-clientId-consents-consentId-projects-globalProjectId
 
 ## How do we upload a client's consent document ?
 A consent document can be uploaded using the API. If a new consent document is uploaded, the existing consent document will be overridden.
-https://docs.hslynk.com/#/default/POST_clients-clientid-consents-consentid-documents
+https://docs.hslynk.com/#/consents/POST_clients-clientid-consents-consentid-documents
 
 ## How do we download a client's consent document ?
 A consent document can be deleted using the API
-https://docs.hslynk.com/#/default/GET_clients-clientid-consents-consentid-documents
+https://docs.hslynk.com/#/consents/GET_clients-clientid-consents-consentid-documents
 
 # Additional information 
 
 ## What is a global project ? 
-A global project comprises of version specific HMIS projects. A global project will be automatically created when a version speicific project is created  based on source system Id and the project name. 
+A global project comprises of version specific HMIS projects. A global project will be automatically created when a version specific project is created  based on source system Id and the project name. 
 
 API to create a global project
 https://docs.hslynk.com/#/default/POST_global-projects
