@@ -17,9 +17,9 @@ https://docs.hslynk.com/#/default/POST_clients-clientid-consents-consentid-docum
 
 ## How to retrieve consents ? 
 Consents that are provided by a client can be retereived via the following API
-https://docs.hslynk.com/#/default/GET_clients-clientId-consents
+https://docs.hslynk.com/#/consents/GET_clients-clientId-consents
 
-Also, the resposne to this API contains the reference to the consent document, if its already uploaded. 
+Also, the response to this API contains the reference to the consent document, if its already uploaded. 
 
 ## How can I add or delete a project to an existing consent?
 * Adding a new project to an existing consent can be done via the following API
