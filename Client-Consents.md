@@ -12,11 +12,10 @@ A consent specifies the list of global projects and the time frame (start and en
 https://docs.hslynk.com/#/consents/POST_clients-clientId-consents
 
 * Also, customer admin (or other user roles as the customer configures) can upload the consent document provided by the client using the API below. 
-https://docs.hslynk.com/#/consents/POST_clients-clientid-consents-consentid-documents## 
-
+https://docs.hslynk.com/#/consents/POST_clients-clientid-consents-consentid-documents
 
 ## How to retrieve consents ? 
-Consents that are provided by a client can be retereived via the following API
+Consents that are provided by a client can be retrieved via the following API
 https://docs.hslynk.com/#/consents/GET_clients-clientId-consents
 
 Also, the response to this API contains the reference to the consent document, if its already uploaded. 
