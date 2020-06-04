@@ -38,13 +38,14 @@ https://docs.hslynk.com/#/consents/GET_clients-clientid-consents-consentid-docum
 # Additional information 
 
 ## What is a global project ? 
-A global project comprises of version specific HMIS projects. A global project will be automatically created when a version specific project is created  based on source system Id and the project name. 
+A global project is composed of version specific HMIS projects, and soon, generic projects. A global project will be automatically created when a version specific HMIS project is created, based on source system ID and the project name. 
 
-API to create a global project
+* API to create a global project
 https://docs.hslynk.com/#/default/POST_global-projects
 
 ## How users can be associated with a global project ?
 A customer admin can add users of a specific project group to a global project. 
+
 * API to associate users to a global project
 https://docs.hslynk.com/#/default/PUT_global-projects-%24globalProjectId-users
 
