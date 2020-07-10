@@ -1,4 +1,4 @@
-### Web server (www.hmislynk.com)
+### Web server (www.hslynk.com)
 Apache Instance :ec2-52-37-128-99.us-west-2.compute.amazonaws.com
 
 ### Detached Production instances (Release 1.1 apps)
