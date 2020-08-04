@@ -1,1 +1,1 @@
-![Golden view metadata](https://github.com/servinglynk/hslynk-open-source-docs/wiki/Client-Search)
+![Golden view metadata](https://raw.githubusercontent.com/servinglynk/hslynk-open-source-docs/master/doc/WikiContent/Golden_view_Metadata_Architecture.png)
