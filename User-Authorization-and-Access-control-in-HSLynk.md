@@ -24,10 +24,3 @@ In HSLynk role level access is used to provide access at Record / entity rules. 
 
 ![](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/ACL.PNG)
 
-### List of tables for ACL
-* hmis_profile
-* hmis_profile_acl
-* hmis_permission_set
-* hmis_permission_set_acl
-* hmis_user_permission_set_acl
-* hmis_sharing_rule
