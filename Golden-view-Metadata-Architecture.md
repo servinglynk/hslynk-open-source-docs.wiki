@@ -1,1 +1,1 @@
-Test
+![Golden view metadata](https://raw.githubusercontent.com/servinglynk/hslynk-open-source-docs/master/doc/WikiContent/Golden_view_Metadata_Architecture.png)
