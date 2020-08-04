@@ -4,7 +4,7 @@
   * [Versioning](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/Versioning)
   * [Detailed System Architecture Diagram -1](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/HMIS-Detailed-Design)
   * [Detailed Architecture Diagram](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/HMIS-Detailed-Design)
-  * [Component Dependency design](https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki/Component-Descriptions)
+  * [Component Dependency design](https://github.com/servinglynk/hslynk-open-source-docs/wiki/HSLynk-Component-Dependencies)
   * [HMIS Bulk Upload Design](https://github.com/servinglynk/open-hmis-data-warehouse/wiki/Bulk-Uploader-Design)
   * [2 Factor Authorization User Documentation (optional per customer)](https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki/Two-Factor-Authentication)
   * [Newer File Storage Design](https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki/Upload-micro-service-design)
