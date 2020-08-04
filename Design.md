@@ -2,7 +2,6 @@
   * [High Level System Architecture Diagram](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/High-Level-System-Architecture-Diagram)
   * [High Level Data Model](https://docs.google.com/drawings/d/e/2PACX-1vRz1ephQ2DVW0YP4zReKR06NHaPldT-lywOJwCdWLk4SYBxgw7d0Xqi2r879FZnLUtcLXXikL-zvbJs/pub?w=1344&h=1152)
   * [Versioning](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/Versioning)
-  * [Detailed System Architecture Diagram -1](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/HMIS-Detailed-Design)
   * [Detailed Architecture Diagram](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/HMIS-Detailed-Design)
   * [Component Dependency design](https://github.com/servinglynk/hslynk-open-source-docs/wiki/HSLynk-Component-Dependencies)
   * [HMIS Bulk Upload Design](https://github.com/servinglynk/open-hmis-data-warehouse/wiki/Bulk-Uploader-Design)
