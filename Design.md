@@ -11,6 +11,7 @@
   * [User Authorization and Access Control Design](https://github.com/servinglynk/open-hmis-data-warehouse/wiki/User-Authorization-and-Access-control-in-HSLynk)
   * [Developer Onboarding Process](https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki/Developer-Onboarding-Process)
   * [Project Grouping, Subgrouping, and Sharing](https://about.hslynk.com/news/subgroups-and-archives)
+  * [Golden view - client metadata](https://about.hslynk.com/news/subgroups-and-archives)
 * [Microservices Approach](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/Micro-Services-Approach)
   * [Communication between layers (Factory Approach) explanation and dialog ](https://github.com/servinglynk/hslynk-open-source-docs/wiki/Communication-between-layers---Factory-Approach)
   * [Detailed microservice design notes](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/HMIS-Detailed-Design-Notes)
