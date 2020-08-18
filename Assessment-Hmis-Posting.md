@@ -1,0 +1,1 @@
+![Assessment Hmis Posting](https://github.com/servinglynk/hmis-lynk-open-source-docs/blob/master/doc/WikiContent/HmisDoublePosting.png)
