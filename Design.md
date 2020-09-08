@@ -10,7 +10,7 @@
   * [Developer Onboarding Process](https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki/Developer-Onboarding-Process)
   * [Project Grouping, Subgrouping, and Sharing](https://about.hslynk.com/news/subgroups-and-archives)
   * [Golden view - client metadata](https://github.com/servinglynk/hslynk-open-source-docs/wiki/Golden-view-Metadata-Architecture)
-  * [Client search design](https://github.com/servinglynk/hslynk-open-source-docs/wiki/Client-Search)
+  * [Client search design](https://github.com/servinglynk/hslynk-open-source-docs/wiki/Client-Search-(using-Elastic-search))
   * [Pub/Sub Architecture](https://github.com/servinglynk/hslynk-open-source-docs/wiki/HSLynk-Pub--Sub-Architecture)
   * [Versioning](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/Versioning)
 * [Microservices Approach](https://github.com/servinglynk/OpenHMISDataWarehouse/wiki/Micro-Services-Approach)
