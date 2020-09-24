@@ -32,9 +32,9 @@ We should try to implement this in phases.  Access control of records should be 
 
 Discussion of storage and syncing of the consent information: [https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki/HMIS-release-of-information:-upload-strategy](https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki/HMIS-release-of-information:-upload-strategy)
 
-Existing Client Consent API at: https://github.com/hmis-tools/hmis-api-server/blob/master/docs/API.md
+Precursor to HSLynk's Client Consent API by @kfogel at: https://github.com/hmis-tools/hmis-api-server/blob/master/docs/API.md
 
-Should there be the ability for a client to grant/release certain personal identifiers and not others.  
+Should there be the ability for a client to grant/release certain personal identifiers and not identifiers?  
 
 /consents/
 {consentId} DELETE simply inactivates the consent 
