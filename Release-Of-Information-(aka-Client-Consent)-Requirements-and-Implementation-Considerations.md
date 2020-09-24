@@ -39,6 +39,6 @@ Should there be the ability for a client to grant/release certain personal ident
 /consents/
 {consentId} DELETE simply inactivates the consent 
 
-The existing implemented API is here: https://anypoint.mulesoft.com/apiplatform/apis/#/portals/organizations/1d2d1eb1-46af-4ee8-aa04-bd79ed2764a3/apis/11319036/versions/141408 It must be activated on a project group level, but be careful doing this, because the default is no sharing access, unless there is consent.
+The existing implemented [Client Consent API](https://docs.hslynk.com/?urls.primaryName=Client%20Consent%20API#/default) must be activated on a project group level, but be careful doing this, because the default is no sharing access, unless there is consent.
 
 "In light of the doc-upload service expansion, I think we'll need to release consent without the supporting doc upload feature initially.  And then we can put the consent_id as a property of the consent-doc-upload APIs, so people can retroactively  attach consent-docs to a preexisting consent record."
