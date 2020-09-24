@@ -30,11 +30,11 @@ Support consent deletion.
 
 We should try to implement this in phases.  Access control of records should be the first task, then document storage in S3 a later feature.
 
-Discussion of storage and syncing of the consent information: [https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki/HMIS-release-of-information:-upload-strategy](https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki/HMIS-release-of-information:-upload-strategy)
+[Architecture for storage and syncing of the consent docs](https://github.com/servinglynk/hslynk-open-source-docs/wiki/Upload-micro-service-design)
 
 Precursor to HSLynk's Client Consent API by @kfogel at: https://github.com/hmis-tools/hmis-api-server/blob/master/docs/API.md
 
-Should there be the ability for a client to grant/release certain personal identifiers and not identifiers?  
+Should there be the ability for a client to grant/release certain personal identifiers and not other identifiers?  
 
 /consents/
 {consentId} DELETE simply inactivates the consent 
