@@ -2,8 +2,10 @@
 https://docs.hslynk.com/?urls.primaryName=Global%20API#/consents
 
 ## What is a consent ?
-A consent will be given by the client for a specific global project or a group of global projects. Users associated with 
+A consent is permission to access a client's data, granted by that client to another organizational group.  A consent will be given by the client for a specific global project or a group of global projects. Users associated with 
 those global projects can access all the client's information like enrollments, exits, disabilities, veteran status etc.
+
+![](https://github.com/servinglynk/hslynk-open-source-docs/blob/master/doc/WikiContent/consent-workflow.png)
 
 ## What information is included in a client consent ?
 A consent specifies the list of global projects and the time frame (start and end times) during which its effective.
