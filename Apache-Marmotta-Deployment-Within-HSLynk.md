@@ -1,4 +1,6 @@
-See also: https://github.com/servinglynk/hslynk-open-source-docs/wiki/Entity-Support-in-HSLynk
+See also: 
+* https://github.com/servinglynk/hslynk-open-source-docs/wiki/Entity-Support-in-HSLynk
+* https://github.com/hserv/entity-tracking/wiki/How-to-Use-Linked-Data-Platform-APIs-(LDP)-in-Apache-Marmotta
 
 [Apache Marmotta](http://marmotta.apache.org/) is our chosen implemention of ["Entity Support" aka W3C Linked Data](https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki/Entity-Support-in-HSLynk) within HSLynk. 
 
