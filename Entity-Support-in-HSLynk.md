@@ -1,4 +1,7 @@
-Implementation of this is described here: [https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki/Apache-Marmotta-Deployment-Within-HSLynk](https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki/Apache-Marmotta-Deployment-Within-HSLynk)
+See also:
+* Implementation of this is described here: [https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki/Apache-Marmotta-Deployment-Within-HSLynk](https://github.com/servinglynk/hmis-lynk-open-source-docs/wiki/Apache-Marmotta-Deployment-Within-HSLynk)
+
+* LDP examples using human services ontologies: [https://github.com/hserv/entity-tracking/wiki/How-to-Use-Linked-Data-Platform-APIs-(LDP)-in-Apache-Marmotta](https://github.com/hserv/entity-tracking/wiki/How-to-Use-Linked-Data-Platform-APIs-(LDP)-in-Apache-Marmotta)
  
 HSLynk will support tracking data on definable general concepts and things, as well as specific clients.  We'll refer to these general things as "entities".  An entity could be a park, a place, a region, a building, an encampment, etc..  
 
